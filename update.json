@@ -1,1 +1,1 @@
-{"apkUrl":"https://raw.githubusercontent.com/MisakiSahashi/muse-hub/52e8c676c9408716bad0c72e1c158ad6cc6a1fbb/MuseHub.apk","notes":"改善版：ミニアプリの自動同期（今後はファイル取り込み不要）、送信失敗時の自動再送、アップデート確認の認証対応と予備経路を追加。","versionCode":12,"versionName":"1.11"}
+{"apkUrl":"https://raw.githubusercontent.com/MisakiSahashi/muse-hub/85d1a1babb94927416d8bcf470c9f7761556b12b/MuseHub.apk","notes":"Muse チャットが双方向になりました。返事がチャットの中に届きます。","versionCode":13,"versionName":"1.12"}
