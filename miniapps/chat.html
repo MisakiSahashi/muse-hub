@@ -89,7 +89,7 @@ msgsEl.scrollTop = msgsEl.scrollHeight;
 }
 
 if (msgs.length === 0) {
-add("Muse", "こんにちは、Museです。ここに書いて送信すると私に届いて、返事はこのチャットの中に届きます。受け取ってから返事まで数分かかることがあるので、気長に待ってね。");
+add("Muse", "こんにちは、Museです。ここに書いて送信すると私に届いて、返事はこのチャットの中に届きます。直結（Tailscale）がつながっているときは、だいたい1分以内に返事します。");
 } else {
 render();
 }
@@ -100,6 +100,14 @@ var text = input.value.trim();
 if (!text) return;
 input.value = "";
 add("me", text);
+
+// Direct link first (hub v2.0+): the message queues on this device and
+// Muse picks it up over Tailscale; replies are pushed back here.
+if (window.MuseBridge && MuseBridge.linkSend && MuseBridge.linkReady && MuseBridge.linkReady()) {
+MuseBridge.linkSend(text);
+add("sys", "送信しました。返事はこのチャットに届きます。");
+return;
+}
 
 var recent = msgs.slice(-7);
 var lines = recent.map(function (m) {
