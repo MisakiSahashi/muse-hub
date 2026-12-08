@@ -1,0 +1,164 @@
+<!-- miniapp name="Muse チャット" icon="💬" -->
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muse チャット</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0;}
+html, body { height: 100%;}
+body {
+font-family: sans-serif; background: #f2f4f7; color: #1c2430;
+display: flex; flex-direction: column; height: 100%;
+}
+header {
+background: #2f6fed; color: #fff; padding: 12px 16px;
+display: flex; align-items: center; gap: 8px;
+}
+header.title { font-size: 17px; font-weight: bold; flex: 1;}
+header button {
+background: rgba(255,255,255,.18); color: #fff; border: none;
+border-radius: 8px; padding: 6px 10px; font-size: 12px;
+}
+#msgs { flex: 1; overflow-y: auto; padding: 14px 12px; display: flex; flex-direction: column; gap: 8px;}
+.row { display: flex;}
+.row.me { justify-content: flex-end;}
+.row.sys { justify-content: center;}
+.bubble {
+max-width: 82%; padding: 9px 12px; border-radius: 16px;
+font-size: 15px; line-height: 1.45; white-space: pre-wrap; word-break: break-word;
+}
+.me.bubble { background: #2f6fed; color: #fff; border-bottom-right-radius: 4px;}
+.claude.bubble { background: #fff; border: 1px solid #dde3ea; border-bottom-left-radius: 4px;}
+.sys.bubble { background: transparent; color: #7a8699; font-size: 12px; text-align: center;}
+form {
+display: flex; gap: 8px; padding: 10px; background: #fff;
+border-top: 1px solid #dde3ea; align-items: flex-end;
+}
+textarea {
+flex: 1; border: 1px solid #c9d2dd; border-radius: 18px;
+padding: 10px 14px; font-size: 15px; resize: none; max-height: 110px;
+font-family: sans-serif; outline: none;
+}
+#send {
+background: #2f6fed; color: #fff; border: none; border-radius: 18px;
+padding: 11px 16px; font-size: 15px; font-weight: bold;
+}
+#send:disabled { background: #a9c0ee;}
+</style>
+</head>
+<body>
+<header>
+<div class="title">💬 Muse チャット</div>
+<button id="clear" type="button">履歴を消す</button>
+</header>
+<div id="msgs"></div>
+<form id="bar">
+<textarea id="input" rows="1" placeholder="Museへのメッセージ"></textarea>
+<button id="send" type="submit">送信</button>
+</form>
+<script>
+(function () {
+var KEY = "musechat_msgs_v1";
+var msgsEl = document.getElementById("msgs");
+var input = document.getElementById("input");
+var msgs = [];
+try { msgs = JSON.parse(localStorage.getItem(KEY) || "[]");} catch (e) { msgs = [];}
+
+function save() { try { localStorage.setItem(KEY, JSON.stringify(msgs));} catch (e) {}}
+
+function add(from, text) {
+msgs.push({ from: from, text: text});
+save();
+render();
+}
+
+function render() {
+msgsEl.innerHTML = "";
+msgs.forEach(function (m) {
+var row = document.createElement("div");
+row.className = "row " + m.from;
+var b = document.createElement("div");
+b.className = "bubble";
+b.textContent = m.text;
+row.appendChild(b);
+msgsEl.appendChild(row);
+});
+msgsEl.scrollTop = msgsEl.scrollHeight;
+}
+
+if (msgs.length === 0) {
+add("Muse", "こんにちは、Museです。ここに書いて送信すると、GitHub経由で私に届きます。返事は Muse アプリのチャットに届くので、そちらで確認してね。");
+} else {
+render();
+}
+
+document.getElementById("bar").addEventListener("submit", function (e) {
+e.preventDefault();
+var text = input.value.trim();
+if (!text) return;
+input.value = "";
+add("me", text);
+
+var recent = msgs.slice(-7);
+var lines = recent.map(function (m) {
+if (m.from === "me") return "私: " + m.text;
+if (m.from === "Muse") return "Muse: " + m.text;
+return "";
+}).filter(Boolean);
+var mark = "\u3010" + "Muse Hub チャット" + "\u3011";
+var body = mark + "\n\n最近のやりとり:\n" + lines.join("\n")
++ "\n\n新しいメッセージ: " + text;
+
+if (window.MuseBridge && MuseBridge.postToClaude) {
+MuseBridge.postToClaude(mark + "Muse チャット", body);
+setTimeout(function () {
+if (!window.__museResultSeen) {
+add("sys", "送信処理をしました（結果は画面に出る通知を確認してね）。返事は Muse アプリのチャットに届きます。");
+}
+window.__museResultSeen = false;
+}, 4000);
+} else {
+add("sys", "このチャットの送信には Muse Hub v1.10 以上が必要です。ハブを更新してください。");
+}
+});
+
+window.__museOnSendResult = function (ok) {
+window.__museResultSeen = true;
+if (ok) {
+add("sys", "送信できました。返事は Muse アプリのチャットに届きます。");
+} else {
+add("sys", "送信に失敗しました。ハブが保留するので、次にハブを開いたとき自動で再送されます。");
+}
+};
+
+input.addEventListener("keydown", function (e) {
+if (e.key === "Enter" &&!e.shiftKey) {
+e.preventDefault();
+document.getElementById("bar").requestSubmit();
+}
+});
+
+var clearBtn = document.getElementById("clear");
+var armed = false, armTimer = null;
+clearBtn.addEventListener("click", function () {
+if (!armed) {
+armed = true;
+clearBtn.textContent = "本当に消す？";
+armTimer = setTimeout(function () {
+armed = false; clearBtn.textContent = "履歴を消す";
+}, 3000);
+return;
+}
+clearTimeout(armTimer);
+armed = false;
+clearBtn.textContent = "履歴を消す";
+msgs = [];
+save();
+add("sys", "履歴を消しました。");
+});
+})();
+</script>
+</body>
+</html>
