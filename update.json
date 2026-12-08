@@ -1,1 +1,1 @@
-{"apkUrl":"https://raw.githubusercontent.com/MisakiSahashi/muse-hub/b3a88a4505cd998969bffa984e25c6cf63fdbfac/MuseHub.apk","notes":"Tailscale直結に対応しました。ハブの長押しメニュー「📡 直結設定」で接続コードを確認してください。","versionCode":15,"versionName":"2.0"}
+{"apkUrl":"https://raw.githubusercontent.com/MisakiSahashi/muse-hub/2ca187251ee98cbeee562ebb33ce00fd6dc20457/MuseHub.apk","notes":"直結サーバーの起動を確実にしました（応答なしの不具合対策）。","versionCode":16,"versionName":"2.1"}
