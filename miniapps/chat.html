@@ -339,7 +339,6 @@ function sendToMuse(text) {
 showTyping(true);
 if (window.MuseBridge && MuseBridge.linkSend && MuseBridge.linkReady && MuseBridge.linkReady()) {
 MuseBridge.linkSend(text);
-pushMsg("muse", "sys", "送信しました。返事はこのチャットに届きます。");
 return;
 }
 var recent = loadHist("muse").slice(-7);
@@ -352,10 +351,6 @@ var mark = "";
 var body = mark + "\n\n最近のやりとり:\n" + lines.join("\n") + "\n\n新しいメッセージ: " + text;
 if (window.MuseBridge && MuseBridge.postToClaude) {
 MuseBridge.postToClaude(mark + "Muse チャット", body);
-setTimeout(function () {
-if (!window.__museResultSeen) pushMsg("muse", "sys", "送信処理をしました（結果は画面に出る通知を確認してね）。返事はこのチャットに届きます。");
-window.__museResultSeen = false;
-}, 4000);
 } else {
 showTyping(false);
 pushMsg("muse", "sys", "このチャットの送信には Muse Hub v1.10 以上が必要です。ハブを更新してください。");
@@ -363,8 +358,7 @@ pushMsg("muse", "sys", "このチャットの送信には Muse Hub v1.10 以上�
 }
 window.__museOnSendResult = function (ok) {
 window.__museResultSeen = true;
-if (!ok) showTyping(false);
-pushMsg("muse", "sys", ok? "送信できました。返事はこのチャットに届きます。": "送信に失敗しました。ハブが保留するので、次にハブを開いたとき自動で再送されます。");
+if (!ok) { showTyping(false); pushMsg("muse", "sys", "送信に失敗しました。ハブが保留するので、次にハブを開いたとき自動で再送されます。"); }
 };
 
 // Museの返事はハブ（v1.12+）がこのコールバックで渡す。idで二重表示を防ぐ。
