@@ -89,7 +89,7 @@ msgsEl.scrollTop = msgsEl.scrollHeight;
 }
 
 if (msgs.length === 0) {
-add("Muse", "こんにちは、Museです。ここに書いて送信すると、GitHub経由で私に届きます。返事は Muse アプリのチャットに届くので、そちらで確認してね。");
+add("Muse", "こんにちは、Museです。ここに書いて送信すると私に届いて、返事はこのチャットの中に届きます。受け取ってから返事まで数分かかることがあるので、気長に待ってね。");
 } else {
 render();
 }
@@ -115,7 +115,7 @@ if (window.MuseBridge && MuseBridge.postToClaude) {
 MuseBridge.postToClaude(mark + "Muse チャット", body);
 setTimeout(function () {
 if (!window.__museResultSeen) {
-add("sys", "送信処理をしました（結果は画面に出る通知を確認してね）。返事は Muse アプリのチャットに届きます。");
+add("sys", "送信処理をしました（結果は画面に出る通知を確認してね）。返事はこのチャットに届きます。");
 }
 window.__museResultSeen = false;
 }, 4000);
@@ -127,11 +127,28 @@ add("sys", "このチャットの送信には Muse Hub v1.10 以上が必要で�
 window.__museOnSendResult = function (ok) {
 window.__museResultSeen = true;
 if (ok) {
-add("sys", "送信できました。返事は Muse アプリのチャットに届きます。");
+add("sys", "送信できました。返事はこのチャットに届きます。");
 } else {
 add("sys", "送信に失敗しました。ハブが保留するので、次にハブを開いたとき自動で再送されます。");
 }
 };
+
+// Muse's replies are delivered by the hub (v1.12+) through this
+// callback; ids keep each reply from being shown twice.
+var REPLIES_KEY = "musechat_reply_ids_v1";
+var seenReplies = {};
+try { seenReplies = JSON.parse(localStorage.getItem(REPLIES_KEY) || "{}"); } catch (e) { seenReplies = {}; }
+window.__museOnReply = function (replies) {
+(replies || []).forEach(function (r) {
+if (seenReplies[r.id]) return;
+seenReplies[r.id] = 1;
+add("Muse", r.text);
+});
+try { localStorage.setItem(REPLIES_KEY, JSON.stringify(seenReplies)); } catch (e) {}
+};
+if (window.MuseBridge && MuseBridge.chatSyncNow) {
+try { MuseBridge.chatSyncNow(); } catch (e) {}
+}
 
 input.addEventListener("keydown", function (e) {
 if (e.key === "Enter" &&!e.shiftKey) {
