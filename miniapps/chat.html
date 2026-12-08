@@ -13,7 +13,7 @@ body { font-family: sans-serif; background: #eef1f6; color: #1c2430; height: 100
 
 /* ---------- 共通 ---------- */
 header { background: #2f6fed; color: #fff; padding: 12px 14px; display: flex; align-items: center; gap: 10px;}
-header.ttl { font-size: 17px; font-weight: bold; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;}
+header .ttl { font-size: 17px; font-weight: bold; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;}
 header button { background: rgba(255,255,255,.18); color: #fff; border: none; border-radius: 8px; padding: 7px 10px; font-size: 13px; flex-shrink: 0;}
 button { cursor: pointer;}
 
@@ -36,10 +36,10 @@ button { cursor: pointer;}
 /* ---------- チャット ---------- */
 #chatView { height: 100%; display: flex; flex-direction: column;}
 #chatHead { background: #2f6fed; color: #fff; padding: 10px 12px; display: flex; align-items: center; gap: 10px;}
-#chatHead.avatar { width: 38px; height: 38px; font-size: 20px; background: rgba(255,255,255,.2);}
-#chatHead.ttl { flex: 1; min-width: 0;}
-#chatHead.ttl.name { font-size: 16px; font-weight: bold;}
-#chatHead.ttl.status { font-size: 12px; opacity:.9;}
+#chatHead .avatar { width: 38px; height: 38px; font-size: 20px; background: rgba(255,255,255,.2);}
+#chatHead .ttl { flex: 1; min-width: 0;}
+#chatHead .ttl .name { font-size: 16px; font-weight: bold;}
+#chatHead .ttl .status { font-size: 12px; opacity:.9;}
 #chatHead button { background: rgba(255,255,255,.18); color: #fff; border: none; border-radius: 8px; padding: 7px 10px; font-size: 13px;}
 #msgs { flex: 1; overflow-y: auto; padding: 14px 12px; display: flex; flex-direction: column; gap: 8px;}
 .row { display: flex; gap: 7px; align-items: flex-end;}
@@ -306,7 +306,7 @@ return "今日は " + now.getFullYear() + "年" + (now.getMonth() + 1) + "月" +
 if (botId === "dice") {
 if (t.indexOf("コイン")!== -1) return "コイントス…「" + (Math.random() < 0.5? "表": "裏") + "」が出たよ！";
 if (t.indexOf("サイコロ")!== -1) {
-var cnt = 2; var cm = t.match(/(\d+)\s*個/); if (cm) cnt = Math.min(parseInt(cm[1], 10), 5);
+var cnt = 1; var cm = t.match(/(\d+)\s*個/); if (cm) cnt = Math.min(parseInt(cm[1], 10), 5);
 var rolls = []; for (var i = 0; i < cnt; i++) rolls.push(1 + Math.floor(Math.random() * 6));
 return cnt === 1? "サイコロは「" + rolls[0] + "」が出たよ！": "サイコロ" + cnt + "個： " + rolls.join("・") + "（合計 " + rolls.reduce(function (a, b) { return a + b;}, 0) + "）だよ！";
 }
@@ -347,10 +347,9 @@ if (m.from === "me") return "私: " + m.text;
 if (m.from === "bot") return "Muse: " + m.text;
 return "";
 }).filter(Boolean);
-var mark = "";
-var body = mark + "\n\n最近のやりとり:\n" + lines.join("\n") + "\n\n新しいメッセージ: " + text;
+var body = "最近のやりとり:\n" + lines.join("\n") + "\n\n新しいメッセージ: " + text;
 if (window.MuseBridge && MuseBridge.postToClaude) {
-MuseBridge.postToClaude(mark + "Muse チャット", body);
+MuseBridge.postToClaude("Muse チャット", body);
 } else {
 showTyping(false);
 pushMsg("muse", "sys", "このチャットの送信には Muse Hub v1.10 以上が必要です。ハブを更新してください。");
