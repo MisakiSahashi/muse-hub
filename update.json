@@ -1,1 +1,1 @@
-{"apkUrl":"https://raw.githubusercontent.com/MisakiSahashi/muse-hub/main/MuseHub.apk","notes":"Museに依頼の送信をGitHub経由に変更。共有シートや貼り付けなしで、ブラウザのボタンを1回押すだけになりました。","versionCode":8,"versionName":"1.7"}
+{"apkUrl":"https://raw.githubusercontent.com/MisakiSahashi/muse-hub/b9e714717eb9ac6664747440d398b434e43d1e9f/MuseHub.apk","notes":"アップデート確認が古い情報を掴む問題を修正（取得先をGitHub APIに変更）。Museに依頼のGitHub送信は v1.7 のまま使えます。","versionCode":9,"versionName":"1.8"}
