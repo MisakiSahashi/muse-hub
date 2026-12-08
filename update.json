@@ -1,1 +1,1 @@
-{"apkUrl":"https://raw.githubusercontent.com/MisakiSahashi/muse-hub/2ca187251ee98cbeee562ebb33ce00fd6dc20457/MuseHub.apk","notes":"直結サーバーの起動を確実にしました（応答なしの不具合対策）。","versionCode":16,"versionName":"2.1"}
+{"apkUrl":"https://raw.githubusercontent.com/MisakiSahashi/muse-hub/e39ae8eba767707230f8d018840f48d8e7b15beb/MuseHub.apk","notes":"直結の診断機能を追加（サーバーログ表示と疎通テスト）。","versionCode":17,"versionName":"2.2"}
