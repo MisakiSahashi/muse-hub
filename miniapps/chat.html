@@ -8,181 +8,399 @@
 <style>
 * { box-sizing: border-box; margin: 0; padding: 0;}
 html, body { height: 100%;}
-body {
-font-family: sans-serif; background: #f2f4f7; color: #1c2430;
-display: flex; flex-direction: column; height: 100%;
-}
-header {
-background: #2f6fed; color: #fff; padding: 12px 16px;
-display: flex; align-items: center; gap: 8px;
-}
-header.title { font-size: 17px; font-weight: bold; flex: 1;}
-header button {
-background: rgba(255,255,255,.18); color: #fff; border: none;
-border-radius: 8px; padding: 6px 10px; font-size: 12px;
-}
+body { font-family: sans-serif; background: #eef1f6; color: #1c2430; height: 100%;}
+.hidden { display: none!important;}
+
+/* ---------- 共通 ---------- */
+header { background: #2f6fed; color: #fff; padding: 12px 14px; display: flex; align-items: center; gap: 10px;}
+header.ttl { font-size: 17px; font-weight: bold; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;}
+header button { background: rgba(255,255,255,.18); color: #fff; border: none; border-radius: 8px; padding: 7px 10px; font-size: 13px; flex-shrink: 0;}
+button { cursor: pointer;}
+
+/* ---------- ボット一覧 ---------- */
+#listView { height: 100%; display: flex; flex-direction: column;}
+#botSearch { margin: 10px 12px 4px; padding: 10px 14px; border: 1px solid #c9d2dd; border-radius: 20px; font-size: 15px; outline: none; background: #fff;}
+#botList { flex: 1; overflow-y: auto; padding: 6px 12px 16px; display: flex; flex-direction: column; gap: 10px;}
+.botcard { display: flex; gap: 12px; align-items: center; background: #fff; border: 1px solid #dde3ea; border-radius: 16px; padding: 13px 12px; text-align: left; width: 100%; font-family: sans-serif;}
+.botcard:active { background: #eaf1ff;}
+.avatar { width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; flex-shrink: 0; background: #eaf1ff;}
+.botinfo { flex: 1; min-width: 0;}
+.botname { font-size: 16px; font-weight: bold; display: flex; align-items: center; gap: 6px;}
+.dot { width: 8px; height: 8px; border-radius: 50%; background: #22a06b; display: inline-block;}
+.dot.off { background: #b0b8c4;}
+.botdesc { font-size: 13px; color: #5b6675; margin-top: 2px;}
+.botlast { font-size: 12px; color: #8a94a3; margin-top: 3px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;}
+.badge { background: #e5484d; color: #fff; border-radius: 12px; min-width: 22px; height: 22px; padding: 0 6px; font-size: 12px; font-weight: bold; display: flex; align-items: center; justify-content: center; flex-shrink: 0;}
+.listfoot { text-align: center; color: #8a94a3; font-size: 12px; padding: 4px 16px 12px;}
+
+/* ---------- チャット ---------- */
+#chatView { height: 100%; display: flex; flex-direction: column;}
+#chatHead { background: #2f6fed; color: #fff; padding: 10px 12px; display: flex; align-items: center; gap: 10px;}
+#chatHead.avatar { width: 38px; height: 38px; font-size: 20px; background: rgba(255,255,255,.2);}
+#chatHead.ttl { flex: 1; min-width: 0;}
+#chatHead.ttl.name { font-size: 16px; font-weight: bold;}
+#chatHead.ttl.status { font-size: 12px; opacity:.9;}
+#chatHead button { background: rgba(255,255,255,.18); color: #fff; border: none; border-radius: 8px; padding: 7px 10px; font-size: 13px;}
 #msgs { flex: 1; overflow-y: auto; padding: 14px 12px; display: flex; flex-direction: column; gap: 8px;}
-.row { display: flex;}
+.row { display: flex; gap: 7px; align-items: flex-end;}
 .row.me { justify-content: flex-end;}
 .row.sys { justify-content: center;}
-.bubble {
-max-width: 82%; padding: 9px 12px; border-radius: 16px;
-font-size: 15px; line-height: 1.45; white-space: pre-wrap; word-break: break-word;
-}
+.miniavatar { width: 28px; height: 28px; border-radius: 50%; background: #fff; border: 1px solid #dde3ea; display: flex; align-items: center; justify-content: center; font-size: 15px; flex-shrink: 0;}
+.bubble { max-width: 78%; padding: 9px 12px; border-radius: 16px; font-size: 15px; line-height: 1.45; white-space: pre-wrap; word-break: break-word;}
 .me.bubble { background: #2f6fed; color: #fff; border-bottom-right-radius: 4px;}
-.claude.bubble { background: #fff; border: 1px solid #dde3ea; border-bottom-left-radius: 4px;}
-.sys.bubble { background: transparent; color: #7a8699; font-size: 12px; text-align: center;}
-form {
-display: flex; gap: 8px; padding: 10px; background: #fff;
-border-top: 1px solid #dde3ea; align-items: flex-end;
-}
-textarea {
-flex: 1; border: 1px solid #c9d2dd; border-radius: 18px;
-padding: 10px 14px; font-size: 15px; resize: none; max-height: 110px;
-font-family: sans-serif; outline: none;
-}
-#send {
-background: #2f6fed; color: #fff; border: none; border-radius: 18px;
-padding: 11px 16px; font-size: 15px; font-weight: bold;
-}
+.bot.bubble { background: #fff; border: 1px solid #dde3ea; border-bottom-left-radius: 4px;}
+.sys.bubble { background: transparent; color: #7a8699; font-size: 12px; text-align: center; max-width: 95%;}
+.time { font-size: 10px; color: #9aa4b2; flex-shrink: 0; padding-bottom: 3px;}
+.typing.bubble { color: #7a8699;}
+.typing.bubble span { animation: blink 1.2s infinite;}
+.typing.bubble span:nth-child(2) { animation-delay:.2s;}
+.typing.bubble span:nth-child(3) { animation-delay:.4s;}
+@keyframes blink { 0%, 100% { opacity:.2;} 50% { opacity: 1;}}
+#chips { display: flex; gap: 6px; overflow-x: auto; padding: 8px 10px 0; background: #fff;}
+#chips button { flex-shrink: 0; border: 1px solid #c9d2dd; background: #f2f5fa; border-radius: 16px; padding: 6px 12px; font-size: 13px; color: #2f6fed;}
+form { display: flex; gap: 8px; padding: 10px; background: #fff; border-top: 1px solid #dde3ea; align-items: flex-end;}
+textarea { flex: 1; border: 1px solid #c9d2dd; border-radius: 18px; padding: 10px 14px; font-size: 15px; resize: none; max-height: 110px; font-family: sans-serif; outline: none;}
+#send { background: #2f6fed; color: #fff; border: none; border-radius: 18px; padding: 11px 16px; font-size: 15px; font-weight: bold;}
 #send:disabled { background: #a9c0ee;}
+#toast { position: fixed; left: 50%; bottom: 90px; transform: translateX(-50%); background: rgba(0,0,0,.8); color: #fff; padding: 8px 16px; border-radius: 20px; font-size: 13px; z-index: 10;}
 </style>
 </head>
 <body>
-<header>
-<div class="title">💬 Muse チャット</div>
+
+<!-- ボット一覧 -->
+<div id="listView">
+<header><div class="ttl">💬 Muse チャット</div></header>
+<input id="botSearch" type="search" placeholder="ボットを検索">
+<div id="botList"></div>
+<div class="listfoot">Museは直結で私に届くよ。ほかのボットはこの端末の中で即答するよ。</div>
+</div>
+
+<!-- チャット -->
+<div id="chatView" class="hidden">
+<div id="chatHead">
+<button id="back" type="button">‹ 戻る</button>
+<div class="avatar" id="chatAvatar">🤖</div>
+<div class="ttl"><div class="name" id="chatName">Muse</div><div class="status" id="chatStatus"></div></div>
 <button id="clear" type="button">履歴を消す</button>
-</header>
+</div>
 <div id="msgs"></div>
+<div id="chips"></div>
 <form id="bar">
-<textarea id="input" rows="1" placeholder="Museへのメッセージ"></textarea>
+<textarea id="input" rows="1" placeholder="メッセージ"></textarea>
 <button id="send" type="submit">送信</button>
 </form>
+</div>
+<div id="toast" class="hidden"></div>
+
 <script>
 (function () {
-var KEY = "musechat_msgs_v1";
-var msgsEl = document.getElementById("msgs");
-var input = document.getElementById("input");
-var msgs = [];
-try { msgs = JSON.parse(localStorage.getItem(KEY) || "[]");} catch (e) { msgs = [];}
+"use strict";
+var $ = function (id) { return document.getElementById(id);};
+var listView = $("listView"), chatView = $("chatView"), botListEl = $("botList"),
+msgsEl = $("msgs"), input = $("input"), chipsEl = $("chips");
 
-function save() { try { localStorage.setItem(KEY, JSON.stringify(msgs));} catch (e) {}}
+var BOTS = [
+{ id: "muse", icon: "🤖", name: "Muse", desc: "メイン。何でも相談して。私が直接返事するよ。", status: "オンライン・直結", online: true,
+chips: ["今日の調子は？", "アイデアちょうだい", "アプリを直して"], greet: "こんにちは、Museです。ここに書いて送信すると私に届いて、返事はこのチャットの中に届きます。直結（Tailscale）がつながっているときは、だいたい1分以内に返事します。"},
+{ id: "calc", icon: "🧮", name: "計算ボット", desc: "計算・割り勘・消費税。オフラインで即答。", status: "オフラインで即答", online: true,
+chips: ["1200÷3", "1000の20%", "1200を3人で割り勘"], greet: "計算ボットだよ。式をそのまま送ってみて。例：1200÷3、1000の20%、1200を3人で割り勘。"},
+{ id: "memo", icon: "📝", name: "メモボット", desc: "「覚えて：〜」でメモ。あとで一覧で見られるよ。", status: "オフラインで即答", online: true,
+chips: ["メモ見せて", "覚えて：牛乳を買う"], greet: "メモボットだよ。「覚えて：牛乳を買う」みたいに送ると覚えるよ。「メモ見せて」で一覧を出すよ。"},
+{ id: "today", icon: "📅", name: "今日ボット", desc: "今日の日付・曜日・あと何日。", status: "オフラインで即答", online: true,
+chips: ["今日は何日？", "今日は何曜日？", "あと何日？"], greet: "今日ボットだよ。「今日は何曜日？」「2027年1月1日まであと何日？」みたいに聞いてみて。"},
+{ id: "dice", icon: "🎲", name: "サイコロボット", desc: "サイコロ・コイン・ランダムで決める。", status: "オフラインで即答", online: true,
+chips: ["サイコロ", "コイントス", "ラーメン カレー 寿司から選んで"], greet: "サイコロボットだよ。「サイコロ」「コイントス」「A B C から選んで」みたいに送ってみて。"}
+];
+function botById(id) { for (var i = 0; i < BOTS.length; i++) if (BOTS[i].id === id) return BOTS[i]; return BOTS[0];}
 
-function add(from, text) {
-msgs.push({ from: from, text: text});
-save();
-render();
+var currentBot = null;
+var histories = {}; // botId -> [{from, text, ts}]
+var unread = {}; // botId -> count
+try { unread = JSON.parse(localStorage.getItem("musechat_v5_unread") || "{}");} catch (e) { unread = {};}
+
+function histKey(id) { return "musechat_v5_hist_" + id;}
+function loadHist(id) {
+if (histories[id]) return histories[id];
+var h = [];
+try { h = JSON.parse(localStorage.getItem(histKey(id)) || "[]");} catch (e) { h = [];}
+// v1からの移行：Museの旧履歴を引き継ぐ
+if (id === "muse" && h.length === 0) {
+try {
+var old = JSON.parse(localStorage.getItem("musechat_msgs_v1") || "[]");
+h = old.map(function (m) { return { from: m.from === "me"? "me": (m.from === "sys"? "sys": "bot"), text: m.text, ts: Date.now()};});
+} catch (e) {}
 }
+histories[id] = h;
+return h;
+}
+function saveHist(id) { try { localStorage.setItem(histKey(id), JSON.stringify(histories[id] || []));} catch (e) {}}
+function saveUnread() { try { localStorage.setItem("musechat_v5_unread", JSON.stringify(unread));} catch (e) {}}
+function fmtTime(ts) { var d = new Date(ts || Date.now()); return ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2);}
+function toast(text) {
+var t = $("toast"); t.textContent = text; t.classList.remove("hidden");
+setTimeout(function () { t.classList.add("hidden");}, 1600);
+}
+function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");}
 
-function render() {
+/* ---------- ボット一覧 ---------- */
+function renderList(filter) {
+botListEl.innerHTML = "";
+var q = (filter || "").trim();
+var shown = 0;
+BOTS.forEach(function (b) {
+if (q && (b.name + b.desc).indexOf(q) === -1) return;
+shown++;
+var h = loadHist(b.id);
+var last = h.length? h[h.length - 1]: null;
+var card = document.createElement("button");
+card.className = "botcard"; card.type = "button";
+var html = '<div class="avatar">' + b.icon + '</div><div class="botinfo">'
++ '<div class="botname">' + esc(b.name) + ' <span class="dot' + (b.online? "": " off") + '"></span></div>'
++ '<div class="botdesc">' + esc(b.desc) + '</div>'
++ '<div class="botlast">' + (last? esc(last.text): "まだ会話なし") + '</div></div>';
+if (unread[b.id]) html += '<div class="badge">' + unread[b.id] + '</div>';
+card.innerHTML = html;
+card.addEventListener("click", function () { openChat(b.id);});
+botListEl.appendChild(card);
+});
+if (!shown) {
+var p = document.createElement("div");
+p.className = "listfoot"; p.textContent = "「" + q + "」に合うボットがなかったよ。";
+botListEl.appendChild(p);
+}
+}
+$("botSearch").addEventListener("input", function () { renderList(this.value);});
+
+/* ---------- チャット画面 ---------- */
+function openChat(id) {
+currentBot = botById(id);
+unread[id] = 0; saveUnread();
+listView.classList.add("hidden"); chatView.classList.remove("hidden");
+$("chatAvatar").textContent = currentBot.icon;
+$("chatName").textContent = currentBot.name;
+$("chatStatus").textContent = currentBot.status;
+input.placeholder = currentBot.id === "muse"? "Museへのメッセージ": currentBot.name + "へのメッセージ";
+chipsEl.innerHTML = "";
+currentBot.chips.forEach(function (c) {
+var b = document.createElement("button"); b.type = "button"; b.textContent = c;
+b.addEventListener("click", function () { input.value = c; input.focus();});
+chipsEl.appendChild(b);
+});
+var h = loadHist(id);
+if (h.length === 0) { pushMsg(id, "bot", currentBot.greet);}
+renderMsgs();
+}
+$("back").addEventListener("click", function () {
+currentBot = null;
+chatView.classList.add("hidden"); listView.classList.remove("hidden");
+renderList($("botSearch").value);
+});
+
+function pushMsg(botId, from, text) {
+var h = loadHist(botId);
+h.push({ from: from, text: text, ts: Date.now()});
+saveHist(botId);
+if (currentBot && currentBot.id === botId) renderMsgs();
+else if (from === "bot") { unread[botId] = (unread[botId] || 0) + 1; saveUnread(); renderList($("botSearch").value);}
+}
+function renderMsgs() {
+if (!currentBot) return;
 msgsEl.innerHTML = "";
-msgs.forEach(function (m) {
+loadHist(currentBot.id).forEach(function (m) {
 var row = document.createElement("div");
-row.className = "row " + m.from;
-var b = document.createElement("div");
-b.className = "bubble";
-b.textContent = m.text;
+row.className = "row " + (m.from === "me"? "me": m.from === "sys"? "sys": "bot");
+if (m.from === "bot") {
+var av = document.createElement("div"); av.className = "miniavatar"; av.textContent = currentBot.icon;
+row.appendChild(av);
+}
+var b = document.createElement("div"); b.className = "bubble"; b.textContent = m.text;
+b.addEventListener("click", function () {
+try { if (navigator.clipboard) navigator.clipboard.writeText(m.text); toast("コピーしたよ");}
+catch (e) { toast("コピーできなかった");}
+});
 row.appendChild(b);
+if (m.from!== "sys") { var t = document.createElement("div"); t.className = "time"; t.textContent = fmtTime(m.ts); row.appendChild(t);}
 msgsEl.appendChild(row);
 });
 msgsEl.scrollTop = msgsEl.scrollHeight;
 }
-
-if (msgs.length === 0) {
-add("Muse", "こんにちは、Museです。ここに書いて送信すると私に届いて、返事はこのチャットの中に届きます。直結（Tailscale）がつながっているときは、だいたい1分以内に返事します。");
-} else {
-render();
+var typingEl = null;
+function showTyping(on) {
+if (on &&!typingEl) {
+typingEl = document.createElement("div");
+typingEl.className = "row bot typing";
+typingEl.innerHTML = '<div class="miniavatar">' + currentBot.icon + '</div><div class="bubble"><span>●</span> <span>●</span> <span>●</span></div>';
+msgsEl.appendChild(typingEl); msgsEl.scrollTop = msgsEl.scrollHeight;
+} else if (!on && typingEl) { typingEl.remove(); typingEl = null;}
 }
 
-document.getElementById("bar").addEventListener("submit", function (e) {
+/* ---------- ローカルボット ---------- */
+function toHalf(s) { return s.replace(/[０-９．]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0xFEE0);});}
+function evalExpr(expr) {
+var e = toHalf(expr).replace(/×/g, "*").replace(/÷/g, "/").replace(/,/g, "").replace(/\s+/g, "");
+e = e.replace(/(\d+(?:\.\d+)?)%/g, "($1/100)");
+if (!/^[0-9+\-*/().]+$/.test(e) ||!e) return null;
+try { var v = Function("return (" + e + ")")(); return (typeof v === "number" && isFinite(v))? v: null;} catch (err) { return null;}
+}
+function fmtNum(v) { return Math.abs(v - Math.round(v)) < 1e-9? String(Math.round(v)): String(Math.round(v * 10000) / 10000);}
+
+function getMemos() { try { return JSON.parse(localStorage.getItem("musechat_memos_v1") || "[]");} catch (e) { return [];}}
+function setMemos(m) { try { localStorage.setItem("musechat_memos_v1", JSON.stringify(m));} catch (e) {}}
+
+function answerLocal(botId, text) {
+var t = text.trim();
+if (botId === "calc") {
+var m;
+if ((m = t.match(/([0-9０-９.,]+)\s*を\s*([0-9０-９]+)\s*人で割り勘/))) {
+var total = evalExpr(m[1]), n = parseInt(toHalf(m[2]), 10);
+if (total!== null && n > 0) return fmtNum(total) + "円を" + n + "人で割ると、1人 " + fmtNum(total / n) + "円だよ。";
+}
+if ((m = t.match(/([0-9０-９.,]+)\s*の\s*([0-9０-９.]+)\s*%/))) {
+var base = evalExpr(m[1]), pct = parseFloat(toHalf(m[2]));
+if (base!== null &&!isNaN(pct)) return fmtNum(base) + "の" + pct + "%は " + fmtNum(base * pct / 100) + " だよ。";
+}
+if (t.indexOf("消費税")!== -1) {
+var num = t.match(/[0-9０-９.,]+/);
+if (num) { var v = evalExpr(num[0]); if (v!== null) return fmtNum(v) + "円の消費税10%込みは " + fmtNum(v * 1.1) + "円、税抜きは " + fmtNum(v) + "円だよ。";}
+}
+var exprText = toHalf(t).replace(/[？?。!！\s]+$/g, "");
+var v = evalExpr(exprText);
+if (v!== null) return exprText + " = " + fmtNum(v) + " だよ。";
+return "計算できなかった…。式をそのまま送ってみて。例：1200÷3、1000の20%、1200を3人で割り勘。";
+}
+if (botId === "memo") {
+var memos = getMemos();
+var mm;
+if ((mm = t.match(/^(?:覚えて|メモ)[:：]\s*(.+)/))) { memos.push({ text: mm[1], ts: Date.now()}); setMemos(memos); return "覚えたよ。「" + mm[1] + "」 (" + memos.length + "件目)";}
+if (t.indexOf("メモ見せて")!== -1 || t.indexOf("メモ一覧")!== -1 || t.indexOf("メモを教えて")!== -1) {
+if (!memos.length) return "メモはまだないよ。「覚えて：〜」で追加してみて。";
+return "メモ一覧だよ：\n" + memos.map(function (x, i) { return (i + 1) + ". " + x.text;}).join("\n");
+}
+if (t.indexOf("メモ")!== -1 && (t.indexOf("全部消して")!== -1 || t.indexOf("全部消す")!== -1)) { setMemos([]); return "メモを全部消したよ。";}
+if ((mm = t.match(/メモ\s*(\d+)\s*(?:番)?\s*(?:を)?消して/))) {
+var idx = parseInt(mm[1], 10) - 1;
+if (memos[idx]) { var gone = memos.splice(idx, 1)[0]; setMemos(memos); return "「" + gone.text + "」を消したよ。";}
+return "その番号のメモはないよ。";
+}
+return "「覚えて：〜」でメモを追加、「メモ見せて」で一覧、「メモ3番を消して」で削除できるよ。";
+}
+if (botId === "today") {
+var now = new Date();
+var wd = ["日", "月", "火", "水", "木", "金", "土"][now.getDay()];
+if (t.indexOf("何時")!== -1 || t.indexOf("今何時")!== -1) return "今は " + fmtTime(Date.now()) + " だよ。";
+if (t.indexOf("何曜日")!== -1) return "今日は" + wd + "曜日だよ。";
+var dm;
+var target = null;
+if ((dm = t.match(/(\d{4})[年\-\/](\d{1,2})[月\-\/](\d{1,2})/))) target = new Date(+dm[1], +dm[2] - 1, +dm[3]);
+else if ((dm = t.match(/(\d{1,2})月(\d{1,2})日/))) {
+target = new Date(now.getFullYear(), +dm[1] - 1, +dm[2]);
+if (target < new Date(now.getFullYear(), now.getMonth(), now.getDate())) target.setFullYear(now.getFullYear() + 1);
+}
+if (target && t.indexOf("あと何日")!== -1) {
+var days = Math.round((new Date(target.getFullYear(), target.getMonth(), target.getDate()) - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 86400000);
+return target.getFullYear() + "年" + (target.getMonth() + 1) + "月" + target.getDate() + "日まで、あと" + days + "日だよ。";
+}
+if (t.indexOf("今日")!== -1 || t.indexOf("何日")!== -1) return "今日は " + now.getFullYear() + "年" + (now.getMonth() + 1) + "月" + now.getDate() + "日（" + wd + "曜日）だよ。";
+return "今日は " + now.getFullYear() + "年" + (now.getMonth() + 1) + "月" + now.getDate() + "日（" + wd + "曜日）だよ。「あと何日？」は日付も一緒に送ってみて。例：2027年1月1日まであと何日？";
+}
+if (botId === "dice") {
+if (t.indexOf("コイン")!== -1) return "コイントス…「" + (Math.random() < 0.5? "表": "裏") + "」が出たよ！";
+if (t.indexOf("サイコロ")!== -1) {
+var cnt = 2; var cm = t.match(/(\d+)\s*個/); if (cm) cnt = Math.min(parseInt(cm[1], 10), 5);
+var rolls = []; for (var i = 0; i < cnt; i++) rolls.push(1 + Math.floor(Math.random() * 6));
+return cnt === 1? "サイコロは「" + rolls[0] + "」が出たよ！": "サイコロ" + cnt + "個： " + rolls.join("・") + "（合計 " + rolls.reduce(function (a, b) { return a + b;}, 0) + "）だよ！";
+}
+var pick = t.match(/(?:選んで|決めて|から選んで)[:：]?\s*(.+)/) || t.match(/^(.+)\s*から選んで/);
+var opts = null;
+if (pick) opts = pick[1].split(/[\s、,，・]+/).filter(Boolean);
+else if (/[、\s]/.test(t)) opts = t.replace(/[？?。!！]+$/g, "").split(/[\s、,，・]+/).filter(Boolean);
+if (opts && opts.length >= 2) return "「" + opts[Math.floor(Math.random() * opts.length)] + "」に決まり！（" + opts.join("・") + "の中から選んだよ）";
+return "「サイコロ」「コイントス」「ラーメン カレー 寿司から選んで」みたいに送ってみて。";
+}
+return null;
+}
+
+/* ---------- 送信 ---------- */
+$("bar").addEventListener("submit", function (e) {
 e.preventDefault();
 var text = input.value.trim();
-if (!text) return;
+if (!text ||!currentBot) return;
 input.value = "";
-add("me", text);
+pushMsg(currentBot.id, "me", text);
+if (currentBot.id === "muse") { sendToMuse(text); return;}
+showTyping(true);
+setTimeout(function () {
+showTyping(false);
+pushMsg(currentBot.id, "bot", answerLocal(currentBot.id, text) || "うまく答えられなかった…。もう少し短く送ってみて。");
+}, 350);
+});
 
-// Direct link first (hub v2.0+): the message queues on this device and
-// Muse picks it up over Tailscale; replies are pushed back here.
+function sendToMuse(text) {
+showTyping(true);
 if (window.MuseBridge && MuseBridge.linkSend && MuseBridge.linkReady && MuseBridge.linkReady()) {
 MuseBridge.linkSend(text);
-add("sys", "送信しました。返事はこのチャットに届きます。");
+pushMsg("muse", "sys", "送信しました。返事はこのチャットに届きます。");
 return;
 }
-
-var recent = msgs.slice(-7);
+var recent = loadHist("muse").slice(-7);
 var lines = recent.map(function (m) {
 if (m.from === "me") return "私: " + m.text;
-if (m.from === "Muse") return "Muse: " + m.text;
+if (m.from === "bot") return "Muse: " + m.text;
 return "";
 }).filter(Boolean);
-var mark = "\u3010" + "Muse Hub チャット" + "\u3011";
-var body = mark + "\n\n最近のやりとり:\n" + lines.join("\n")
-+ "\n\n新しいメッセージ: " + text;
-
+var mark = "";
+var body = mark + "\n\n最近のやりとり:\n" + lines.join("\n") + "\n\n新しいメッセージ: " + text;
 if (window.MuseBridge && MuseBridge.postToClaude) {
 MuseBridge.postToClaude(mark + "Muse チャット", body);
 setTimeout(function () {
-if (!window.__museResultSeen) {
-add("sys", "送信処理をしました（結果は画面に出る通知を確認してね）。返事はこのチャットに届きます。");
-}
+if (!window.__museResultSeen) pushMsg("muse", "sys", "送信処理をしました（結果は画面に出る通知を確認してね）。返事はこのチャットに届きます。");
 window.__museResultSeen = false;
 }, 4000);
 } else {
-add("sys", "このチャットの送信には Muse Hub v1.10 以上が必要です。ハブを更新してください。");
+showTyping(false);
+pushMsg("muse", "sys", "このチャットの送信には Muse Hub v1.10 以上が必要です。ハブを更新してください。");
 }
-});
-
+}
 window.__museOnSendResult = function (ok) {
 window.__museResultSeen = true;
-if (ok) {
-add("sys", "送信できました。返事はこのチャットに届きます。");
-} else {
-add("sys", "送信に失敗しました。ハブが保留するので、次にハブを開いたとき自動で再送されます。");
-}
+if (!ok) showTyping(false);
+pushMsg("muse", "sys", ok? "送信できました。返事はこのチャットに届きます。": "送信に失敗しました。ハブが保留するので、次にハブを開いたとき自動で再送されます。");
 };
 
-// Muse's replies are delivered by the hub (v1.12+) through this
-// callback; ids keep each reply from being shown twice.
+// Museの返事はハブ（v1.12+）がこのコールバックで渡す。idで二重表示を防ぐ。
 var REPLIES_KEY = "musechat_reply_ids_v1";
 var seenReplies = {};
-try { seenReplies = JSON.parse(localStorage.getItem(REPLIES_KEY) || "{}"); } catch (e) { seenReplies = {}; }
+try { seenReplies = JSON.parse(localStorage.getItem(REPLIES_KEY) || "{}");} catch (e) { seenReplies = {};}
 window.__museOnReply = function (replies) {
 (replies || []).forEach(function (r) {
 if (seenReplies[r.id]) return;
 seenReplies[r.id] = 1;
-add("Muse", r.text);
+showTyping(false);
+pushMsg("muse", "bot", r.text);
 });
-try { localStorage.setItem(REPLIES_KEY, JSON.stringify(seenReplies)); } catch (e) {}
+try { localStorage.setItem(REPLIES_KEY, JSON.stringify(seenReplies));} catch (e) {}
 };
-if (window.MuseBridge && MuseBridge.chatSyncNow) {
-try { MuseBridge.chatSyncNow(); } catch (e) {}
-}
+if (window.MuseBridge && MuseBridge.chatSyncNow) { try { MuseBridge.chatSyncNow();} catch (e) {}}
 
 input.addEventListener("keydown", function (e) {
-if (e.key === "Enter" &&!e.shiftKey) {
-e.preventDefault();
-document.getElementById("bar").requestSubmit();
-}
+if (e.key === "Enter" &&!e.shiftKey) { e.preventDefault(); $("bar").requestSubmit();}
 });
 
-var clearBtn = document.getElementById("clear");
+var clearBtn = $("clear");
 var armed = false, armTimer = null;
 clearBtn.addEventListener("click", function () {
+if (!currentBot) return;
 if (!armed) {
-armed = true;
-clearBtn.textContent = "本当に消す？";
-armTimer = setTimeout(function () {
-armed = false; clearBtn.textContent = "履歴を消す";
-}, 3000);
+armed = true; clearBtn.textContent = "本当に消す？";
+armTimer = setTimeout(function () { armed = false; clearBtn.textContent = "履歴を消す";}, 3000);
 return;
 }
-clearTimeout(armTimer);
-armed = false;
-clearBtn.textContent = "履歴を消す";
-msgs = [];
-save();
-add("sys", "履歴を消しました。");
+clearTimeout(armTimer); armed = false; clearBtn.textContent = "履歴を消す";
+histories[currentBot.id] = []; saveHist(currentBot.id);
+pushMsg(currentBot.id, "sys", "履歴を消しました。");
 });
+
+renderList("");
 })();
 </script>
 </body>
