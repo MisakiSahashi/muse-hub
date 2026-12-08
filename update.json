@@ -1,1 +1,1 @@
-{"apkUrl":"https://raw.githubusercontent.com/MisakiSahashi/muse-hub/20fa32f23d9d8a7045052bed74b777f2f0581d16/MuseHub.apk","notes":"Museに依頼をアプリから直接送信できるようにしました。初回だけ、案内に沿ってトークンを1つ貼ってください。","versionCode":10,"versionName":"1.9"}
+{"apkUrl":"https://raw.githubusercontent.com/MisakiSahashi/muse-hub/70c9b354450ae6c0e32f6da6552c93a13f467ad3/MuseHub.apk","notes":"ミニアプリから直接Claudeへ送れる橋渡し機能を追加（Muse チャット用）。","versionCode":11,"versionName":"1.10"}
