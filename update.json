@@ -1,1 +1,1 @@
-{"apkUrl":"https://raw.githubusercontent.com/MisakiSahashi/muse-hub/4a845644ab7eff217054d86ce6af5c95db9a696a/MuseHub.apk","notes":"ホームを再設計（検索・空状態）。直結サーバーのサイズ上限、チャットの表示修正。","versionCode":18,"versionName":"2.3"}
+{"versionCode": 5, "versionName": "1.4", "apkUrl": "https://raw.githubusercontent.com/MisakiSahashi/muse-hub/17843f6e75f6f8d6ea8fb77dfbe1636e2abcaa7b/MuseHub.apk", "notes": "アプリ内アップデートに対応しました。起動時に新しいバージョンを確認し、この画面からそのまま更新できます。ホーム画面のアイコン表示（v1.3）も含みます。", "sha256": "33ca52b29c16d436dfceb653bc5dea34feb0d8982090f541e93a0222f012ff5a"}
