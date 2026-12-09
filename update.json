@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://raw.githubusercontent.com/MisakiSahashi/muse-hub/307c25942606cbf2fc0d6bff772f489aa23fd1c6/MuseHub.apk",
-  "notes": "ホーム画面に追加したショートカットのアイコンが、各ミニアプリのアイコンになりました（置き直すと反映されます）",
-  "sha256": "7819903621744408da454d535bd4859ed47a77069fc637940b41e4faba866bc6"
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://raw.githubusercontent.com/MisakiSahashi/muse-hub/82bff93a8dfb359addacb68bbf812908f7c09729/MuseHub.apk",
+  "notes": "新しいミニアプリ「フィード」が増えました。AIニュースがカードで届き、届くと通知も出ます",
+  "sha256": "4889387da25bfa8407252ddad3a0f97ed54fbb3d8d05c8e807d1b7ee6b374240"
 }
