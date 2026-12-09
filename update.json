@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apkUrl": "https://raw.githubusercontent.com/MisakiSahashi/muse-hub/82bff93a8dfb359addacb68bbf812908f7c09729/MuseHub.apk",
-  "notes": "新しいミニアプリ「フィード」が増えました。AIニュースがカードで届き、届くと通知も出ます",
-  "sha256": "4889387da25bfa8407252ddad3a0f97ed54fbb3d8d05c8e807d1b7ee6b374240"
+  "versionCode": 11,
+  "versionName": "2.0",
+  "apkUrl": "https://raw.githubusercontent.com/MisakiSahashi/muse-hub/b424d70259e703b3ad3a23f38cb493ab77c1910b/MuseHub.apk",
+  "notes": "フィードと朝ブリーフィングの届け方を作り直しました。ハブが定期的に取りに行く方式になり、アプリを閉じていても届いて通知が出ます。設定に「今すぐ同期」と最終同期時刻も追加",
+  "sha256": "760ece06a5091e3041ae1cb5a8b4952af35846f8fced33aee57183f1912a6bbb"
 }
