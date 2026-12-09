@@ -1,1 +1,7 @@
-{"versionCode": 8, "versionName": "1.7", "apkUrl": "https://raw.githubusercontent.com/MisakiSahashi/muse-hub/00f4205e46eecba2c93443d37762ffe14c843091/MuseHub.apk", "notes": "バックアップ／復元に対応しました。直結リンク経由でミニアプリとリンクのデータを Muse 側に保管でき、必要に応じて復元できます（チャット履歴は端末内保存のため対象外）。リンクの接続状態表示（v1.6）も含みます。", "sha256": "c9433ff3503c5fa0efa8daa5d70dae75831d8e8a3d51147ce790a90b3c5de860"}
+{
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://raw.githubusercontent.com/MisakiSahashi/muse-hub/307c25942606cbf2fc0d6bff772f489aa23fd1c6/MuseHub.apk",
+  "notes": "ホーム画面に追加したショートカットのアイコンが、各ミニアプリのアイコンになりました（置き直すと反映されます）",
+  "sha256": "7819903621744408da454d535bd4859ed47a77069fc637940b41e4faba866bc6"
+}
