@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Microsoftのブラッド・スミス社長、米議会に2027年前半までのAI安全法制定を要請",
+    "summary": "先端モデルの公開前評価などを盛り込んだ、包括的AI安全法の超党派制定を求めた。",
+    "url": "https://kimkj.com/ja/daily-briefing-ja/?mod=document&uid=24651",
+    "source": "KIMKJ.COM AIブリーフィング",
+    "publishedAt": "2026-12-09",
+    "ts": 1796774400000
+  },
+  {
+    "title": "CIAが米AI企業に中国関連の機密情報を共有と報道",
+    "summary": "Washington Postが報道。OpenAIやAnthropicなどの企業名が挙がっている。",
+    "url": "https://note.com/gifted_ixora801/n/n6b668ff12605",
+    "source": "note AIニュース夕刊",
+    "publishedAt": "2026-12-09",
+    "ts": 1796806800000
+  },
+  {
+    "title": "博士課程の学生がClaudeで準惑星候補を発見",
+    "summary": "公開望遠鏡データをClaudeで解析し、準惑星候補の発見につながったとAnthropicが紹介。",
+    "url": "https://cloudflareos.jp/en/news/",
+    "source": "cloudflareos.jp AI News",
+    "publishedAt": "2026-12-09",
+    "ts": 1796785200000
+  },
+  {
+    "title": "Anthropic、暗号攻撃の開発禁止を利用ポリシーに明記",
+    "summary": "12月8日発効のポリシーで、広く使われるシステムへの暗号攻撃の開発を禁止した。",
+    "url": "https://medium.com/@abdulhadijunaidahmedkhan/daily-ai-news-dec-9-the-ban-became-a-contract-and-the-discount-expired-0347e8abe4c1",
+    "source": "Medium Daily AI News",
+    "publishedAt": "2026-12-09",
+    "ts": 1796785200000
+  },
+  {
+    "title": "カリフォルニア州、AIの自己改良制限などの法案を提出",
+    "summary": "自己改良型AIへの制限と、AIラボへの州評価者の配置を求める法案が提出された。",
+    "url": "https://theworldofai.org/this-week-in-ai/",
+    "source": "The World of AI",
+    "publishedAt": "2026-12-08",
+    "ts": 1796698800000
+  },
+  {
+    "title": "OpenAI、重大脆弱性への対応支援を拡大",
+    "summary": "Codexと先端モデルで脆弱性の影響範囲の把握や開示の調整を支援すると発表。",
+    "url": "https://dev.to/autonomous/ai-news-2026-12-08-2bg",
+    "source": "DEV Community",
+    "publishedAt": "2026-12-09",
+    "ts": 1796788860000
+  }
+]
