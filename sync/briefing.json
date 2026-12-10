@@ -1,8 +1,8 @@
 {
-  "title": "12月10日（木）のブリーフィング",
-  "summary": "12月10日（木）\n・Anthropic、Claudeによる暗号解読の利用を制限——未公開モデルが暗号の数学的弱点を発見したことを受けての措置。\n・Microsoftのブラッド・スミス社長、2027年上半期までの包括的AI安全法の制定を米議会に要請。\n・OpenAI、モデルの異常な挙動を検知すると学習を自動停止する仕組みを導入。\n安全へのブレーキが目立つ一日。技術の進み方そのものが問われています。",
-  "url": "https://techxplore.com/news/2026-12-anthropic-restricts-claude-cryptography-mount.html",
+  "title": "12月11日（金）のブリーフィング",
+  "summary": "12月11日（金）\n・Google、企業向けGeminiエージェントを世界展開。定型業務を担う小型エージェント「minis」もプレビュー開始。\n・Anthropic、Claudeで広く使われる暗号を破る新手法の開発を禁止する利用ポリシーに更新。\n・OpenAI、ChatGPTに暴力リスクへの早期介入（警告・会話終了・一時停止）を導入。\n安全対策と実務投入が同時に進んでいます。良い金曜日を。",
+  "url": "https://aimuseum.se/pages/daily/2026-12-10-ainews.html",
   "source": "Muse ブリーフィング",
-  "publishedAt": "2026-12-10T06:43:42+09:00",
-  "ts": 1796852622000
+  "publishedAt": "2026-12-11T06:43:28+09:00",
+  "ts": 1796939008593
 }
