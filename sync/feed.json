@@ -1,5 +1,47 @@
 [
   {
+    "title": "HPE、NVIDIAとともにエージェント型AIを前進させ、企業によるAIエージェント、データ、トークンコストの制御を可能に",
+    "summary": "HPEがNVIDIA連携の企業向けAI基盤を強化し、エージェントやトークンコストの管理機能を追加した。",
+    "url": "https://www.zaikei.co.jp/releases/3763171/",
+    "source": "財経新聞",
+    "ts": 1796965200000
+  },
+  {
+    "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
+    "summary": "Googleが文字起こし特化モデル2種を発表。精度向上とAPI値下げ、YouTube字幕への導入も行う。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+    "source": "ITmedia NEWS",
+    "ts": 1796959920000
+  },
+  {
+    "title": "Google DeepMindが細胞の動作を予測できるAI「AlphaFold Kinome」を発表",
+    "summary": "細胞の信号伝達を予測するAIを発表し、1億5000万件超の予測結果を無料公開した。",
+    "url": "https://gigazine.net/news/20261211-alphafold-kinome/",
+    "source": "GIGAZINE",
+    "ts": 1796956920000
+  },
+  {
+    "title": "キヤノンフォトコン入賞作に“AI疑惑”→公式が否定する事態に　「中傷控えて」",
+    "summary": "キヤノンが入賞作は生成AIではないと声明を出し、誹謗中傷を控えるよう呼び掛けた。",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003949/",
+    "source": "ITmedia AI＋",
+    "ts": 1796956800000
+  },
+  {
+    "title": "Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
+    "summary": "MuseからPhotoshopやAcrobatなどを呼び出せるAdobe連携が、まず米国で始まった。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
+    "source": "ITmedia NEWS",
+    "ts": 1796955240000
+  },
+  {
+    "title": "Anthropic raises catastrophic AI risk assessment, CEO criticises tech leaders",
+    "summary": "AnthropicがAIによるAI研究自動化の壊滅的リスク評価を引き上げ、低リスクとは言い切れないとした。",
+    "url": "https://www.channelnewsasia.com/business/anthropic-raises-catastrophic-ai-risk-assessment-ceo-criticises-tech-leaders-6709191",
+    "source": "CNA",
+    "ts": 1796979479600
+  },
+  {
     "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に",
     "summary": "研究プレビューを終了し待機リストを撤廃。Pro等の有料プランで追加料金なく利用可能になった。",
     "url": "https://news.infoseek.co.jp/article/itmedia_news_202612112000003939/",
