@@ -1,5 +1,54 @@
 [
   {
+    "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に",
+    "summary": "研究プレビューを終了し待機リストを撤廃。Pro等の有料プランで追加料金なく利用可能になった。",
+    "url": "https://news.infoseek.co.jp/article/itmedia_news_202612112000003939/",
+    "source": "Infoseekニュース（ITmedia NEWS）",
+    "ts": 1796945280000
+  },
+  {
+    "title": "TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO　AIの可能性と危険性を象徴",
+    "summary": "TIME誌が2026年の「今年の人」にAnthropicのダリオ・アモデイCEOを選んだと発表した。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/",
+    "source": "ITmedia NEWS",
+    "ts": 1796940660000
+  },
+  {
+    "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も（ITmedia NEWS）",
+    "summary": "企業向けGeminiエージェントを日本含む世界へ拡大し、業務特化エージェントminisも提供開始。",
+    "url": "https://news.yahoo.co.jp/articles/9e0ae47f3cea77473093992fd6800f0265fb8059",
+    "source": "Yahoo!ニュース（ITmedia NEWS）",
+    "ts": 1796855880000
+  },
+  {
+    "title": "ブロードコム、27年度ＡＩ半導体売上高見通し引き上げ　需要堅調(ロイター)",
+    "summary": "2027年度のAI半導体売上高見通しを1,150億ドルから1,250億ドルへ引き上げた。",
+    "url": "https://finance.yahoo.co.jp/news/detail/e1220a3e96ba8717c0d49b34aa39c841af499fef",
+    "source": "Yahoo!ファイナンス（ロイター）",
+    "ts": 1796961430723
+  },
+  {
+    "title": "Universal Brain Model の概要 - 脳活動を解析する基盤モデル",
+    "summary": "Meta FAIRが脳波やfMRIなど5種類の脳活動を共通モデルで解析する基盤モデルを公開した。",
+    "url": "https://note.com/npaka/n/n0fc4b54e61dd",
+    "source": "note.com",
+    "ts": 1796961430723
+  },
+  {
+    "title": "サイバーエージェント GEOラボ「生成AIのユーザー利用実態調査」（2026年11月期）を実施 － ショッピング・旅行の「比較・検討」で、最初に生成AIを利用する割合は約1年で3倍超に",
+    "summary": "比較・検討で最初に生成AIを使う割合が約5人に1人となり、約1年で3倍超に増えた。",
+    "url": "https://b2b-ch.infomart.co.jp/news/detail.page?IMNEWS1=7107794",
+    "source": "インフォマート",
+    "ts": 1796961430723
+  },
+  {
+    "title": "Rivian vehicles will get Claude for tasks and GPT-Live for conversation, plus a custom AI chip",
+    "summary": "Rivianが車載AIにClaudeとGPT-Liveを統合し、自社製自動運転チップRAP1の量産開始を発表した。",
+    "url": "https://www.techspot.com/news/114908-rivian-vehicles-get-claude-tasks-gpt-live-conversation.html",
+    "source": "TechSpot",
+    "ts": 1796961430723
+  },
+  {
     "title": "【障害発生】ChatGPTのWeb版、チャットが読み込めない（ギズモード・ジャパン）",
     "summary": "12月10日夕、ChatGPT Web版で読み込みエラーが発生。DotsやWorkにも影響し、修正を順次適用中と発表。",
     "url": "https://news.yahoo.co.jp/articles/0614dbb9d5c06ef40d4bdd29ff0ef63c1b540b7c",
