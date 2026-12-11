@@ -1,17 +1,59 @@
 [
   {
+    "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
+    "summary": "93言語・最長8時間対応、精度向上とAPI料金引き下げ。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+    "source": "ITmedia AI＋",
+    "ts": 1796959920000
+  },
+  {
+    "title": "アドビ、Museと連携。チャットからPhotoshopやAcrobatを直接操作 - AI Watch",
+    "summary": "Muse向けコネクタを米国で開始、Express等に対応。",
+    "url": "https://ai.watch.impress.co.jp/docs/news/2163985.html",
+    "source": "AI Watch",
+    "ts": 1796955240000
+  },
+  {
+    "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に（ITmedia NEWS）",
+    "summary": "待機リスト撤廃、150カ国超の有料プランで一般提供。",
+    "url": "https://news.yahoo.co.jp/articles/988a71ed57e22649adf6d75c6271fa90cf83dbfd",
+    "source": "ITmedia NEWS（Yahoo!ニュース）",
+    "ts": 1796945220000
+  },
+  {
+    "title": "TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO　AIの可能性と危険性を象徴",
+    "summary": "TIMEがダリオ・アモデイCEOを2026年の今年の人に選出。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/",
+    "source": "ITmedia NEWS",
+    "ts": 1796940660000
+  },
+  {
+    "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も（ITmedia NEWS）",
+    "summary": "Workspace統合と特化型エージェントminisを展開開始。",
+    "url": "https://news.yahoo.co.jp/articles/9e0ae47f3cea77473093992fd6800f0265fb8059",
+    "source": "ITmedia NEWS（Yahoo!ニュース）",
+    "ts": 1796855880000
+  },
+  {
+    "title": "ChatGPT／Codexの1回当たり電力消費は「テレビ15秒分」、水消費は「ゴマ1粒大」　OpenAI自ら算出（1/2 ページ） - ITmedia AI＋",
+    "summary": "中央値は電力0.33Wh、水0.002mlとOpenAIが公表。",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/",
+    "source": "ITmedia AI＋",
+    "ts": 1797033552636
+  },
+  {
+    "title": "AIニュースまとめ（12月11日）｜Kakao・OpenAI・Gemini",
+    "summary": "Kakaoのオムニモーダル公開など12月11日の6件まとめ。",
+    "url": "https://labmemo.com/ai-news-roundup-2026-12-11/",
+    "source": "labmemo.com",
+    "ts": 1796914800000
+  },
+  {
     "title": "HPE、NVIDIAとともにエージェント型AIを前進させ、企業によるAIエージェント、データ、トークンコストの制御を可能に",
     "summary": "HPEがNVIDIA連携の企業向けAI基盤を強化し、エージェントやトークンコストの管理機能を追加した。",
     "url": "https://www.zaikei.co.jp/releases/3763171/",
     "source": "財経新聞",
     "ts": 1796965200000
-  },
-  {
-    "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
-    "summary": "Googleが文字起こし特化モデル2種を発表。精度向上とAPI値下げ、YouTube字幕への導入も行う。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
-    "source": "ITmedia NEWS",
-    "ts": 1796959920000
   },
   {
     "title": "Google DeepMindが細胞の動作を予測できるAI「AlphaFold Kinome」を発表",
@@ -47,20 +89,6 @@
     "url": "https://news.infoseek.co.jp/article/itmedia_news_202612112000003939/",
     "source": "Infoseekニュース（ITmedia NEWS）",
     "ts": 1796945280000
-  },
-  {
-    "title": "TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO　AIの可能性と危険性を象徴",
-    "summary": "TIME誌が2026年の「今年の人」にAnthropicのダリオ・アモデイCEOを選んだと発表した。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/",
-    "source": "ITmedia NEWS",
-    "ts": 1796940660000
-  },
-  {
-    "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も（ITmedia NEWS）",
-    "summary": "企業向けGeminiエージェントを日本含む世界へ拡大し、業務特化エージェントminisも提供開始。",
-    "url": "https://news.yahoo.co.jp/articles/9e0ae47f3cea77473093992fd6800f0265fb8059",
-    "source": "Yahoo!ニュース（ITmedia NEWS）",
-    "ts": 1796855880000
   },
   {
     "title": "ブロードコム、27年度ＡＩ半導体売上高見通し引き上げ　需要堅調(ロイター)",
