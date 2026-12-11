@@ -1,8 +1,8 @@
 {
-  "title": "12月11日（金）のブリーフィング",
-  "summary": "12月11日（金）\n・Google、企業向けGeminiエージェントを世界展開。定型業務を担う小型エージェント「minis」もプレビュー開始。\n・Anthropic、Claudeで広く使われる暗号を破る新手法の開発を禁止する利用ポリシーに更新。\n・OpenAI、ChatGPTに暴力リスクへの早期介入（警告・会話終了・一時停止）を導入。\n安全対策と実務投入が同時に進んでいます。良い金曜日を。",
-  "url": "https://aimuseum.se/pages/daily/2026-12-10-ainews.html",
+  "title": "12月12日（土）のブリーフィング",
+  "summary": "12月12日（土）\n・Anthropic、次期フロンティアモデルの事前学習を2027年1月まで延期。自動AI研究開発のリスク評価を「low」から「uncertain」に引き上げ。\n・Google、音声文字起こし特化の「Gemini Transcribe 1」発表。YouTubeの字幕も高精度に。\n・Meta、AIエージェント「Muse」でAdobeと連携。PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）。\n土曜も良い一日を。",
+  "url": "https://npdev.ai/news/ai/2026-12-11",
   "source": "Muse ブリーフィング",
-  "publishedAt": "2026-12-11T06:43:28+09:00",
-  "ts": 1796939008593
+  "publishedAt": "2026-12-12T06:43:31.637048+09:00",
+  "ts": 1797025411637
 }
