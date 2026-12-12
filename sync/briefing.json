@@ -1,8 +1,8 @@
 {
-  "title": "12月12日（土）のブリーフィング",
-  "summary": "12月12日（土）\n・Anthropic、次期フロンティアモデルの事前学習を2027年1月まで延期。自動AI研究開発のリスク評価を「low」から「uncertain」に引き上げ。\n・Google、音声文字起こし特化の「Gemini Transcribe 1」発表。YouTubeの字幕も高精度に。\n・Meta、AIエージェント「Muse」でAdobeと連携。PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）。\n土曜も良い一日を。",
-  "url": "https://npdev.ai/news/ai/2026-12-11",
+  "title": "12月13日（日）のブリーフィング",
+  "summary": "12月13日（日）\n・OpenAI「GPT-6.3 Astra」発表：音・動画を直接認識し、ChatGPT/Codexで順次提供、Plus等の利用枠は前モデルの3倍。\n・Anthropicは自動AI研究開発による壊滅的リスク評価を「低」から「不確実」に引き上げ。\n・Google「Gemini Transcribe 1」は93言語・最大8時間の録音に対応する文字起こしモデル。\n長時間働くエージェントと、そのリスク評価が同時に進む局面です。",
+  "url": "https://news.yahoo.co.jp/articles/f7c3f03b7a1c13cf61b542146fb042c78db6d9da",
   "source": "Muse ブリーフィング",
-  "publishedAt": "2026-12-12T06:43:31.637048+09:00",
-  "ts": 1797025411637
+  "publishedAt": "2026-12-13T06:43:55.482212+09:00",
+  "ts": 1797111835482
 }
