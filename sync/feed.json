@@ -1,10 +1,52 @@
 [
   {
+    "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+    "summary": "動画・音声を直接理解する最上位モデルを発表し、有料プランで順次提供する。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+    "source": "ITmedia NEWS",
+    "ts": 1797035160000
+  },
+  {
+    "title": "「政府を転覆できる強力なAIが1年以内に登場する」　OpenAI財団理事が開発の一時停止を提言（ITmedia ビジネスオンライン）",
+    "summary": "OpenAI財団理事が強力なAIの早期登場を警告し、開発の一部停止を訴えた。",
+    "url": "https://news.yahoo.co.jp/articles/73e95a28c5836becb1ab71360c878506779c39b1",
+    "source": "Yahoo!ニュース",
+    "ts": 1797028316000
+  },
+  {
     "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
-    "summary": "93言語・最長8時間対応、精度向上とAPI料金引き下げ。",
+    "summary": "最大8時間・93言語対応の文字起こしモデルを発表し、料金も引き下げた。",
     "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
-    "source": "ITmedia AI＋",
+    "source": "ITmedia NEWS",
     "ts": 1796959920000
+  },
+  {
+    "title": "Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
+    "summary": "MuseからPhotoshopやAcrobat等を呼び出せる連携を米国で開始する。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
+    "source": "ITmedia NEWS",
+    "ts": 1796955240000
+  },
+  {
+    "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に",
+    "summary": "待機リストを撤廃し、日本を含む150超の国・地域の有料プランで提供する。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
+    "source": "ITmedia NEWS",
+    "ts": 1796945220000
+  },
+  {
+    "title": "TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO　AIの可能性と危険性を象徴",
+    "summary": "TIME誌が2026年の今年の人にAnthropicのアモデイCEOを選出した。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/",
+    "source": "ITmedia NEWS",
+    "ts": 1796940660000
+  },
+  {
+    "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も",
+    "summary": "企業向けAIエージェントを日本含む世界へ拡大し、特化型minisも始める。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
+    "source": "ITmedia NEWS",
+    "ts": 1796855880000
   },
   {
     "title": "アドビ、Museと連携。チャットからPhotoshopやAcrobatを直接操作 - AI Watch",
@@ -19,13 +61,6 @@
     "url": "https://news.yahoo.co.jp/articles/988a71ed57e22649adf6d75c6271fa90cf83dbfd",
     "source": "ITmedia NEWS（Yahoo!ニュース）",
     "ts": 1796945220000
-  },
-  {
-    "title": "TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO　AIの可能性と危険性を象徴",
-    "summary": "TIMEがダリオ・アモデイCEOを2026年の今年の人に選出。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/",
-    "source": "ITmedia NEWS",
-    "ts": 1796940660000
   },
   {
     "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も（ITmedia NEWS）",
@@ -68,13 +103,6 @@
     "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003949/",
     "source": "ITmedia AI＋",
     "ts": 1796956800000
-  },
-  {
-    "title": "Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
-    "summary": "MuseからPhotoshopやAcrobatなどを呼び出せるAdobe連携が、まず米国で始まった。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
-    "source": "ITmedia NEWS",
-    "ts": 1796955240000
   },
   {
     "title": "Anthropic raises catastrophic AI risk assessment, CEO criticises tech leaders",
@@ -166,13 +194,6 @@
     "url": "https://www.itmedia.co.jp/enterprise/spv/2612/04/news034.html",
     "source": "ITmedia エンタープライズ",
     "ts": 1796947126407
-  },
-  {
-    "source": "ITmedia NEWS",
-    "summary": "企業向けAIエージェントを世界展開、AI社員「minis」も開始",
-    "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も",
-    "ts": 1796855939000,
-    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/"
   },
   {
     "source": "ITmedia AI＋",
