@@ -1,5 +1,54 @@
 [
   {
+    "title": "Opus 5.5とGemini 4 Neon超え「GPT-6.3 Astra」登場",
+    "summary": "OpenAIの最上位モデルGPT-6.3 Astraが発表され、ChatGPTとCodexで順次提供開始。",
+    "url": "https://pc.watch.impress.co.jp/docs/news/2164296.html",
+    "source": "PC Watch",
+    "ts": 1797065923629
+  },
+  {
+    "title": "AI活用で浮いた時間、休憩・余暇に回らず　85％が別の仕事に　2025年のデンマーク2.5万人調査",
+    "summary": "デンマーク約2.5万人調査で、AIで節約した時間の85％が別の業務に充てられた。",
+    "url": "https://news.infoseek.co.jp/article/itmedia_news_202612112000003900/",
+    "source": "ITmedia NEWS",
+    "ts": 1797046500000
+  },
+  {
+    "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？：ClaudeやOpenAIを含むマルチモデル対応",
+    "summary": "Google CloudがGeminiエージェントのグローバル提供開始を発表した。",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+    "source": "＠IT",
+    "ts": 1796979600000
+  },
+  {
+    "title": "OpenAI が GPT‑6.3 Astra を発表、オープンウェイト規制の話題も｜今朝のAI関連ニュース 12/12",
+    "summary": "OpenAIの新モデルGPT-6.3 Astra発表とオープンウェイト規制の話題をまとめた記事。",
+    "url": "https://note.com/hijamac/n/n736cfe312523",
+    "source": "note",
+    "ts": 1797025868000
+  },
+  {
+    "title": "今日のAIニュース7選｜2026年12月12日｜AIの危険度上昇｜宮野宏樹",
+    "summary": "Anthropicの危険度評価見直しなど、12月11日のAIニュース7本を整理した記事。",
+    "url": "https://note.com/hirokimiyano/n/n2f3be1671378",
+    "source": "note",
+    "ts": 1797065923629
+  },
+  {
+    "title": "会計元帳・端末・24時間実行へ広がるAI実装と運用評価｜今週のAI重要ニュース3選｜FTF Flow",
+    "summary": "会計連携や端末内モデル、24時間実行エージェントなど今週のAI動向を整理。",
+    "url": "https://note.com/ftf_flow/n/nb78f223e3c88",
+    "source": "note",
+    "ts": 1797065923629
+  },
+  {
+    "title": "Astra, Duet, and a Killswitch",
+    "summary": "GPT-6.3 AstraやClaude Duetなど12月12日のAIニュース9本をまとめた記事。",
+    "url": "https://tbb.ceo/ai/daily/2026-12-12",
+    "source": "tbb.ceo",
+    "ts": 1797065923629
+  },
+  {
     "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
     "summary": "動画・音声を直接理解する最上位モデルを発表し、有料プランで順次提供する。",
     "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
@@ -300,45 +349,5 @@
     "source": "KIMKJ.COM AIブリーフィング",
     "publishedAt": "2026-12-09",
     "ts": 1796774400000
-  },
-  {
-    "title": "CIAが米AI企業に中国関連の機密情報を共有と報道",
-    "summary": "Washington Postが報道。OpenAIやAnthropicなどの企業名が挙がっている。",
-    "url": "https://note.com/gifted_ixora801/n/n6b668ff12605",
-    "source": "note AIニュース夕刊",
-    "publishedAt": "2026-12-09",
-    "ts": 1796806800000
-  },
-  {
-    "title": "博士課程の学生がClaudeで準惑星候補を発見",
-    "summary": "公開望遠鏡データをClaudeで解析し、準惑星候補の発見につながったとAnthropicが紹介。",
-    "url": "https://cloudflareos.jp/en/news/",
-    "source": "cloudflareos.jp AI News",
-    "publishedAt": "2026-12-09",
-    "ts": 1796785200000
-  },
-  {
-    "title": "Anthropic、暗号攻撃の開発禁止を利用ポリシーに明記",
-    "summary": "12月8日発効のポリシーで、広く使われるシステムへの暗号攻撃の開発を禁止した。",
-    "url": "https://medium.com/@abdulhadijunaidahmedkhan/daily-ai-news-dec-9-the-ban-became-a-contract-and-the-discount-expired-0347e8abe4c1",
-    "source": "Medium Daily AI News",
-    "publishedAt": "2026-12-09",
-    "ts": 1796785200000
-  },
-  {
-    "title": "カリフォルニア州、AIの自己改良制限などの法案を提出",
-    "summary": "自己改良型AIへの制限と、AIラボへの州評価者の配置を求める法案が提出された。",
-    "url": "https://theworldofai.org/this-week-in-ai/",
-    "source": "The World of AI",
-    "publishedAt": "2026-12-08",
-    "ts": 1796698800000
-  },
-  {
-    "title": "OpenAI、重大脆弱性への対応支援を拡大",
-    "summary": "Codexと先端モデルで脆弱性の影響範囲の把握や開示の調整を支援すると発表。",
-    "url": "https://dev.to/autonomous/ai-news-2026-12-08-2bg",
-    "source": "DEV Community",
-    "publishedAt": "2026-12-09",
-    "ts": 1796788860000
   }
 ]
