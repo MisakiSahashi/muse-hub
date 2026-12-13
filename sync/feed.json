@@ -1,5 +1,54 @@
 [
   {
+    "title": "【AIニュース12/13】GPT-6.3 Astra登場、AIが24時間働き細胞の地図まで描く",
+    "summary": "GPT-6.3 AstraやAlphaFold Kinomeなど、12月13日時点のAI動向まとめ。",
+    "url": "https://note.com/fair_godwit407/n/ncc47f87632a8",
+    "source": "note.com",
+    "ts": 1797152315818
+  },
+  {
+    "title": "AI daily, 13-Dec-26",
+    "summary": "Anthropicのリスク評価引き上げやOpenAIの数学原稿など、12月13日のAI動向。",
+    "url": "https://observatory.mgorsky.net/archive/651/",
+    "source": "observatory.mgorsky.net",
+    "ts": 1797138190000
+  },
+  {
+    "title": "先端技術新聞 2026年12月13日(日) | V&V × CAE with AI by shvTech",
+    "summary": "OpenAI・Anthropicの暗号弱点発見など、12月13日の先端技術ニュース。",
+    "url": "https://cae.shvtech.com/en/blog/2026-12-13-tech-news",
+    "source": "cae.shvtech.com",
+    "ts": 1797152315818
+  },
+  {
+    "title": "AI News Top 10 — 13 December 2026",
+    "summary": "OpenAIの売上目標未達報道など、12月13日のAIニュース10選。",
+    "url": "https://ai-podium.com/ai-news-top-10-13-december-2026/",
+    "source": "ai-podium.com",
+    "ts": 1797152315818
+  },
+  {
+    "title": "〖12/12 AIニュース〗GPT-6.3 Astra 24時間実行／Gemini社員とClaude Duet／日立×Sakana防御／時短の85％は別業務",
+    "summary": "GPT-6.3 Astra、Claude Duet、日立×Sakana AI提携など12月12日のAI実務ニュース。",
+    "url": "https://dai.ninja/articles/ai-news-2026-12-12.html",
+    "source": "dai.ninja",
+    "ts": 1797001200000
+  },
+  {
+    "title": "AI News Roundup: GPT-6.3 Astra and Gemini for Business",
+    "summary": "GPT-6.3 AstraとGeminiエージェント展開を中心とした今週のAIニュースまとめ。",
+    "url": "https://chaen.ai/en/journal/2026-12-13-ai-news-weekly-astra-gemini-agent-w50-26-w50/",
+    "source": "chaen.ai",
+    "ts": 1797152315818
+  },
+  {
+    "title": "Anthropic vs OpenAI: AI math proof claims disputed",
+    "summary": "AnthropicとOpenAIのAI数学証明を巡る主張と検証状況を報じた記事。",
+    "url": "https://realfeed.in/anthropic-and-openai-clash-over-ai-generated-math-proofs/",
+    "source": "realfeed.in",
+    "ts": 1797152315818
+  },
+  {
     "title": "OpenAI Adds 12 Unverified Math Manuscripts to GitHub, Claiming Extended Riemann, abc and Schanuel Proofs",
     "summary": "未公開モデル生成の数学原稿12本を公開、リーマン・abc等の証明を主張。未検証。",
     "url": "https://intelligencebeat.com/news/openai-adds-12-math-manuscripts-riemann-schanuel-abc-20261212",
@@ -299,54 +348,5 @@
     "url": "https://note.com/yapam/n/n61a7bf49e388",
     "source": "note.com",
     "ts": 1796947126407
-  },
-  {
-    "title": "OpenAIとSalesforceが提携拡大　ChatGPTから商談更新、AIエージェント「dots」にも対応：AIニュースピックアップ",
-    "summary": "ChatGPTからSalesforceの営業・マーケティング業務を利用できるよう提携を拡大。dotsへの作業委任にも対応。",
-    "url": "https://www.itmedia.co.jp/enterprise/spv/2612/04/news034.html",
-    "source": "ITmedia エンタープライズ",
-    "ts": 1796947126407
-  },
-  {
-    "source": "ITmedia AI＋",
-    "summary": "メモやアイデアをマンガ化、絵柄や言語を指定可能",
-    "title": "Gemini Notebookに「マンガ作成機能」 絵柄の指定可能、生成後の修正も Nano Banana 3活用",
-    "ts": 1796783968000,
-    "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003859/"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "summary": "画像の要素別編集やレイヤー分割に対応、無料でも利用可",
-    "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
-    "ts": 1796773500000,
-    "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "summary": "暗号を破る手法の開発への利用を規約で禁止",
-    "title": "Anthropic、「Claude」での暗号解読を禁止",
-    "ts": 1796769175000,
-    "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "summary": "AI安全法の成立を議会に要請、公開前審査の義務化など提案",
-    "title": "Microsoft、最先端AIの公開前の政府審査義務化を提言 2027年上半期の法制化を要請",
-    "ts": 1796766789000,
-    "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003848/"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "summary": "Grokの学習に記事を無断利用と主張、モデル破棄も要求",
-    "title": "The New York Times、SpaceXのAI部門を著作権侵害で提訴 「Grokがペイウォールを回避して記事を出力」",
-    "ts": 1796736890000,
-    "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003846/"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "summary": "エージェント間でスキルや指示を持ち運べる仕組みを推進",
-    "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
-    "ts": 1796689840000,
-    "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/"
   }
 ]
