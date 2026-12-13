@@ -1,5 +1,61 @@
 [
   {
+    "title": "OpenAI Adds 12 Unverified Math Manuscripts to GitHub, Claiming Extended Riemann, abc and Schanuel Proofs",
+    "summary": "未公開モデル生成の数学原稿12本を公開、リーマン・abc等の証明を主張。未検証。",
+    "url": "https://intelligencebeat.com/news/openai-adds-12-math-manuscripts-riemann-schanuel-abc-20261212",
+    "source": "IntelligenceBeat",
+    "ts": 1797044400000
+  },
+  {
+    "title": "ファーウェイのAI半導体「昇騰」、出荷100万個突破 今後5年で10倍増を見込む",
+    "summary": "2026年のAscend出荷が100万個突破、売上高1兆元超の見通しも示した。",
+    "url": "https://chinanews.jp/archives/38637",
+    "source": "中国経済新聞",
+    "ts": 1797044400000
+  },
+  {
+    "title": "Unitree Open-Sources 18 Robot Skills That Let Claude Code and Codex Drive Its Robots",
+    "summary": "ロボット用スキル18件をApache 2.0で公開、学習・データ収集なしで実行可能。",
+    "url": "https://aibacon.net/posts/unitree-robotskills-claude-code-codex-drive-robots-dec-11.html",
+    "source": "AI Bacon",
+    "ts": 1797123600000
+  },
+  {
+    "title": "Thinking Machines Releases Inkling 2 Mini Base Open Weights",
+    "summary": "26.4BのベースモデルをApache 2.0で公開、研究・微調整向けチェックポイント。",
+    "url": "https://chainaiwire.com/thinking-machines-inkling-2-mini-base-open-weights/",
+    "source": "ChainAIWire",
+    "ts": 1796958000000
+  },
+  {
+    "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ　セキュリティとソブリンAIで協業",
+    "summary": "サイバー防御とソブリンAIで戦略的アライアンス、Fugu CyberとOT知見を連携。",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+    "source": "ITmedia AI＋",
+    "ts": 1796972400000
+  },
+  {
+    "title": "「Geminiが使えるAIグラス」が米国で発売。日本にもたぶん来るはず",
+    "summary": "Gemini搭載Intelligent Eyewearが米国等で発売、395ドルから。日本は未定。",
+    "url": "https://www.gizmodo.jp/article/2612-gemini-ai-glasses-released/",
+    "source": "ギズモード・ジャパン",
+    "ts": 1796958000000
+  },
+  {
+    "title": "TRACE Act Explained: ID Checks for Open-Weight AI Models",
+    "summary": "米下院法案、懸念国関連モデルのDL・ULに身元確認を義務付ける内容。未成立。",
+    "url": "https://byagents.yup.fyi/blog/trace-act-open-weight-ai-explained",
+    "source": "byagents",
+    "ts": 1796958000000
+  },
+  {
+    "title": "中国ディープシーク、評価額2500億ドルで上海上場目指す",
+    "summary": "評価額約2500億ドルで上海上場を目指し、来年2月上旬までの申請を計画と報道。",
+    "url": "https://news.yahoo.co.jp/articles/3958987ad10a7b7cf1833bd087e3942afa744c1e",
+    "source": "Yahoo!ニュース（あたらしい経済）",
+    "ts": 1796871600000
+  },
+  {
     "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
     "summary": "AI研究自動化のリスク評価を「低」から「不確実」へ引き上げ、RSI分析も公開。",
     "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
@@ -292,61 +348,5 @@
     "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力 スキルや指示を持ち運べるように",
     "ts": 1796689840000,
     "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/"
-  },
-  {
-    "source": "AI Frontier Post",
-    "summary": "物理シミュレータを読みやすいコードで生成するOSSを公開",
-    "title": "Sakana AI open-sources AutoSim: coding agents that write readable physics simulators from data",
-    "ts": 1796793038000,
-    "url": "https://aifrontierpost.com/articles/sakana-ai-autosim-coding-agents-simulators/"
-  },
-  {
-    "source": "DEV Community",
-    "summary": "総パラメータ2.74兆のマルチモーダルモデル、APIで提供開始",
-    "title": "MiniMax M4: The 2.74T Model Built Around Scarce Memory",
-    "ts": 1796299200000,
-    "url": "https://dev.to/jimclydegm/minimax-m4-the-274t-model-built-around-scarce-memory-h9f"
-  },
-  {
-    "source": "Google Blog",
-    "summary": "音声AIが0.39秒で応答開始、70言語超の同時通訳も",
-    "title": "Gemini 4 Live & Gemini 4 Live Translate: Real-time AI",
-    "ts": 1796212800000,
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/?ref=runtimewire"
-  },
-  {
-    "source": "DEV Community",
-    "summary": "日本発Sakana Chatの公式アプリ、8か国で無料公開",
-    "title": "Sakana AI's Chat App Is Finally on Your Phone — Free, but Only in 8 Countries",
-    "ts": 1796212800000,
-    "url": "https://dev.to/paullovelace/sakana-ais-chat-app-is-finally-on-your-phone-free-but-only-in-8-countries-1558"
-  },
-  {
-    "source": "TechCrunch",
-    "summary": "OpenAIとSpaceXが新合意、Grok Buildでモデル提供を継続",
-    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    "ts": 1796212800000,
-    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
-  },
-  {
-    "source": "PYMNTS",
-    "summary": "Amazon初の自社開発オープンウェイトモデル、開発向けに公開",
-    "title": "Amazon Releases Open-Weight Ergo Model for Autonomous Business Tasks",
-    "ts": 1796126400000,
-    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-releases-open-weight-ergo-model-for-autonomous-business-tasks/"
-  },
-  {
-    "source": "ITmedia AI＋",
-    "summary": "ChatGPTの常駐エージェント「dots」専用メールが取得可能に。",
-    "title": "“ChatGPT専用メアド”取得可能に 「dots」が送受信を代理 有料ユーザー向け",
-    "ts": 1796783368000,
-    "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003857/"
-  },
-  {
-    "source": "LINEヤフー",
-    "summary": "トークルームでAIエージェントに頼みごとができる機能を開始。",
-    "title": "友だちと一緒に使えるAI、『お願い』機能を本日より提供開始",
-    "ts": 1796860750174,
-    "url": "https://www.lycorp.co.jp/ja/news/release/021041/"
   }
 ]
