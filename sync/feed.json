@@ -1,5 +1,61 @@
 [
   {
+    "title": "AIニュースまとめ 2026-12-13｜AnthropicがAI研究自動化リスクを引き上げ学習延期",
+    "summary": "Anthropicが研究自動化リスクを引き上げ、次期学習を1月まで延期した。",
+    "url": "https://ai-outline.com/2026/12/13/",
+    "source": "ai-outline.com",
+    "ts": 1797206373415
+  },
+  {
+    "title": "週刊AIニュース 2026年12月13日｜GPT-6.3 Astra公開とAPI停止が同じ日に起きた週",
+    "summary": "GPT-6.3 Astra公開とGPT-5系API停止が重なった週の動向まとめ。",
+    "url": "https://ityarou.com/ithoudan/28255/",
+    "source": "ityarou.com",
+    "ts": 1797206373415
+  },
+  {
+    "title": "AIニュースまとめ｜GPT-6.3 AstraとGemini法人エージェント｜チャエン",
+    "summary": "GPT-6.3 AstraとGemini法人エージェント展開を中心とした週次まとめ。",
+    "url": "https://chaen.ai/journal/2026-12-13-ai-news-weekly-astra-gemini-agent-w50-26-w50/",
+    "source": "chaen.ai",
+    "ts": 1797206373415
+  },
+  {
+    "title": "AIが24時間、自ら考え続ける時代へ。OpenAIがGPT-6.3 Astraを発表｜Zun-Beho",
+    "summary": "OpenAIがPersistent mode搭載のGPT-6.3 Astraを発表した。",
+    "url": "https://note.com/akikito/n/n5cb7a722199b",
+    "source": "note.com",
+    "ts": 1797206373415
+  },
+  {
+    "title": "人工知能・経済・国際紛争 デイリーブリーフィング · 2026年12月13日（日）（PDF 18ページ）",
+    "summary": "NVIDIA供給方式やTRACE法案など12月13日のAI関連動向。",
+    "url": "https://kimkj.com/ja/daily-briefing-ja/?mod=document&uid=24948",
+    "source": "kimkj.com",
+    "ts": 1797206373415
+  },
+  {
+    "title": "AI Weekly Recap: GPT-6.3 Astra, Async Tools & Infire (Dec 7–13, 2026)",
+    "summary": "GPT-6.3 AstraやAnthropic非同期ツールなど12月7〜13日のまとめ。",
+    "url": "https://agentscamp.com/news/weekly-recap-2026-w50",
+    "source": "agentscamp.com",
+    "ts": 1797206373415
+  },
+  {
+    "title": "Google「Gemini エージェント」を世界の企業に拡大｜AIの同僚「minis」は専用メールアドレスつき、Claude は当日から・OpenAI のモデルは来週、最初の発表から62日",
+    "summary": "GoogleがGeminiエージェントとminisを世界の企業へ拡大した。",
+    "url": "https://www.aimaniax.com/news/google-gemini-agent-global-rollout-minis-team-email-claude-opus-5-5-openai-preview/",
+    "source": "aimaniax.com",
+    "ts": 1797206373415
+  },
+  {
+    "title": "中国AI・ロボット・半導体 週間詳細ブリーフィング 2026-12-12",
+    "summary": "中国AI・ロボット・半導体の12月6〜12日の動向をまとめた。",
+    "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=24902",
+    "source": "kimkj.com",
+    "ts": 1797206373415
+  },
+  {
     "title": "【AIニュース12/13】GPT-6.3 Astra登場、AIが24時間働き細胞の地図まで描く",
     "summary": "GPT-6.3 AstraやAlphaFold Kinomeなど、12月13日時点のAI動向まとめ。",
     "url": "https://note.com/fair_godwit407/n/ncc47f87632a8",
@@ -292,61 +348,5 @@
     "url": "https://note.com/npaka/n/n0fc4b54e61dd",
     "source": "note.com",
     "ts": 1796961430723
-  },
-  {
-    "title": "サイバーエージェント GEOラボ「生成AIのユーザー利用実態調査」（2026年11月期）を実施 － ショッピング・旅行の「比較・検討」で、最初に生成AIを利用する割合は約1年で3倍超に",
-    "summary": "比較・検討で最初に生成AIを使う割合が約5人に1人となり、約1年で3倍超に増えた。",
-    "url": "https://b2b-ch.infomart.co.jp/news/detail.page?IMNEWS1=7107794",
-    "source": "インフォマート",
-    "ts": 1796961430723
-  },
-  {
-    "title": "Rivian vehicles will get Claude for tasks and GPT-Live for conversation, plus a custom AI chip",
-    "summary": "Rivianが車載AIにClaudeとGPT-Liveを統合し、自社製自動運転チップRAP1の量産開始を発表した。",
-    "url": "https://www.techspot.com/news/114908-rivian-vehicles-get-claude-tasks-gpt-live-conversation.html",
-    "source": "TechSpot",
-    "ts": 1796961430723
-  },
-  {
-    "title": "【障害発生】ChatGPTのWeb版、チャットが読み込めない（ギズモード・ジャパン）",
-    "summary": "12月10日夕、ChatGPT Web版で読み込みエラーが発生。DotsやWorkにも影響し、修正を順次適用中と発表。",
-    "url": "https://news.yahoo.co.jp/articles/0614dbb9d5c06ef40d4bdd29ff0ef63c1b540b7c",
-    "source": "Yahoo!ニュース",
-    "ts": 1796947126407
-  },
-  {
-    "title": "AnthropicがClaudeを用いた暗号解読手法の研究を禁止、利用規約の更新と安全対策の強化を発表",
-    "summary": "12月8日に利用規約を更新し、暗号解読手法の開発目的でのClaude利用を禁止、安全対策も強化した。",
-    "url": "https://news.livedoor.com/article/detail/33017415/",
-    "source": "ライブドアニュース",
-    "ts": 1796947126407
-  },
-  {
-    "title": "AIニュースまとめ12月10日――OpenAI暴力対応、Claudeで暗号破り禁止",
-    "summary": "OpenAIの暴力リスク早期介入やtextGrain公開など、12月10日のAI関連の動きを地域別にまとめた記事。",
-    "url": "https://labmemo.com/ai-news-roundup-2026-12-10/",
-    "source": "labmemo.com",
-    "ts": 1796947126407
-  },
-  {
-    "title": "AIデイリーブリーフィング 2026-12-10 – 金京鎮AI研究所",
-    "summary": "Googleの画像モデルNano Banana 3公開や米AIチップ輸出規制案など、12月10日の注目ニュース5選。",
-    "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=24690",
-    "source": "金京鎮AI研究所",
-    "ts": 1796947126407
-  },
-  {
-    "title": "先端技術新聞 2026年12月10日(木) | V&V × CAE with AI by shvTech",
-    "summary": "AnthropicとOpenAIが最先端モデルの開発ペース調整を表明した件などをトップに据えた12月10日付紙面。",
-    "url": "https://cae.shvtech.com/ja/blog/2026-12-10-tech-news",
-    "source": "shvTech",
-    "ts": 1796947126407
-  },
-  {
-    "title": "【AI】ChatGPTの利用枠が12月から変わる〜Codexとの共有と、12月11日の音声モード終了を検証する",
-    "summary": "12月からPlus等の利用枠がChatGPTとCodexで共有され、12月11日に音声モードが終了する変更を検証。",
-    "url": "https://note.com/yapam/n/n61a7bf49e388",
-    "source": "note.com",
-    "ts": 1796947126407
   }
 ]
