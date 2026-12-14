@@ -1,5 +1,54 @@
 [
   {
+    "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開",
+    "summary": "OpenAIが難問証明を主張するAI生成論文原稿12本とLean資料を公開した。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
+    "source": "ITmedia AI＋",
+    "ts": 1797215460000
+  },
+  {
+    "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」",
+    "summary": "Claudeユーザー約49万人への調査で、最多要望はより安全なAIだった。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/",
+    "source": "ITmedia AI＋",
+    "ts": 1797202320000
+  },
+  {
+    "title": "AIデイリーブリーフィング 2026-12-14 – 金京鎮AI研究所",
+    "summary": "ファーウェイの10兆パラメータ構想や英国AI安全指針など12月14日の動向。",
+    "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=25023",
+    "source": "kimkj.com",
+    "ts": 1797220696349
+  },
+  {
+    "title": "AI News Briefing for Monday, December 14, 2026 — AIBriefs",
+    "summary": "GPT-6.3 AstraやNano Banana 3など12月14日の主要AIニュース6選。",
+    "url": "https://aibriefs.news/briefing/2026-12-14",
+    "source": "aibriefs.news",
+    "ts": 1797220696349
+  },
+  {
+    "title": "Ai2India Daily Edition — Monday, December 14, 2026",
+    "summary": "OpenAIの11月売上目標未達報道やClaude Duet一般提供など。",
+    "url": "https://ai2india.com/daily/2026-12-14.html",
+    "source": "ai2india.com",
+    "ts": 1797220696349
+  },
+  {
+    "title": "AI Digest: 7–13 December 2026 | Boring AI",
+    "summary": "暗号の弱点報告やAI経営実験など12月7〜13日のAI動向まとめ。",
+    "url": "https://boringai.tech/blog/2026-12-14-ai-digest/",
+    "source": "boringai.tech",
+    "ts": 1797220696349
+  },
+  {
+    "title": "Weekly AI News Roundup: The Week Every Door Got a Lock",
+    "summary": "GPT-6.3 Astraや数学証明主張など12月7〜14日の週次まとめ。",
+    "url": "https://dev.to/trillioniar_s_14a3c313e14/weekly-ai-news-roundup-the-week-every-door-got-a-lock-1ae",
+    "source": "dev.to",
+    "ts": 1797220696349
+  },
+  {
     "title": "AIニュースまとめ 2026-12-13｜AnthropicがAI研究自動化リスクを引き上げ学習延期",
     "summary": "Anthropicが研究自動化リスクを引き上げ、次期学習を1月まで延期した。",
     "url": "https://ai-outline.com/2026/12/13/",
@@ -299,54 +348,5 @@
     "url": "https://labmemo.com/ai-news-roundup-2026-12-11/",
     "source": "labmemo.com",
     "ts": 1796914800000
-  },
-  {
-    "title": "HPE、NVIDIAとともにエージェント型AIを前進させ、企業によるAIエージェント、データ、トークンコストの制御を可能に",
-    "summary": "HPEがNVIDIA連携の企業向けAI基盤を強化し、エージェントやトークンコストの管理機能を追加した。",
-    "url": "https://www.zaikei.co.jp/releases/3763171/",
-    "source": "財経新聞",
-    "ts": 1796965200000
-  },
-  {
-    "title": "Google DeepMindが細胞の動作を予測できるAI「AlphaFold Kinome」を発表",
-    "summary": "細胞の信号伝達を予測するAIを発表し、1億5000万件超の予測結果を無料公開した。",
-    "url": "https://gigazine.net/news/20261211-alphafold-kinome/",
-    "source": "GIGAZINE",
-    "ts": 1796956920000
-  },
-  {
-    "title": "キヤノンフォトコン入賞作に“AI疑惑”→公式が否定する事態に　「中傷控えて」",
-    "summary": "キヤノンが入賞作は生成AIではないと声明を出し、誹謗中傷を控えるよう呼び掛けた。",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003949/",
-    "source": "ITmedia AI＋",
-    "ts": 1796956800000
-  },
-  {
-    "title": "Anthropic raises catastrophic AI risk assessment, CEO criticises tech leaders",
-    "summary": "AnthropicがAIによるAI研究自動化の壊滅的リスク評価を引き上げ、低リスクとは言い切れないとした。",
-    "url": "https://www.channelnewsasia.com/business/anthropic-raises-catastrophic-ai-risk-assessment-ceo-criticises-tech-leaders-6709191",
-    "source": "CNA",
-    "ts": 1796979479600
-  },
-  {
-    "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に",
-    "summary": "研究プレビューを終了し待機リストを撤廃。Pro等の有料プランで追加料金なく利用可能になった。",
-    "url": "https://news.infoseek.co.jp/article/itmedia_news_202612112000003939/",
-    "source": "Infoseekニュース（ITmedia NEWS）",
-    "ts": 1796945280000
-  },
-  {
-    "title": "ブロードコム、27年度ＡＩ半導体売上高見通し引き上げ　需要堅調(ロイター)",
-    "summary": "2027年度のAI半導体売上高見通しを1,150億ドルから1,250億ドルへ引き上げた。",
-    "url": "https://finance.yahoo.co.jp/news/detail/e1220a3e96ba8717c0d49b34aa39c841af499fef",
-    "source": "Yahoo!ファイナンス（ロイター）",
-    "ts": 1796961430723
-  },
-  {
-    "title": "Universal Brain Model の概要 - 脳活動を解析する基盤モデル",
-    "summary": "Meta FAIRが脳波やfMRIなど5種類の脳活動を共通モデルで解析する基盤モデルを公開した。",
-    "url": "https://note.com/npaka/n/n0fc4b54e61dd",
-    "source": "note.com",
-    "ts": 1796961430723
   }
 ]
