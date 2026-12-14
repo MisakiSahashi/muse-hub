@@ -1,5 +1,61 @@
 [
   {
+    "title": "「人工知能」が１０位にランク、内閣府が３０年に向けたＡＸの具体像と領域別ロードマップを公表＜注目テーマ＞",
+    "summary": "内閣府が2030年に向けたAXの具体像と20領域のロードマップを公表した。",
+    "url": "https://minkabu.jp/news/4684001",
+    "source": "みんかぶ",
+    "ts": 1797218460000
+  },
+  {
+    "title": "人工知能・経済・国際紛争 デイリーブリーフィング · 2026年12月14日（月）（PDF 35ページ）",
+    "summary": "ファーウェイの10兆パラメータ構想や英国AI安全指針など12月14日の動向。",
+    "url": "https://kimkj.com/ja/daily-briefing-ja/?mod=document&uid=25084",
+    "source": "kimkj.com",
+    "ts": 1797238676301
+  },
+  {
+    "title": "【整理：每日人工智能動態彙總（2026-12-14）】1.",
+    "summary": "OpenAIのIPO計画や売上目標未達など12月14日のAI動向まとめ。",
+    "url": "https://www.capitalfutures.com.tw/zh-tw/financial/breakingnewsarticle?contentid=c26121400308",
+    "source": "capitalfutures.com.tw",
+    "ts": 1797238676301
+  },
+  {
+    "title": "Geminiエージェントで Claude・OpenAI が使える？Workspaceの対象プランと社内ルール",
+    "summary": "GeminiエージェントでClaudeが選択可能、OpenAIモデルは翌週から試験提供。",
+    "url": "https://c-techlab.jp/blog/gemini-agent-claude-openai-models/",
+    "source": "C-TechLab",
+    "ts": 1797238676301
+  },
+  {
+    "title": "今週のAIニュースまとめ（2026/12/14）",
+    "summary": "GPT-6.3 Astra、Claude Duet、Nano Banana 3など12月7〜13日のまとめ。",
+    "url": "https://harusdia.hatenablog.com/entry/2026/12/14/100701",
+    "source": "haruの雑記ブログ",
+    "ts": 1797238676301
+  },
+  {
+    "title": "AI News 14 December 2026 | DataForge",
+    "summary": "GPT-6.3 AstraやOpenAI売上未達、Claude Duet一般提供など。",
+    "url": "https://www.dataforge.co.nz/insights/daily-ai-news/2026-12-14/",
+    "source": "DataForge",
+    "ts": 1797238676301
+  },
+  {
+    "title": "AI news December 14 2026: safety access, crypto dispute, revenue reality",
+    "summary": "英国AI安全指針や暗号研究を巡る議論、OpenAI売上報道など。",
+    "url": "https://www.bestaiutility.com/blog/ai-news-roundup-december-14-2026",
+    "source": "Best AI Utility",
+    "ts": 1797238676301
+  },
+  {
+    "title": "OpenAI extended Riemann proof passes Lean checks",
+    "summary": "OpenAIの拡張リーマン予想証明がLeanの検証を通過したと報じられた。",
+    "url": "https://aidaily.fyi/en/2026-12-13",
+    "source": "aidaily.fyi",
+    "ts": 1797238676301
+  },
+  {
     "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開",
     "summary": "OpenAIが難問証明を主張するAI生成論文原稿12本とLean資料を公開した。",
     "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
@@ -292,61 +348,5 @@
     "url": "https://note.com/ftf_flow/n/nb78f223e3c88",
     "source": "note",
     "ts": 1797065923629
-  },
-  {
-    "title": "Astra, Duet, and a Killswitch",
-    "summary": "GPT-6.3 AstraやClaude Duetなど12月12日のAIニュース9本をまとめた記事。",
-    "url": "https://tbb.ceo/ai/daily/2026-12-12",
-    "source": "tbb.ceo",
-    "ts": 1797065923629
-  },
-  {
-    "title": "「政府を転覆できる強力なAIが1年以内に登場する」　OpenAI財団理事が開発の一時停止を提言（ITmedia ビジネスオンライン）",
-    "summary": "OpenAI財団理事が強力なAIの早期登場を警告し、開発の一部停止を訴えた。",
-    "url": "https://news.yahoo.co.jp/articles/73e95a28c5836becb1ab71360c878506779c39b1",
-    "source": "Yahoo!ニュース",
-    "ts": 1797028316000
-  },
-  {
-    "title": "TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO　AIの可能性と危険性を象徴",
-    "summary": "TIME誌が2026年の今年の人にAnthropicのアモデイCEOを選出した。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/",
-    "source": "ITmedia NEWS",
-    "ts": 1796940660000
-  },
-  {
-    "title": "アドビ、Museと連携。チャットからPhotoshopやAcrobatを直接操作 - AI Watch",
-    "summary": "Muse向けコネクタを米国で開始、Express等に対応。",
-    "url": "https://ai.watch.impress.co.jp/docs/news/2163985.html",
-    "source": "AI Watch",
-    "ts": 1796955240000
-  },
-  {
-    "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に（ITmedia NEWS）",
-    "summary": "待機リスト撤廃、150カ国超の有料プランで一般提供。",
-    "url": "https://news.yahoo.co.jp/articles/988a71ed57e22649adf6d75c6271fa90cf83dbfd",
-    "source": "ITmedia NEWS（Yahoo!ニュース）",
-    "ts": 1796945220000
-  },
-  {
-    "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も（ITmedia NEWS）",
-    "summary": "Workspace統合と特化型エージェントminisを展開開始。",
-    "url": "https://news.yahoo.co.jp/articles/9e0ae47f3cea77473093992fd6800f0265fb8059",
-    "source": "ITmedia NEWS（Yahoo!ニュース）",
-    "ts": 1796855880000
-  },
-  {
-    "title": "ChatGPT／Codexの1回当たり電力消費は「テレビ15秒分」、水消費は「ゴマ1粒大」　OpenAI自ら算出（1/2 ページ） - ITmedia AI＋",
-    "summary": "中央値は電力0.33Wh、水0.002mlとOpenAIが公表。",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/",
-    "source": "ITmedia AI＋",
-    "ts": 1797033552636
-  },
-  {
-    "title": "AIニュースまとめ（12月11日）｜Kakao・OpenAI・Gemini",
-    "summary": "Kakaoのオムニモーダル公開など12月11日の6件まとめ。",
-    "url": "https://labmemo.com/ai-news-roundup-2026-12-11/",
-    "source": "labmemo.com",
-    "ts": 1796914800000
   }
 ]
