@@ -1,5 +1,54 @@
 [
   {
+    "title": "動画生成AI「Kling 4.5 Preview」公開、日本風アニメの品質に驚きの声",
+    "summary": "快手が有料会員向けに先行公開。カメラワークや日本語の音声・セリフ生成に対応。",
+    "url": "https://pronaviai.com/news/2866",
+    "source": "プロナビAI",
+    "ts": 1797325173034
+  },
+  {
+    "title": "蓄積された2D図面をAIで3Dモデル化、丸文システムズがサービス提供開始",
+    "summary": "2D図面をアップロードするとAIが解析し、最短1時間で3Dモデルを生成する。",
+    "url": "https://pronaviai.com/news/2865",
+    "source": "プロナビAI",
+    "ts": 1797325173034
+  },
+  {
+    "title": "Sakana AI、エージェントハーネス「Sakana Code」 オープンソースで公開、先着でクレジット10ドル分も無料提供",
+    "summary": "Sakana Fuguに最適化したコーディングエージェントをApache 2.0で公開した。",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
+    "source": "ITmedia AI＋",
+    "ts": 1797309684000
+  },
+  {
+    "title": "APIのないレガシーシステムでもAI操作が可能に、テックタッチが新手法を発表",
+    "summary": "画面構造を読み取るUIエージェントで、APIのない既存システムも自動操作できる。",
+    "url": "https://pronaviai.com/news/2862",
+    "source": "プロナビAI",
+    "ts": 1797325173034
+  },
+  {
+    "title": "Claude、スマホ用ウィジェットの自作機能を追加",
+    "summary": "AnthropicがiPhone・Android向けカスタムウィジェット作成のベータ版を開始した。",
+    "url": "https://pronaviai.com/news/2861",
+    "source": "プロナビAI",
+    "ts": 1797325173034
+  },
+  {
+    "title": "Googleが個人向け「Geminiエージェント」を無料公開、既存のTasksとの違いとは",
+    "summary": "米国などで無料提供開始。複数アプリを横断し自律的にタスクを実行する。",
+    "url": "https://pronaviai.com/news/2860",
+    "source": "プロナビAI",
+    "ts": 1797325173034
+  },
+  {
+    "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更",
+    "summary": "1つの会話で質問から業務遂行まで可能に。Codexと利用枠も共通化する。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
+    "source": "ITmedia NEWS",
+    "ts": 1797287153000
+  },
+  {
     "title": "NEC、200体以上のAIエージェント社員を監視する「AIOC」を公開",
     "summary": "NECが200体超のAI社員を統治・監視するAIOCの運用を開始した。",
     "url": "https://japan.zdnet.com/article/35256365/",
@@ -299,54 +348,5 @@
     "url": "https://ai-podium.com/ai-news-top-10-13-december-2026/",
     "source": "ai-podium.com",
     "ts": 1797152315818
-  },
-  {
-    "title": "〖12/12 AIニュース〗GPT-6.3 Astra 24時間実行／Gemini社員とClaude Duet／日立×Sakana防御／時短の85％は別業務",
-    "summary": "GPT-6.3 Astra、Claude Duet、日立×Sakana AI提携など12月12日のAI実務ニュース。",
-    "url": "https://dai.ninja/articles/ai-news-2026-12-12.html",
-    "source": "dai.ninja",
-    "ts": 1797001200000
-  },
-  {
-    "title": "AI News Roundup: GPT-6.3 Astra and Gemini for Business",
-    "summary": "GPT-6.3 AstraとGeminiエージェント展開を中心とした今週のAIニュースまとめ。",
-    "url": "https://chaen.ai/en/journal/2026-12-13-ai-news-weekly-astra-gemini-agent-w50-26-w50/",
-    "source": "chaen.ai",
-    "ts": 1797152315818
-  },
-  {
-    "title": "Anthropic vs OpenAI: AI math proof claims disputed",
-    "summary": "AnthropicとOpenAIのAI数学証明を巡る主張と検証状況を報じた記事。",
-    "url": "https://realfeed.in/anthropic-and-openai-clash-over-ai-generated-math-proofs/",
-    "source": "realfeed.in",
-    "ts": 1797152315818
-  },
-  {
-    "title": "OpenAI Adds 12 Unverified Math Manuscripts to GitHub, Claiming Extended Riemann, abc and Schanuel Proofs",
-    "summary": "未公開モデル生成の数学原稿12本を公開、リーマン・abc等の証明を主張。未検証。",
-    "url": "https://intelligencebeat.com/news/openai-adds-12-math-manuscripts-riemann-schanuel-abc-20261212",
-    "source": "IntelligenceBeat",
-    "ts": 1797044400000
-  },
-  {
-    "title": "ファーウェイのAI半導体「昇騰」、出荷100万個突破 今後5年で10倍増を見込む",
-    "summary": "2026年のAscend出荷が100万個突破、売上高1兆元超の見通しも示した。",
-    "url": "https://chinanews.jp/archives/38637",
-    "source": "中国経済新聞",
-    "ts": 1797044400000
-  },
-  {
-    "title": "Unitree Open-Sources 18 Robot Skills That Let Claude Code and Codex Drive Its Robots",
-    "summary": "ロボット用スキル18件をApache 2.0で公開、学習・データ収集なしで実行可能。",
-    "url": "https://aibacon.net/posts/unitree-robotskills-claude-code-codex-drive-robots-dec-11.html",
-    "source": "AI Bacon",
-    "ts": 1797123600000
-  },
-  {
-    "title": "Thinking Machines Releases Inkling 2 Mini Base Open Weights",
-    "summary": "26.4BのベースモデルをApache 2.0で公開、研究・微調整向けチェックポイント。",
-    "url": "https://chainaiwire.com/thinking-machines-inkling-2-mini-base-open-weights/",
-    "source": "ChainAIWire",
-    "ts": 1796958000000
   }
 ]
