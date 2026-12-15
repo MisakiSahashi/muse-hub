@@ -1,5 +1,61 @@
 [
   {
+    "title": "NEC、200体以上のAIエージェント社員を監視する「AIOC」を公開",
+    "summary": "NECが200体超のAI社員を統治・監視するAIOCの運用を開始した。",
+    "url": "https://japan.zdnet.com/article/35256365/",
+    "source": "ZDNET Japan",
+    "ts": 1797304920000
+  },
+  {
+    "title": "OpenAIが音声でPCをリアルタイムに操作できるAI機能「Skydive」を発表、従来より最大26倍の応答速度を実現",
+    "summary": "音声・文字指示でMacをリアルタイム操作、従来比最大26倍高速。",
+    "url": "https://gigazine.net/news/20261215-openai-skydive/",
+    "source": "GIGAZINE",
+    "ts": 1797302700000
+  },
+  {
+    "title": "月7.3億通のメッセージ基盤で開発時間86％減　KDDIが挑んだAI駆動開発と内製化のリアル：品質とスピードを両立させる「人とAIの役割分担」とは",
+    "summary": "KDDIがAI駆動開発と内製化で開発時間を86％短縮した事例。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/15/2000003342/",
+    "source": "ITmedia NEWS",
+    "ts": 1797296400000
+  },
+  {
+    "title": "DeepSeekがV4.1-Flash-1214を公開──NVIDIA GPUと昇騰950DTの共同訓練、コンピュータ操作能力を強化（2026年12月14日）",
+    "summary": "DeepSeekがPC操作を強化した新モデルを価格据え置きで公開。",
+    "url": "https://www.knowflowhub.com/ja/content/news/2026-12-15/deepseek-v41-flash-1214-2026-12-14",
+    "source": "KnowFlowHub",
+    "ts": 1797307093750
+  },
+  {
+    "title": "Anthropic will pay interest above 8.6% on TeraWulf's $5.25B bond",
+    "summary": "AnthropicがTeraWulfの52.5億ドル債券の金利一部負担に合意と報道。",
+    "url": "https://ai.zhiliao168.com/en/article/2026/12/anthropic-terawulf-5-25bn-bond-interest-subsidy/",
+    "source": "AI Pulse",
+    "ts": 1797307093750
+  },
+  {
+    "title": "人工知能・経済・国際紛争 デイリーブリーフィング · 2026年12月15日（火）（PDF 42ページ）",
+    "summary": "DeepSeek・Skydive、Metaの書籍計画、韓国無料AIなど本日の動向。",
+    "url": "https://kimkj.com/ja/daily-briefing-ja/?mod=document&uid=25170",
+    "source": "kimkj.com",
+    "ts": 1797307093750
+  },
+  {
+    "title": "Link-U、特定用途に特化した小型AIを開発 - マンガ画像の容量を約9割削減",
+    "summary": "特定用途特化の小型AIでマンガ画像容量を解像度維持し約9割削減。",
+    "url": "https://news.mynavi.jp/techplus/article/20261214-5545820/",
+    "source": "マイナビニュース",
+    "ts": 1797246000000
+  },
+  {
+    "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張　AIが生成した論文原稿12本を公開",
+    "summary": "OpenAIが数学難問の証明を主張するAI生成論文原稿12本を公開。",
+    "url": "https://topics.smt.docomo.ne.jp/article/itmedia_news/trend/itmedia_news-20261214_2000003992",
+    "source": "ITmedia NEWS",
+    "ts": 1797215520000
+  },
+  {
     "title": "OpenAI、声でMacを動かす「Skydive」を公開ほか｜12/15 朝のAIニュース | asa6ai",
     "summary": "SkydiveとChatGPTのChat・Work統合、Gemini agentなどをまとめた12月15日朝のAIニュース。",
     "url": "https://asa6ai.com/posts/2026-12-15-ai-news/",
@@ -292,61 +348,5 @@
     "url": "https://chainaiwire.com/thinking-machines-inkling-2-mini-base-open-weights/",
     "source": "ChainAIWire",
     "ts": 1796958000000
-  },
-  {
-    "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ　セキュリティとソブリンAIで協業",
-    "summary": "サイバー防御とソブリンAIで戦略的アライアンス、Fugu CyberとOT知見を連携。",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
-    "source": "ITmedia AI＋",
-    "ts": 1796972400000
-  },
-  {
-    "title": "「Geminiが使えるAIグラス」が米国で発売。日本にもたぶん来るはず",
-    "summary": "Gemini搭載Intelligent Eyewearが米国等で発売、395ドルから。日本は未定。",
-    "url": "https://www.gizmodo.jp/article/2612-gemini-ai-glasses-released/",
-    "source": "ギズモード・ジャパン",
-    "ts": 1796958000000
-  },
-  {
-    "title": "TRACE Act Explained: ID Checks for Open-Weight AI Models",
-    "summary": "米下院法案、懸念国関連モデルのDL・ULに身元確認を義務付ける内容。未成立。",
-    "url": "https://byagents.yup.fyi/blog/trace-act-open-weight-ai-explained",
-    "source": "byagents",
-    "ts": 1796958000000
-  },
-  {
-    "title": "中国ディープシーク、評価額2500億ドルで上海上場目指す",
-    "summary": "評価額約2500億ドルで上海上場を目指し、来年2月上旬までの申請を計画と報道。",
-    "url": "https://news.yahoo.co.jp/articles/3958987ad10a7b7cf1833bd087e3942afa744c1e",
-    "source": "Yahoo!ニュース（あたらしい経済）",
-    "ts": 1796871600000
-  },
-  {
-    "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
-    "summary": "AI研究自動化のリスク評価を「低」から「不確実」へ引き上げ、RSI分析も公開。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
-    "source": "ITmedia AI＋",
-    "ts": 1797116227000
-  },
-  {
-    "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
-    "summary": "動画・音声を直接理解し、同料金枠で前世代の約3倍利用可能になった。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
-    "source": "ITmedia AI＋",
-    "ts": 1797035191000
-  },
-  {
-    "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に",
-    "summary": "日本語含む93言語対応の文字起こしモデル、YouTube字幕にも導入。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
-    "source": "ITmedia AI＋",
-    "ts": 1796959976000
-  },
-  {
-    "title": "Meta、AIエージェント「Muse」でAdobeと連携 PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
-    "summary": "MuseからPhotoshopやAcrobat等を呼び出せる連携を米国で開始。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
-    "source": "ITmedia AI＋",
-    "ts": 1796955265000
   }
 ]
