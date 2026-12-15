@@ -1,5 +1,61 @@
 [
   {
+    "title": "OpenAI、声でMacを動かす「Skydive」を公開ほか｜12/15 朝のAIニュース | asa6ai",
+    "summary": "SkydiveとChatGPTのChat・Work統合、Gemini agentなどをまとめた12月15日朝のAIニュース。",
+    "url": "https://asa6ai.com/posts/2026-12-15-ai-news/",
+    "source": "asa6ai",
+    "ts": 1797282000000
+  },
+  {
+    "title": "ChatGPT — December 14, 2026",
+    "summary": "ChatGPTがChatとWorkを1つの会話に統合し、Mac向けSkydiveも提供開始。",
+    "url": "https://getaidrops.com/openai/changelog/2026-12-14-ba9ac3c5",
+    "source": "AI Drops",
+    "ts": 1797292808620
+  },
+  {
+    "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
+    "summary": "Googleが継続会話で作業を任せられるGemini Agentを4カ国で提供開始。",
+    "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
+    "source": "Engadget",
+    "ts": 1797292808620
+  },
+  {
+    "title": "Google、Gemini Agentの提供を4カ国で開始 無料プランから利用可",
+    "summary": "Gemini Agentは米国など4カ国で開始、日本は対象外で無料プランから利用可。",
+    "url": "https://saitotechplus.com/pages/ai-news/20261214-the-free-gemini-agent-begins-rolling-out-in-kli6ur.html",
+    "source": "さいとうテックプラス",
+    "ts": 1797292808620
+  },
+  {
+    "title": "DeepSeek V4.1-Flash-1214 Adds Parallel Tool Calls",
+    "summary": "DeepSeekが並列ツール呼び出し対応のV4.1-Flash-1214を同価格で公開。",
+    "url": "https://www.bitsminds.com/news/deepseek-v4-1-flash-1214-parallel-tool-calls",
+    "source": "BitsMinds",
+    "ts": 1797275522000
+  },
+  {
+    "title": "AI news brief: Monday, December 14, 2026",
+    "summary": "Skydive、Gemini Agent、DeepSeek新モデルなど12月14日のAIニュース37件。",
+    "url": "https://ai-news.ikangai.com/briefs/2026-12-14/",
+    "source": "IKANGAI AI News",
+    "ts": 1797292808620
+  },
+  {
+    "title": "GPT-6.3 Astra公開、日立とSakana AIが戦略提携、Nano Banana 3登場｜先週のAIニュースまとめ（2026年12月7日〜13日）",
+    "summary": "GPT-6.3 AstraやNano Banana 3、日立とSakana AI提携など先週の主要7件。",
+    "url": "https://cantabile.alhinc.jp/culture/12790/",
+    "source": "Cantabile",
+    "ts": 1797292808620
+  },
+  {
+    "title": "OpenAI、音声・動画を直接理解する「GPT-6.3 Astra」を公開——Anthropicは49万人調査とAI研究自動化のリスク評価引き上げ｜Marukei Factory",
+    "summary": "GPT-6.3 Astra公開とAnthropicの49万人調査、リスク評価引き上げを解説。",
+    "url": "https://note.com/marukei_factory/n/n32cddad89fdd",
+    "source": "note",
+    "ts": 1797292808620
+  },
+  {
     "title": "「人工知能」が１０位にランク、内閣府が３０年に向けたＡＸの具体像と領域別ロードマップを公表＜注目テーマ＞",
     "summary": "内閣府が2030年に向けたAXの具体像と20領域のロードマップを公表した。",
     "url": "https://minkabu.jp/news/4684001",
@@ -292,61 +348,5 @@
     "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
     "source": "ITmedia AI＋",
     "ts": 1796955265000
-  },
-  {
-    "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
-    "summary": "研究プレビュー終了、日本含む150超の国・地域で有料プラン提供。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
-    "source": "ITmedia AI＋",
-    "ts": 1796945221000
-  },
-  {
-    "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も",
-    "summary": "企業向けGeminiエージェントを日本含む世界へ展開、minisも開始。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
-    "source": "ITmedia AI＋",
-    "ts": 1796855939000
-  },
-  {
-    "title": "Opus 5.5とGemini 4 Neon超え「GPT-6.3 Astra」登場",
-    "summary": "OpenAIの最上位モデルGPT-6.3 Astraが発表され、ChatGPTとCodexで順次提供開始。",
-    "url": "https://pc.watch.impress.co.jp/docs/news/2164296.html",
-    "source": "PC Watch",
-    "ts": 1797065923629
-  },
-  {
-    "title": "AI活用で浮いた時間、休憩・余暇に回らず　85％が別の仕事に　2025年のデンマーク2.5万人調査",
-    "summary": "デンマーク約2.5万人調査で、AIで節約した時間の85％が別の業務に充てられた。",
-    "url": "https://news.infoseek.co.jp/article/itmedia_news_202612112000003900/",
-    "source": "ITmedia NEWS",
-    "ts": 1797046500000
-  },
-  {
-    "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？：ClaudeやOpenAIを含むマルチモデル対応",
-    "summary": "Google CloudがGeminiエージェントのグローバル提供開始を発表した。",
-    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
-    "source": "＠IT",
-    "ts": 1796979600000
-  },
-  {
-    "title": "OpenAI が GPT‑6.3 Astra を発表、オープンウェイト規制の話題も｜今朝のAI関連ニュース 12/12",
-    "summary": "OpenAIの新モデルGPT-6.3 Astra発表とオープンウェイト規制の話題をまとめた記事。",
-    "url": "https://note.com/hijamac/n/n736cfe312523",
-    "source": "note",
-    "ts": 1797025868000
-  },
-  {
-    "title": "今日のAIニュース7選｜2026年12月12日｜AIの危険度上昇｜宮野宏樹",
-    "summary": "Anthropicの危険度評価見直しなど、12月11日のAIニュース7本を整理した記事。",
-    "url": "https://note.com/hirokimiyano/n/n2f3be1671378",
-    "source": "note",
-    "ts": 1797065923629
-  },
-  {
-    "title": "会計元帳・端末・24時間実行へ広がるAI実装と運用評価｜今週のAI重要ニュース3選｜FTF Flow",
-    "summary": "会計連携や端末内モデル、24時間実行エージェントなど今週のAI動向を整理。",
-    "url": "https://note.com/ftf_flow/n/nb78f223e3c88",
-    "source": "note",
-    "ts": 1797065923629
   }
 ]
