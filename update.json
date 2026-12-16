@@ -1,7 +1,1 @@
-{
-  "versionCode": 11,
-  "versionName": "2.0",
-  "apkUrl": "https://raw.githubusercontent.com/MisakiSahashi/muse-hub/b424d70259e703b3ad3a23f38cb493ab77c1910b/MuseHub.apk",
-  "notes": "フィードと朝ブリーフィングの届け方を作り直しました。ハブが定期的に取りに行く方式になり、アプリを閉じていても届いて通知が出ます。設定に「今すぐ同期」と最終同期時刻も追加",
-  "sha256": "760ece06a5091e3041ae1cb5a8b4952af35846f8fced33aee57183f1912a6bbb"
-}
+{"versionCode":12,"versionName":"2.1","notes":"キーボード表示時に入力欄が隠れる問題を修正（IMEインセット対応）","apkUrl":"https://raw.githubusercontent.com/MisakiSahashi/muse-hub/7e98cc9e0f9e9fc59c7146eaba56a47b9dbcc5a7/MuseHub.apk","sha256":"879b9571b64c5628f7fc6a0eb72fde5abacf83dc47092a4f719aca8724f21245"}
