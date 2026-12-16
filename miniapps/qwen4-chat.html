@@ -1,0 +1,391 @@
+<!-- miniapp name="Qwen4 チャット" -->
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Qwen4 チャット</title>
+<style>
+  :root{
+    --bg:#101418; --panel:#171d24; --panel2:#1e262f; --line:#2a343f;
+    --text:#e8eef4; --muted:#93a3b3; --accent:#4da3ff; --accent2:#2b6cb0;
+    --user:#1d3a5f; --ok:#3fb96f; --ng:#e5534b; --code:#0b0f13;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);
+    font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;
+    height:100%;overflow:hidden;overscroll-behavior:none}
+  /* #app height is driven by visualViewport (keyboard-aware); 100dvh is fallback */
+  #app{position:fixed;left:0;right:0;top:0;height:100dvh;
+    display:flex;flex-direction:column;background:var(--bg)}
+  header{display:flex;align-items:center;gap:8px;padding:8px 10px;
+    background:var(--panel);border-bottom:1px solid var(--line);flex:none}
+  header .logo{flex:none;display:block}
+  header .ttl{flex:1;min-width:0}
+  header .ttl b{display:block;font-size:15px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  header .ttl span{display:block;font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--muted);vertical-align:1px;margin-right:4px}
+  .dot.ok{background:var(--ok)} .dot.ng{background:var(--ng)}
+  .hbtn{flex:none;min-width:40px;height:40px;padding:0 8px;border:1px solid var(--line);
+    background:var(--panel2);color:var(--text);border-radius:10px;font-size:12px;cursor:pointer}
+  .hbtn.on{border-color:var(--accent);color:var(--accent)}
+  #settings{display:none;padding:10px;background:var(--panel);border-bottom:1px solid var(--line);flex:none}
+  #settings.open{display:block}
+  #settings label{display:block;font-size:11px;color:var(--muted);margin:8px 0 4px}
+  #settings input,#settings textarea{width:100%;padding:9px;border-radius:8px;border:1px solid var(--line);
+    background:var(--code);color:var(--text);font-size:13px}
+  #settings .row{display:flex;gap:8px;margin-top:10px}
+  #settings .row button{flex:1;height:40px;border-radius:10px;border:1px solid var(--line);
+    background:var(--panel2);color:var(--text);font-size:13px;cursor:pointer}
+  #log{flex:1;min-height:0;overflow-y:auto;padding:12px 10px 4px;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+  .msg{margin:0 0 12px;max-width:92%}
+  .msg.user{margin-left:auto}
+  .bubble{padding:9px 12px;border-radius:14px;font-size:15px;line-height:1.55;
+    word-break:break-word;overflow-wrap:anywhere}
+  .msg.user .bubble{background:var(--user);border-bottom-right-radius:4px;white-space:pre-wrap}
+  .msg.ai .bubble{background:var(--panel);border:1px solid var(--line);border-bottom-left-radius:4px}
+  .msg .meta{font-size:10px;color:var(--muted);margin-top:3px}
+  .msg.user .meta{text-align:right}
+  details.think{margin:0 0 8px;border:1px dashed var(--line);border-radius:10px;padding:6px 10px;background:rgba(255,255,255,.02)}
+  details.think summary{font-size:12px;color:var(--muted);cursor:pointer}
+  details.think .tbody{font-size:12.5px;color:var(--muted);white-space:pre-wrap;line-height:1.5;margin-top:6px;
+    max-height:180px;overflow-y:auto}
+  .bubble pre{background:var(--code);border:1px solid var(--line);border-radius:8px;
+    padding:9px;overflow-x:auto;font-size:12.5px;line-height:1.45;margin:8px 0}
+  .bubble code{font-family:ui-monospace,Menlo,Consolas,monospace}
+  .bubble p code{background:var(--code);padding:1px 5px;border-radius:5px;font-size:13px}
+  .bubble p{margin:0 0 8px} .bubble p:last-child{margin-bottom:0}
+  .bubble ul,.bubble ol{margin:4px 0 8px;padding-left:22px}
+  .bubble h1,.bubble h2,.bubble h3{font-size:16px;margin:10px 0 6px}
+  .bubble a{color:var(--accent)}
+  .cursor::after{content:"▍";color:var(--accent);animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  #empty{color:var(--muted);font-size:13px;text-align:center;margin:36px 16px;line-height:1.7}
+  footer{flex:none;padding:8px 10px calc(8px + env(safe-area-inset-bottom));
+    background:var(--panel);border-top:1px solid var(--line)}
+  #composer{display:flex;gap:8px;align-items:flex-end}
+  #input{flex:1;resize:none;max-height:120px;min-height:44px;padding:11px 12px;
+    border-radius:12px;border:1px solid var(--line);background:var(--code);
+    color:var(--text);font-size:16px;line-height:1.4;font-family:inherit}
+  #send{flex:none;width:52px;height:44px;border:none;border-radius:12px;
+    background:var(--accent2);color:#fff;font-size:14px;cursor:pointer}
+  #send:disabled{opacity:.45}
+  #stop{flex:none;width:52px;height:44px;border:1px solid var(--ng);border-radius:12px;
+    background:transparent;color:var(--ng);font-size:14px;cursor:pointer;display:none}
+</style>
+</head>
+<body>
+<div id="app">
+<header>
+  <svg class="logo" width="34" height="34" viewBox="0 0 192 192" aria-hidden="true">
+    <rect width="192" height="192" rx="40" fill="#1d3a5f"/>
+    <path d="M96 30 a52 52 0 1 0 30 94 l26 26 a10 10 0 0 0 14-14 l-24-24 A52 52 0 0 0 96 30z" fill="none" stroke="#4da3ff" stroke-width="13"/>
+    <circle cx="74" cy="88" r="9" fill="#e8eef4"/><circle cx="96" cy="88" r="9" fill="#e8eef4"/><circle cx="118" cy="88" r="9" fill="#e8eef4"/>
+  </svg>
+  <div class="ttl">
+    <b style="white-space:nowrap">Qwen4 チャット <span style="color:var(--muted);font-weight:normal;font-size:11px">v3</span></b>
+    <span id="status"><span class="dot"></span>接続確認中…</span>
+  </div>
+  <button class="hbtn on" id="thinkBtn" title="思考モード">思考</button>
+  <button class="hbtn" id="setBtn" title="設定">設定</button>
+</header>
+
+<div id="settings">
+  <label>APIエンドポイント（OpenAI互換 /v1）</label>
+  <input id="epInput" type="url" autocomplete="off" autocapitalize="off" spellcheck="false">
+  <label>システムプロンプト（空欄可）</label>
+  <textarea id="sysInput" rows="2"></textarea>
+  <div class="row">
+    <button id="saveSet">保存して再接続</button>
+    <button id="clearHist">履歴を消す</button>
+  </div>
+</div>
+
+<div id="log">
+  <div id="empty">aqpcのQwen4-35B-A3Bと直接チャットできます。<br>TailscaleをONにして送信してください。</div>
+</div>
+
+<footer>
+  <div id="composer">
+    <textarea id="input" rows="1" placeholder="メッセージを入力"></textarea>
+    <button id="stop">停止</button>
+    <button id="send">送信</button>
+  </div>
+</footer>
+</div>
+
+<script>
+"use strict";
+var DEFAULT_EP = "https://aqpc.tailcd383a.ts.net:8443/v1";
+var LS = { ep:"qwen4chat.ep", sys:"qwen4chat.sys", hist:"qwen4chat.hist", think:"qwen4chat.think" };
+var $ = function(id){ return document.getElementById(id); };
+var logEl=$("log"), inputEl=$("input"), sendBtn=$("send"), stopBtn=$("stop"),
+    statusEl=$("status"), thinkBtn=$("thinkBtn");
+
+var endpoint = localStorage.getItem(LS.ep) || DEFAULT_EP;
+var systemPrompt = localStorage.getItem(LS.sys) || "";
+var thinking = localStorage.getItem(LS.think) !== "0";
+var chatHistory = [];
+try { chatHistory = JSON.parse(localStorage.getItem(LS.hist) || "[]"); } catch(e){ chatHistory=[]; }
+var modelId = "qwen4-35b-ora";
+var abortCtl = null, busy = false;
+
+function saveHist(){
+  try { localStorage.setItem(LS.hist, JSON.stringify(chatHistory.slice(-60))); } catch(e){}
+}
+function esc(s){
+  return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+          .replace(/"/g,"&quot;");
+}
+/* markdown-lite: code blocks, inline code, bold, headings, lists, links */
+function md(src){
+  var blocks = [], i;
+  src = src.replace(/```(\w*)\n([\s\S]*?)(```|$)/g, function(m,lang,code){
+    blocks.push("<pre><code>"+esc(code.replace(/\n$/,""))+"</code></pre>");
+    return "\u0001"+(blocks.length-1)+"\u0001";
+  });
+  var lines = esc(src).split("\n"), out=[], list=null;
+  function inline(s){
+    return s.replace(/`([^`]+)`/g,"<code>$1</code>")
+            .replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>")
+            .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>');
+  }
+  function closeList(){ if(list){ out.push(list==="ul"?"</ul>":"</ol>"); list=null; } }
+  for(i=0;i<lines.length;i++){
+    var ln=lines[i], m;
+    if(/^\u0001\d+\u0001$/.test(ln.trim())){ closeList(); out.push(ln.trim()); continue; }
+    if(m=ln.match(/^(#{1,3})\s+(.*)/)){ closeList(); out.push("<h"+m[1].length+">"+inline(m[2])+"</h"+m[1].length+">"); continue; }
+    if(m=ln.match(/^\s*[-*]\s+(.*)/)){ if(list!=="ul"){closeList();out.push("<ul>");list="ul";} out.push("<li>"+inline(m[1])+"</li>"); continue; }
+    if(m=ln.match(/^\s*\d+[.)]\s+(.*)/)){ if(list!=="ol"){closeList();out.push("<ol>");list="ol";} out.push("<li>"+inline(m[1])+"</li>"); continue; }
+    closeList();
+    if(ln.trim()==="") continue;
+    out.push("<p>"+inline(ln)+"</p>");
+  }
+  closeList();
+  return out.join("").replace(/\u0001(\d+)\u0001/g,function(m,n){return blocks[+n];});
+}
+function scrollBottom(){ logEl.scrollTop = logEl.scrollHeight; }
+function addMsg(role, content, reasoning, meta){
+  var empty=$("empty"); if(empty) empty.remove();
+  var wrap=document.createElement("div"); wrap.className="msg "+(role==="user"?"user":"ai");
+  var html="";
+  if(role!=="user" && reasoning){
+    html += '<details class="think"><summary>思考過程</summary><div class="tbody">'+esc(reasoning)+"</div></details>";
+  }
+  html += '<div class="bubble">'+(role==="user"?esc(content):md(content))+"</div>";
+  if(meta) html += '<div class="meta">'+esc(meta)+"</div>";
+  wrap.innerHTML=html;
+  logEl.appendChild(wrap); scrollBottom();
+  return wrap;
+}
+function renderHistory(){
+  logEl.innerHTML="";
+  if(!chatHistory.length){
+    logEl.innerHTML='<div id="empty">aqpcのQwen4-35B-A3Bと直接チャットできます。<br>TailscaleをONにして送信してください。</div>';
+    return;
+  }
+  chatHistory.forEach(function(m){ addMsg(m.role, m.content, m.reasoning||"", ""); });
+}
+async function checkConn(){
+  statusEl.innerHTML='<span class="dot"></span>接続確認中…';
+  var t0=performance.now();
+  try{
+    var r=await fetch(endpoint+"/models",{cache:"no-store"});
+    if(!r.ok) throw new Error("HTTP "+r.status);
+    var d=await r.json();
+    if(d.data && d.data[0]) modelId=d.data[0].id;
+    var ms=Math.round(performance.now()-t0);
+    statusEl.innerHTML='<span class="dot ok"></span>'+esc(modelId)+" ・ "+ms+"ms";
+    return true;
+  }catch(e){
+    statusEl.innerHTML='<span class="dot ng"></span>未接続（Tailscale / aqpc確認）';
+    return false;
+  }
+}
+async function send(){
+  var text=inputEl.value.trim();
+  if(!text || busy) return;
+  inputEl.value=""; inputEl.style.height="auto";
+  chatHistory.push({role:"user",content:text}); saveHist();
+  addMsg("user",text,"","");
+  busy=true; sendBtn.disabled=true; stopBtn.style.display="block";
+  var wrap=addMsg("ai","","","");
+  var bubble=wrap.querySelector(".bubble"); bubble.classList.add("cursor");
+  var thinkEl=null, thinkBody=null;
+  if(thinking){
+    thinkEl=document.createElement("details"); thinkEl.className="think"; thinkEl.open=true;
+    thinkEl.innerHTML="<summary>思考中…</summary><div class=\"tbody\"></div>";
+    wrap.insertBefore(thinkEl,bubble); thinkBody=thinkEl.querySelector(".tbody");
+  }
+  var msgs=[];
+  if(systemPrompt.trim()) msgs.push({role:"system",content:systemPrompt.trim()});
+  chatHistory.slice(-30).forEach(function(m){ msgs.push({role:m.role,content:m.content}); });
+  var body={
+    model:modelId, messages:msgs, stream:true, max_tokens:4096,
+    temperature: thinking?1.0:0.7, top_p:0.95, top_k:20,
+    chat_template_kwargs:{enable_thinking:thinking}
+  };
+  abortCtl=new AbortController();
+  var content="", reasoning="", t0=performance.now(), usage=null, timings=null;
+  try{
+    var r=await fetch(endpoint+"/chat/completions",{
+      method:"POST", headers:{"Content-Type":"application/json"},
+      body:JSON.stringify(body), signal:abortCtl.signal
+    });
+    if(!r.ok) throw new Error("HTTP "+r.status+" "+(await r.text()).slice(0,200));
+    var reader=r.body.getReader(), dec=new TextDecoder(), buf="";
+    while(true){
+      var chunk=await reader.read();
+      if(chunk.done) break;
+      buf+=dec.decode(chunk.value,{stream:true});
+      var parts=buf.split("\n\n"); buf=parts.pop();
+      for(var i=0;i<parts.length;i++){
+        var line=parts[i].trim();
+        if(line.indexOf("data:")!==0) continue;
+        var data=line.slice(5).trim();
+        if(data==="[DONE]") continue;
+        var j; try{ j=JSON.parse(data); }catch(e){ continue; }
+        if(j.usage) usage=j.usage;
+        if(j.timings) timings=j.timings;
+        var delta=(j.choices&&j.choices[0]&&j.choices[0].delta)||{};
+        if(delta.reasoning_content){
+          reasoning+=delta.reasoning_content;
+          if(thinkBody){ thinkBody.textContent=reasoning; thinkBody.scrollTop=thinkBody.scrollHeight; }
+        }
+        if(delta.content){
+          content+=delta.content;
+          bubble.innerHTML=md(content); scrollBottom();
+        }
+      }
+    }
+    if(thinkEl){
+      thinkEl.open=false;
+      thinkEl.querySelector("summary").textContent="思考過程";
+      if(!reasoning) thinkEl.remove();
+    }
+    if(!content) bubble.innerHTML=md("（応答が空でした）");
+    var secs=((performance.now()-t0)/1000).toFixed(1);
+    var meta=secs+"秒";
+    if(timings && timings.predicted_per_second)
+      meta+=" ・ "+timings.predicted_per_second.toFixed(0)+" tok/s";
+    else if(usage && usage.completion_tokens)
+      meta+=" ・ "+usage.completion_tokens+" tok";
+    var metaEl=document.createElement("div"); metaEl.className="meta"; metaEl.textContent=meta;
+    wrap.appendChild(metaEl);
+    chatHistory.push({role:"assistant",content:content,reasoning:reasoning}); saveHist();
+    checkConn();
+  }catch(e){
+    if(e.name==="AbortError"){
+      bubble.innerHTML=md(content||"（停止しました）");
+      if(content){ chatHistory.push({role:"assistant",content:content,reasoning:reasoning}); saveHist(); }
+    }else{
+      bubble.innerHTML=md("**エラー**: "+e.message+"\n\nTailscaleがONか、aqpcが起動しているか確認してください。");
+      statusEl.innerHTML='<span class="dot ng"></span>未接続（Tailscale / aqpc確認）';
+    }
+    if(thinkEl && !reasoning) thinkEl.remove();
+    if(thinkEl) thinkEl.open=false;
+  }finally{
+    bubble.classList.remove("cursor");
+    busy=false; sendBtn.disabled=false; stopBtn.style.display="none"; abortCtl=null;
+    scrollBottom();
+  }
+}
+sendBtn.addEventListener("click",send);
+stopBtn.addEventListener("click",function(){ if(abortCtl) abortCtl.abort(); });
+inputEl.addEventListener("keydown",function(e){
+  if(e.key==="Enter" && !e.shiftKey && !e.isComposing){ e.preventDefault(); send(); }
+});
+inputEl.addEventListener("input",function(){
+  inputEl.style.height="auto";
+  inputEl.style.height=Math.min(inputEl.scrollHeight,120)+"px";
+});
+function syncThinkBtn(){ thinkBtn.classList.toggle("on",thinking); }
+thinkBtn.addEventListener("click",function(){
+  thinking=!thinking; localStorage.setItem(LS.think,thinking?"1":"0"); syncThinkBtn();
+});
+$("setBtn").addEventListener("click",function(){
+  $("epInput").value=endpoint; $("sysInput").value=systemPrompt;
+  $("settings").classList.toggle("open");
+});
+$("saveSet").addEventListener("click",function(){
+  endpoint=$("epInput").value.trim().replace(/\/+$/,"")||DEFAULT_EP;
+  systemPrompt=$("sysInput").value;
+  localStorage.setItem(LS.ep,endpoint); localStorage.setItem(LS.sys,systemPrompt);
+  $("settings").classList.remove("open"); checkConn();
+});
+$("clearHist").addEventListener("click",function(){
+  chatHistory=[]; saveHist(); renderHistory(); $("settings").classList.remove("open");
+});
+/* Keyboard-aware viewport, two layers:
+   1. visualViewport tracking: when the host resizes the WebView for
+      the keyboard (hub v2.1+ adjustResize + IME insets, or a browser
+      with interactive-widget=resizes-content), visualViewport.height
+      shrinks and #app follows it exactly.
+   2. Fallback for hosts that overlay the keyboard without resizing
+      anything (hub v2.0 WebView: visualViewport never changed, so
+      layer 1 alone did nothing on the S23): if an input has focus
+      and the viewport has not shrunk within 350ms, shrink #app by an
+      estimated keyboard height (42% of full height) so the composer
+      sits above the keyboard. A later real resize cancels the
+      fallback, so the two never double-shift. Blur restores. */
+var appEl=$("app");
+var fullH=0, kbFallback=false, focusTimer=null;
+function vvH(){ return window.visualViewport?window.visualViewport.height:window.innerHeight; }
+function nearBottom(){
+  return logEl.scrollHeight - logEl.scrollTop - logEl.clientHeight < 120;
+}
+function fitViewport(){
+  var vv=window.visualViewport;
+  var stick=nearBottom();
+  var h=vvH();
+  if(!kbFallback && h>fullH) fullH=h;
+  if(kbFallback){
+    appEl.style.height=Math.max(240,Math.min(h,fullH-Math.round(fullH*0.42)))+"px";
+  }else{
+    appEl.style.height=h+"px";
+  }
+  appEl.style.transform=vv?("translateY("+vv.offsetTop+"px)"):"";
+  if(stick) scrollBottom();
+}
+function onViewportResize(){
+  /* A real shrink means the host handled the keyboard: drop fallback. */
+  if(kbFallback && vvH()<fullH-80) kbFallback=false;
+  fitViewport();
+}
+if(window.visualViewport){
+  window.visualViewport.addEventListener("resize",onViewportResize);
+  window.visualViewport.addEventListener("scroll",fitViewport);
+}
+window.addEventListener("resize",onViewportResize);
+window.addEventListener("orientationchange",function(){
+  kbFallback=false; fullH=0; setTimeout(fitViewport,150);
+});
+document.addEventListener("focusin",function(e){
+  if(!/^(INPUT|TEXTAREA)$/.test(e.target.tagName)) return;
+  var preH=vvH();
+  if(preH>fullH) fullH=preH;
+  clearTimeout(focusTimer);
+  focusTimer=setTimeout(function(){
+    /* Only when the viewport is still full-height: if it already
+       shrank before focus, the host handled the keyboard. */
+    if(document.activeElement===e.target && vvH()>preH-80 && preH>fullH-80){
+      kbFallback=true;
+    }
+    fitViewport(); scrollBottom();
+  },350);
+  setTimeout(function(){ fitViewport(); scrollBottom(); },60);
+});
+document.addEventListener("focusout",function(e){
+  if(!/^(INPUT|TEXTAREA)$/.test(e.target.tagName)) return;
+  clearTimeout(focusTimer);
+  setTimeout(function(){
+    if(!/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)){
+      kbFallback=false; fitViewport();
+    }
+  },120);
+});
+fitViewport();
+syncThinkBtn(); renderHistory(); checkConn();
+</script>
+</body>
+</html>
