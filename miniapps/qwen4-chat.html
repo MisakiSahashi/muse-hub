@@ -83,7 +83,7 @@
     <circle cx="74" cy="88" r="9" fill="#e8eef4"/><circle cx="96" cy="88" r="9" fill="#e8eef4"/><circle cx="118" cy="88" r="9" fill="#e8eef4"/>
   </svg>
   <div class="ttl">
-    <b style="white-space:nowrap">Qwen4 チャット <span style="color:var(--muted);font-weight:normal;font-size:11px">v3</span></b>
+    <b style="white-space:nowrap">Qwen4 チャット <span style="color:var(--muted);font-weight:normal;font-size:11px">v4</span></b>
     <span id="status"><span class="dot"></span>接続確認中…</span>
   </div>
   <button class="hbtn on" id="thinkBtn" title="思考モード">思考</button>
@@ -93,8 +93,10 @@
 <div id="settings">
   <label>APIエンドポイント（OpenAI互換 /v1）</label>
   <input id="epInput" type="url" autocomplete="off" autocapitalize="off" spellcheck="false">
-  <label>システムプロンプト（空欄可）</label>
-  <textarea id="sysInput" rows="2"></textarea>
+  <label>システムプロンプト（空欄で日本語固定のデフォルト）</label>
+  <textarea id="sysInput" rows="3"></textarea>
+  <label>温度 <span id="tempVal">0.6</span>（低いほど安定・言語の揺れ少／思考OFF時は-0.1）</label>
+  <input id="tempInput" type="range" min="0.2" max="1.2" step="0.1" value="0.6">
   <div class="row">
     <button id="saveSet">保存して再接続</button>
     <button id="clearHist">履歴を消す</button>
@@ -117,13 +119,20 @@
 <script>
 "use strict";
 var DEFAULT_EP = "https://aqpc.tailcd383a.ts.net:8443/v1";
-var LS = { ep:"qwen4chat.ep", sys:"qwen4chat.sys", hist:"qwen4chat.hist", think:"qwen4chat.think" };
+var LS = { ep:"qwen4chat.ep", sys:"qwen4chat.sys", hist:"qwen4chat.hist", think:"qwen4chat.think", temp:"qwen4chat.temp" };
+/* v4 (2026-12-16 tuning): Japanese-only system prompt + lower temperature
+   roughly halved language wobble (Chinese/English fragments) vs v3 defaults
+   (think T1.0/no system prompt) on 8 prompts x 2 seeds. presence_penalty
+   caused degenerate loops on this quant, so it is deliberately not sent. */
+var DEFAULT_SYS = "あなたは日本語で回答するアシスタントです。回答はすべて自然な日本語で書いてください。中国語や英語の単語・文章を混ぜないでください（コード、固有名詞、専門用語の原語表記は除く）。漢字は日本の常用漢字の字体を使い、簡体字は使わないでください。文体（です・ます調／だ・である調／フランクな口調）は、ユーザーの求めるトーンに合わせて最初から最後まで統一してください。";
 var $ = function(id){ return document.getElementById(id); };
 var logEl=$("log"), inputEl=$("input"), sendBtn=$("send"), stopBtn=$("stop"),
     statusEl=$("status"), thinkBtn=$("thinkBtn");
 
 var endpoint = localStorage.getItem(LS.ep) || DEFAULT_EP;
-var systemPrompt = localStorage.getItem(LS.sys) || "";
+var systemPrompt = localStorage.getItem(LS.sys) || DEFAULT_SYS;
+var temperature = parseFloat(localStorage.getItem(LS.temp));
+if(!(temperature>=0.2 && temperature<=1.2)) temperature = 0.6;
 var thinking = localStorage.getItem(LS.think) !== "0";
 var chatHistory = [];
 try { chatHistory = JSON.parse(localStorage.getItem(LS.hist) || "[]"); } catch(e){ chatHistory=[]; }
@@ -222,7 +231,8 @@ async function send(){
   chatHistory.slice(-30).forEach(function(m){ msgs.push({role:m.role,content:m.content}); });
   var body={
     model:modelId, messages:msgs, stream:true, max_tokens:4096,
-    temperature: thinking?1.0:0.7, top_p:0.95, top_k:20,
+    temperature: thinking?temperature:Math.max(0.2,temperature-0.1),
+    top_p: thinking?0.95:0.9, top_k:20,
     chat_template_kwargs:{enable_thinking:thinking}
   };
   abortCtl=new AbortController();
@@ -305,13 +315,19 @@ thinkBtn.addEventListener("click",function(){
 });
 $("setBtn").addEventListener("click",function(){
   $("epInput").value=endpoint; $("sysInput").value=systemPrompt;
+  $("tempInput").value=temperature; $("tempVal").textContent=temperature.toFixed(1);
   $("settings").classList.toggle("open");
 });
 $("saveSet").addEventListener("click",function(){
   endpoint=$("epInput").value.trim().replace(/\/+$/,"")||DEFAULT_EP;
-  systemPrompt=$("sysInput").value;
+  systemPrompt=$("sysInput").value.trim()||DEFAULT_SYS;
+  temperature=parseFloat($("tempInput").value)||0.6;
   localStorage.setItem(LS.ep,endpoint); localStorage.setItem(LS.sys,systemPrompt);
+  localStorage.setItem(LS.temp,String(temperature));
   $("settings").classList.remove("open"); checkConn();
+});
+$("tempInput").addEventListener("input",function(){
+  $("tempVal").textContent=parseFloat($("tempInput").value).toFixed(1);
 });
 $("clearHist").addEventListener("click",function(){
   chatHistory=[]; saveHist(); renderHistory(); $("settings").classList.remove("open");
