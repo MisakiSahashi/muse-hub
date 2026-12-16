@@ -1,8 +1,8 @@
 {
-  "title": "12月16日（水）のブリーフィング",
-  "summary": "12月16日（水）\n・OpenAIが音声・テキストでMacを操作する「Skydive」を発表、従来比17倍高速と説明\n・Googleが音楽生成モデル「Lyria 4」を発表、部分・楽器単位の編集に対応\n・Anthropic、社内エージェント約4.3万体の運用実態を公開、多くが10体超のチームで連携\nエージェントが「使う」から「任せる」段階へ進んでいます。",
-  "url": "https://www.techmeme.com/261215/h1340",
+  "title": "12月17日（木）のブリーフィング",
+  "summary": "12月17日（木）\n・Sakana AIがコーディングエージェント「Sakana Code」をApache 2.0で公開、Fugu Max v2も同時発表\n・Anthropicは社内で約4万3,000体のAIエージェントが同時稼働（社員約5,300人）と報告\n・Nvidiaが米規制で販売可能な中国向けAI半導体の出荷も止めたと報じられた\nエージェントが主役の一日。今日も良い一日を。",
+  "url": "https://ainewsway.com/ja/news/sakana-opens-coding-agent-cuts-fugu-price",
   "source": "Muse ブリーフィング",
-  "publishedAt": "2026-12-16T06:43:57.791895+09:00",
-  "ts": 1797371037791
+  "publishedAt": "2026-12-17T06:43:58.395969+09:00",
+  "ts": 1797457438395
 }
