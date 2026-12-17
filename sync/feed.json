@@ -1,5 +1,61 @@
 [
   {
+    "title": "Gemini Titanium is Google’s new frontier cybersecurity model",
+    "summary": "Googleがサイバー防衛専用モデルを審査済みパートナー向けに発表。",
+    "url": "https://9to5google.com/2026/12/16/gemini-titanium/",
+    "source": "9to5Google",
+    "ts": 1797436801000
+  },
+  {
+    "title": "4 states sue Anthropic, OpenAI over AI safety: What they demand",
+    "summary": "米4州が主要AI企業を提訴し、高リスクモデルの開発停止を求めた。",
+    "url": "https://www.fastcompany.com/91659238/states-suing-anthropic-openai-meta-spacex-alphabet-over-ai-safety-concerns-what-theyre-demanding",
+    "source": "Fast Company",
+    "ts": 1797454800000
+  },
+  {
+    "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+    "summary": "Mac版GeminiのPC操作機能が日本含む4か国で無料開放される。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
+    "source": "ITmedia NEWS",
+    "ts": 1797387720000
+  },
+  {
+    "title": "富士通、SAPシステムの導入期間をAIで短縮するサービス、自社事例では開発期間が50%減",
+    "summary": "富士通がAIエージェント活用のSAP導入手法を2027年1月から提供する。",
+    "url": "https://it.impress.co.jp/articles/-/30125",
+    "source": "IT Leaders",
+    "ts": 1797346800000
+  },
+  {
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "summary": "Hugging Faceが最大50倍高速化したtokenizers 1.0を公開した。",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "source": "Hugging Face",
+    "ts": 1797379200000
+  },
+  {
+    "title": "NTTドコモビジネス、大阪府福祉部と審査請求事務におけるAI活用の実証実験を開始　「tsuzumi 2」で審理補助文書案を出力",
+    "summary": "大阪府でtsuzumi 2による審理補助文書案の生成を実証する。",
+    "url": "https://cloud.watch.impress.co.jp/docs/news/2164911.html",
+    "source": "クラウド Watch",
+    "ts": 1797397740000
+  },
+  {
+    "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+    "summary": "Moonshot AIのKimi K3.1 ProがGitHub Copilotで一般提供開始。",
+    "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+    "source": "GitHub Changelog",
+    "ts": 1797370271000
+  },
+  {
+    "title": "AI Lifts Productivity, Not Jobs: Anthropic",
+    "summary": "Anthropic報告、AIは生産性を上げたが失業率への影響は見えず。",
+    "url": "https://ainewsway.com/news/ai-lifts-productivity-not-jobs-anthropic",
+    "source": "AI News Way",
+    "ts": 1797292800000
+  },
+  {
     "title": "三菱総合研究所－反落　三菱オートリースと生成AIを活用した「案件審査サポート AI」を開発",
     "summary": "法人向け与信審査を支援する生成AIを共同開発し、2026年11月から実業務へ導入したと16日に発表。",
     "url": "https://finance.yahoo.co.jp/news/detail/165bc33e5816670c619d2261b981398571edc9b9",
@@ -292,61 +348,5 @@
     "url": "https://ai-news.ikangai.com/briefs/2026-12-14/",
     "source": "IKANGAI AI News",
     "ts": 1797292808620
-  },
-  {
-    "title": "GPT-6.3 Astra公開、日立とSakana AIが戦略提携、Nano Banana 3登場｜先週のAIニュースまとめ（2026年12月7日〜13日）",
-    "summary": "GPT-6.3 AstraやNano Banana 3、日立とSakana AI提携など先週の主要7件。",
-    "url": "https://cantabile.alhinc.jp/culture/12790/",
-    "source": "Cantabile",
-    "ts": 1797292808620
-  },
-  {
-    "title": "OpenAI、音声・動画を直接理解する「GPT-6.3 Astra」を公開——Anthropicは49万人調査とAI研究自動化のリスク評価引き上げ｜Marukei Factory",
-    "summary": "GPT-6.3 Astra公開とAnthropicの49万人調査、リスク評価引き上げを解説。",
-    "url": "https://note.com/marukei_factory/n/n32cddad89fdd",
-    "source": "note",
-    "ts": 1797292808620
-  },
-  {
-    "title": "「人工知能」が１０位にランク、内閣府が３０年に向けたＡＸの具体像と領域別ロードマップを公表＜注目テーマ＞",
-    "summary": "内閣府が2030年に向けたAXの具体像と20領域のロードマップを公表した。",
-    "url": "https://minkabu.jp/news/4684001",
-    "source": "みんかぶ",
-    "ts": 1797218460000
-  },
-  {
-    "title": "人工知能・経済・国際紛争 デイリーブリーフィング · 2026年12月14日（月）（PDF 35ページ）",
-    "summary": "ファーウェイの10兆パラメータ構想や英国AI安全指針など12月14日の動向。",
-    "url": "https://kimkj.com/ja/daily-briefing-ja/?mod=document&uid=25084",
-    "source": "kimkj.com",
-    "ts": 1797238676301
-  },
-  {
-    "title": "【整理：每日人工智能動態彙總（2026-12-14）】1.",
-    "summary": "OpenAIのIPO計画や売上目標未達など12月14日のAI動向まとめ。",
-    "url": "https://www.capitalfutures.com.tw/zh-tw/financial/breakingnewsarticle?contentid=c26121400308",
-    "source": "capitalfutures.com.tw",
-    "ts": 1797238676301
-  },
-  {
-    "title": "Geminiエージェントで Claude・OpenAI が使える？Workspaceの対象プランと社内ルール",
-    "summary": "GeminiエージェントでClaudeが選択可能、OpenAIモデルは翌週から試験提供。",
-    "url": "https://c-techlab.jp/blog/gemini-agent-claude-openai-models/",
-    "source": "C-TechLab",
-    "ts": 1797238676301
-  },
-  {
-    "title": "今週のAIニュースまとめ（2026/12/14）",
-    "summary": "GPT-6.3 Astra、Claude Duet、Nano Banana 3など12月7〜13日のまとめ。",
-    "url": "https://harusdia.hatenablog.com/entry/2026/12/14/100701",
-    "source": "haruの雑記ブログ",
-    "ts": 1797238676301
-  },
-  {
-    "title": "AI News 14 December 2026 | DataForge",
-    "summary": "GPT-6.3 AstraやOpenAI売上未達、Claude Duet一般提供など。",
-    "url": "https://www.dataforge.co.nz/insights/daily-ai-news/2026-12-14/",
-    "source": "DataForge",
-    "ts": 1797238676301
   }
 ]
