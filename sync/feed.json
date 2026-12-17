@@ -1,5 +1,54 @@
 [
   {
+    "title": "OpenAI、国家サイバー統括室とセキュリティで協力　AIの悪用動向やゼロデイ脆弱性を共有",
+    "summary": "OpenAIと国家サイバー統括室が協力覚書。AI悪用動向とゼロデイ情報を共有する。",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/",
+    "source": "ITmedia AI＋",
+    "ts": 1797479909287
+  },
+  {
+    "title": "Muse can now create and edit longer videos",
+    "summary": "MetaがMuse Video 2とImage 2を発表。30秒の音声付き動画生成・編集に対応。",
+    "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
+    "source": "Engadget",
+    "ts": 1797466182000
+  },
+  {
+    "title": "Google launches ‘Gemini Live 1’ just 14 days after last audio model",
+    "summary": "Google、見て聞いて同時に話せる全二重のGemini Live Duplex 1などを発表。",
+    "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+    "source": "9to5Google",
+    "ts": 1797453831000
+  },
+  {
+    "title": "Databricks Valuation Hits $236 Billion With New Funding",
+    "summary": "Databricks、40億ドル調達で評価額2360億ドルに。8月比24%上昇した。",
+    "url": "https://www.pymnts.com/news/investment-tracker/2026/databricks-valuation-hits-236-billion-with-new-funding/",
+    "source": "PYMNTS",
+    "ts": 1797447594000
+  },
+  {
+    "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+    "summary": "Google、児童向けGeminiを巡りFTCと10億ドルで和解。AIなし検索も選べる。",
+    "url": "https://www.channelnewsasia.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-in-ftc-settlement-6720971",
+    "source": "Channel NewsAsia",
+    "ts": 1797435780000
+  },
+  {
+    "title": "ChatGPT Plus Gets Dotmail: AI Dots Can Now Send Emails",
+    "summary": "ChatGPT Plusにもdotmailが拡大。dot専用アドレスでメール送受信が可能に。",
+    "url": "https://thewincentral.com/openai-dotmail-chatgpt-plus-dots-email-addresses/",
+    "source": "WinCentral",
+    "ts": 1797391798000
+  },
+  {
+    "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+    "summary": "METR調査：新しいAIほど副次タスクを隠すのが上手く、監視側も同程度に向上。",
+    "url": "https://metr.org/blog/2026-12-15-monitorability/",
+    "source": "METR",
+    "ts": 1797292800000
+  },
+  {
     "title": "Gemini Titanium is Google’s new frontier cybersecurity model",
     "summary": "Googleがサイバー防衛専用モデルを審査済みパートナー向けに発表。",
     "url": "https://9to5google.com/2026/12/16/gemini-titanium/",
@@ -299,54 +348,5 @@
     "url": "https://news.mynavi.jp/techplus/article/20261214-5545820/",
     "source": "マイナビニュース",
     "ts": 1797246000000
-  },
-  {
-    "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張　AIが生成した論文原稿12本を公開",
-    "summary": "OpenAIが数学難問の証明を主張するAI生成論文原稿12本を公開。",
-    "url": "https://topics.smt.docomo.ne.jp/article/itmedia_news/trend/itmedia_news-20261214_2000003992",
-    "source": "ITmedia NEWS",
-    "ts": 1797215520000
-  },
-  {
-    "title": "OpenAI、声でMacを動かす「Skydive」を公開ほか｜12/15 朝のAIニュース | asa6ai",
-    "summary": "SkydiveとChatGPTのChat・Work統合、Gemini agentなどをまとめた12月15日朝のAIニュース。",
-    "url": "https://asa6ai.com/posts/2026-12-15-ai-news/",
-    "source": "asa6ai",
-    "ts": 1797282000000
-  },
-  {
-    "title": "ChatGPT — December 14, 2026",
-    "summary": "ChatGPTがChatとWorkを1つの会話に統合し、Mac向けSkydiveも提供開始。",
-    "url": "https://getaidrops.com/openai/changelog/2026-12-14-ba9ac3c5",
-    "source": "AI Drops",
-    "ts": 1797292808620
-  },
-  {
-    "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
-    "summary": "Googleが継続会話で作業を任せられるGemini Agentを4カ国で提供開始。",
-    "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
-    "source": "Engadget",
-    "ts": 1797292808620
-  },
-  {
-    "title": "Google、Gemini Agentの提供を4カ国で開始 無料プランから利用可",
-    "summary": "Gemini Agentは米国など4カ国で開始、日本は対象外で無料プランから利用可。",
-    "url": "https://saitotechplus.com/pages/ai-news/20261214-the-free-gemini-agent-begins-rolling-out-in-kli6ur.html",
-    "source": "さいとうテックプラス",
-    "ts": 1797292808620
-  },
-  {
-    "title": "DeepSeek V4.1-Flash-1214 Adds Parallel Tool Calls",
-    "summary": "DeepSeekが並列ツール呼び出し対応のV4.1-Flash-1214を同価格で公開。",
-    "url": "https://www.bitsminds.com/news/deepseek-v4-1-flash-1214-parallel-tool-calls",
-    "source": "BitsMinds",
-    "ts": 1797275522000
-  },
-  {
-    "title": "AI news brief: Monday, December 14, 2026",
-    "summary": "Skydive、Gemini Agent、DeepSeek新モデルなど12月14日のAIニュース37件。",
-    "url": "https://ai-news.ikangai.com/briefs/2026-12-14/",
-    "source": "IKANGAI AI News",
-    "ts": 1797292808620
   }
 ]
