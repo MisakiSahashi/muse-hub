@@ -1,5 +1,54 @@
 [
   {
+    "source": "ITmedia AI＋",
+    "summary": "PayPay、ChatGPTの会話に合うクーポンを提案し獲得できるプラグインを開始。",
+    "title": "ChatGPTに「PayPayプラグイン」　会話に合わせてPayPayクーポン提案、ワンタップで獲得",
+    "ts": 1797475020000,
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/"
+  },
+  {
+    "source": "ITmedia AI＋",
+    "summary": "Anthropic、Outlook向けClaudeを正式提供。全有料プランで利用可能に。",
+    "title": "「Claude for Outlook」正式提供　Excel、PowerPoint、Wordと出そろう",
+    "ts": 1797497820000,
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/"
+  },
+  {
+    "source": "ITmedia NEWS",
+    "summary": "Adobe、PhotoshopとLightroomで生成AI機能を一括無効化できる設定を追加。",
+    "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
+    "ts": 1797472620000,
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/"
+  },
+  {
+    "source": "PC Watch",
+    "summary": "Claude Codeで音声会話がベータ開始。機密情報を隠す配信モードも追加。",
+    "title": "Claude Code、音声会話が可能に。APIキーなどを隠す「配信モード」も",
+    "ts": 1797471180000,
+    "url": "https://pc.watch.impress.co.jp/docs/news/2165515.html"
+  },
+  {
+    "source": "AI ORIENS",
+    "summary": "Perplexity、321Bのオープンウェイト調査モデルHydra 1 Flashを公開。",
+    "title": "Perplexity releases open-weight research model \"Hydra 1 Flash,\" trained with reinforcement learning for multi-agent teamwork; says it ranks first among open-weight models on a legal research benchmark, 11th overall",
+    "ts": 1797497820000,
+    "url": "https://ai-oriens.com/en/news/perplexity-hydra-1-flash/"
+  },
+  {
+    "source": "Cyber Security News",
+    "summary": "Anthropic社内で約4.3万体のClaudeエージェントが同時稼働、従業員の約8倍。",
+    "title": "Anthropic has 43,000 Claude AI agents, Outnumbering Employees by 8 to 1",
+    "ts": 1797413715000,
+    "url": "https://cybersecuritynews.com/anthropic-claude-ai-agents/"
+  },
+  {
+    "source": "ETV Bharat",
+    "summary": "Google、音楽生成Lyria 4と意思決定モデルGemini Decision 2を発表。",
+    "title": "Google Unveils Lyria 4 Music AI Model And Gemini Decision 2 For Advanced AI Creation, Decision-Making",
+    "ts": 1797413700000,
+    "url": "https://www.etvbharat.com/en/technology/google-lyria-4-music-ai-model-gemini-decision-2-advanced-ai-creation-decision-making-enn26121603877"
+  },
+  {
     "title": "OpenAI、国家サイバー統括室とセキュリティで協力　AIの悪用動向やゼロデイ脆弱性を共有",
     "summary": "OpenAIと国家サイバー統括室が協力覚書。AI悪用動向とゼロデイ情報を共有する。",
     "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/",
@@ -299,54 +348,5 @@
     "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
     "source": "ITmedia NEWS",
     "ts": 1797287153000
-  },
-  {
-    "title": "NEC、200体以上のAIエージェント社員を監視する「AIOC」を公開",
-    "summary": "NECが200体超のAI社員を統治・監視するAIOCの運用を開始した。",
-    "url": "https://japan.zdnet.com/article/35256365/",
-    "source": "ZDNET Japan",
-    "ts": 1797304920000
-  },
-  {
-    "title": "OpenAIが音声でPCをリアルタイムに操作できるAI機能「Skydive」を発表、従来より最大26倍の応答速度を実現",
-    "summary": "音声・文字指示でMacをリアルタイム操作、従来比最大26倍高速。",
-    "url": "https://gigazine.net/news/20261215-openai-skydive/",
-    "source": "GIGAZINE",
-    "ts": 1797302700000
-  },
-  {
-    "title": "月7.3億通のメッセージ基盤で開発時間86％減　KDDIが挑んだAI駆動開発と内製化のリアル：品質とスピードを両立させる「人とAIの役割分担」とは",
-    "summary": "KDDIがAI駆動開発と内製化で開発時間を86％短縮した事例。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/15/2000003342/",
-    "source": "ITmedia NEWS",
-    "ts": 1797296400000
-  },
-  {
-    "title": "DeepSeekがV4.1-Flash-1214を公開──NVIDIA GPUと昇騰950DTの共同訓練、コンピュータ操作能力を強化（2026年12月14日）",
-    "summary": "DeepSeekがPC操作を強化した新モデルを価格据え置きで公開。",
-    "url": "https://www.knowflowhub.com/ja/content/news/2026-12-15/deepseek-v41-flash-1214-2026-12-14",
-    "source": "KnowFlowHub",
-    "ts": 1797307093750
-  },
-  {
-    "title": "Anthropic will pay interest above 8.6% on TeraWulf's $5.25B bond",
-    "summary": "AnthropicがTeraWulfの52.5億ドル債券の金利一部負担に合意と報道。",
-    "url": "https://ai.zhiliao168.com/en/article/2026/12/anthropic-terawulf-5-25bn-bond-interest-subsidy/",
-    "source": "AI Pulse",
-    "ts": 1797307093750
-  },
-  {
-    "title": "人工知能・経済・国際紛争 デイリーブリーフィング · 2026年12月15日（火）（PDF 42ページ）",
-    "summary": "DeepSeek・Skydive、Metaの書籍計画、韓国無料AIなど本日の動向。",
-    "url": "https://kimkj.com/ja/daily-briefing-ja/?mod=document&uid=25170",
-    "source": "kimkj.com",
-    "ts": 1797307093750
-  },
-  {
-    "title": "Link-U、特定用途に特化した小型AIを開発 - マンガ画像の容量を約9割削減",
-    "summary": "特定用途特化の小型AIでマンガ画像容量を解像度維持し約9割削減。",
-    "url": "https://news.mynavi.jp/techplus/article/20261214-5545820/",
-    "source": "マイナビニュース",
-    "ts": 1797246000000
   }
 ]
