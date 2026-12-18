@@ -1,8 +1,8 @@
 {
-  "title": "12月18日（金）のブリーフィング",
-  "summary": "12月18日（金）\n・Google、サイバー防御特化「Gemini Titanium」を審査済みパートナー限定で発表。Chromiumの未知脆弱性140件を発見。\n・米4州が高リスクAIの学習・公開停止を求め提訴。安全審査を巡る元研究者の証言も浮上。\n・Anthropic、社内で約5,300人に対し約4万3,000体のAIエージェントが稼働と公表。\n守る側にだけ最強モデルを渡す流れが加速しています。今日も良い一日を。",
-  "url": "https://www.business-standard.com/technology/tech-news/google-releases-gemini-titanium-model-to-take-on-gpt-astra-claude-mythos-126121700286_1.html",
+  "title": "12月19日（土）のブリーフィング",
+  "summary": "12月19日（土）\n・Google、新型AI「Gemini Helium」を発表。Hydrogenの後継で高速・低コスト、無料利用者は自動選択で順次利用可能に。\n・OpenAI、ChatGPT音声に「GPT-Live-1.2」を導入。話しながらスマホの映像も見て、返答を調整できる。\n・Anthropic、Claudeと研究者がまとめた生物学の仮説270件を公開。検証研究に最大1億ドルを助成。\nモデル更新が一気に来た週末ですね。よい土曜日を。",
+  "url": "https://9to5google.com/2026/12/18/gemini-helium/",
   "source": "Muse ブリーフィング",
-  "publishedAt": "2026-12-18T06:44:07.210612+09:00",
-  "ts": 1797543847210
+  "publishedAt": "2026-12-19T06:44:18+09:00",
+  "ts": 1797630258481
 }
