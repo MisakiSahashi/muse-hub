@@ -1,5 +1,47 @@
 [
   {
+    "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+    "summary": "安全性研究が追いつかないと指摘し、開発減速を訴え退社。METRへ参加する。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+    "source": "ITmedia AI＋",
+    "ts": 1797722265000
+  },
+  {
+    "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+    "summary": "次期OpusでLLM事前学習研究を制限。競争阻害との批判も上がっている。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+    "source": "ITmedia AI＋",
+    "ts": 1797719535000
+  },
+  {
+    "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+    "summary": "映像認識と音声対話を同時処理する全二重モデルをChatGPT等へ提供開始。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+    "source": "ITmedia AI＋",
+    "ts": 1797671637000
+  },
+  {
+    "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+    "summary": "高速・低コスト重視の新モデル。無料版Geminiアプリでも利用可能。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+    "source": "ITmedia AI＋",
+    "ts": 1797633216000
+  },
+  {
+    "title": "「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内組織限定で",
+    "summary": "Noetraが110Bと226BのLLMを開発。非商用・国内組織限定で無償提供。",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
+    "source": "ITmedia AI＋",
+    "ts": 1797563597000
+  },
+  {
+    "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
+    "summary": "ほぼ全PCアプリで使える音声入力β版と、スマホ対面翻訳を追加。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+    "source": "ITmedia AI＋",
+    "ts": 1797545450000
+  },
+  {
     "title": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く",
     "summary": "Googleが高速・低コストのGemini Heliumを発表。料金据え置きで無料ユーザーにも提供開始。",
     "url": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
@@ -26,13 +68,6 @@
     "url": "https://news.yahoo.co.jp/articles/1cf37d53904df948c7c10cc271952ad16e8080e5?source=rss",
     "source": "Yahoo!ニュース（ビジネス＋IT）",
     "ts": 1797670678028
-  },
-  {
-    "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も",
-    "summary": "Claudeデスクトップに音声入力のクイック入力、スマホに50言語の対面翻訳を追加。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
-    "source": "ITmedia NEWS",
-    "ts": 1797545400000
   },
   {
     "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に　従量課金で",
@@ -313,40 +348,5 @@
     "title": "「Claude for Outlook」正式提供　Excel、PowerPoint、Wordと出そろう",
     "ts": 1797497820000,
     "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/"
-  },
-  {
-    "source": "ITmedia NEWS",
-    "summary": "Adobe、PhotoshopとLightroomで生成AI機能を一括無効化できる設定を追加。",
-    "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
-    "ts": 1797472620000,
-    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/"
-  },
-  {
-    "source": "PC Watch",
-    "summary": "Claude Codeで音声会話がベータ開始。機密情報を隠す配信モードも追加。",
-    "title": "Claude Code、音声会話が可能に。APIキーなどを隠す「配信モード」も",
-    "ts": 1797471180000,
-    "url": "https://pc.watch.impress.co.jp/docs/news/2165515.html"
-  },
-  {
-    "source": "AI ORIENS",
-    "summary": "Perplexity、321Bのオープンウェイト調査モデルHydra 1 Flashを公開。",
-    "title": "Perplexity releases open-weight research model \"Hydra 1 Flash,\" trained with reinforcement learning for multi-agent teamwork; says it ranks first among open-weight models on a legal research benchmark, 11th overall",
-    "ts": 1797497820000,
-    "url": "https://ai-oriens.com/en/news/perplexity-hydra-1-flash/"
-  },
-  {
-    "source": "Cyber Security News",
-    "summary": "Anthropic社内で約4.3万体のClaudeエージェントが同時稼働、従業員の約8倍。",
-    "title": "Anthropic has 43,000 Claude AI agents, Outnumbering Employees by 8 to 1",
-    "ts": 1797413715000,
-    "url": "https://cybersecuritynews.com/anthropic-claude-ai-agents/"
-  },
-  {
-    "source": "ETV Bharat",
-    "summary": "Google、音楽生成Lyria 4と意思決定モデルGemini Decision 2を発表。",
-    "title": "Google Unveils Lyria 4 Music AI Model And Gemini Decision 2 For Advanced AI Creation, Decision-Making",
-    "ts": 1797413700000,
-    "url": "https://www.etvbharat.com/en/technology/google-lyria-4-music-ai-model-gemini-decision-2-advanced-ai-creation-decision-making-enn26121603877"
   }
 ]
