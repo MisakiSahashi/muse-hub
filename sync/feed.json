@@ -1,5 +1,54 @@
 [
   {
+    "title": "Meta、300億パラメータのMuse Glimmer 1.5を公開。単体GPU向け推論エンジンも",
+    "summary": "MetaがApache 2.0のローカルAIモデルMuse Glimmer 1.5と推論エンジンを公開した。",
+    "url": "https://joho-todai.com/meta-muse-glimmer-1-5-30-billion-parameters/",
+    "source": "joho-todai.com",
+    "ts": 1797645360000
+  },
+  {
+    "title": "AnthropicがAI研究への安全対策を強化、Opusモデルでの事前学習研究をブロック",
+    "summary": "Anthropicは次期OpusでLLM事前学習に関する研究への支援をブロックすると発表した。",
+    "url": "https://www.ai-news.jp/news/anthropic_news-9e98ae3cfe6ad654/",
+    "source": "AI News JP",
+    "ts": 1797645643498
+  },
+  {
+    "title": "MicronがHBM向け先端パッケージングに250億ドル投資、米国で2031年から生産へ | TECH+（テックプラス）",
+    "summary": "Micronは米ニューヨーク州にHBM向け先端パッケージング拠点を新設する計画を発表した。",
+    "url": "https://news.mynavi.jp/techplus/article/20261218-5565238/",
+    "source": "TECH+（テックプラス）",
+    "ts": 1797577620000
+  },
+  {
+    "title": "NVIDIA Dynamo 1.8.0、推論エンジンを独立コンテナ化するRustサイドカーを導入",
+    "summary": "Dynamo 1.8.0はvLLMなどを独立コンテナで実行するRustサイドカー方式を導入した。",
+    "url": "https://ai-info-site.warpstudio-dev.workers.dev/blog/2026-12-18-21010-run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+    "source": "AIBloom",
+    "ts": 1797519600000
+  },
+  {
+    "title": "Cohere、企業向けAIコーディング基盤「North Code」発表",
+    "summary": "Cohereは集中管理とセキュリティ審査を備えた企業向けコーディング基盤を発表した。",
+    "url": "https://www.aib.vote/ja/news/cohere-north-code-enterprise-coding-platform",
+    "source": "AIB",
+    "ts": 1797433200000
+  },
+  {
+    "title": "Lux is live and igniting AI-driven science for the U.S. Department of Energy's Genesis Mission",
+    "summary": "米エネルギー省向けAIスパコンLuxが正式稼働し、科学研究への利用が始まった。",
+    "url": "https://www.hpe.com/us/en/newsroom/blog-post/2026/12/lux-is-live-and-igniting-ai-driven-science-for-the-us-department-of-energys-genesis-mission.html",
+    "source": "HPE",
+    "ts": 1797603300000
+  },
+  {
+    "title": "Sakana AI、エージェントハーネス「Sakana Code」　オープンソースで公開、先着でクレジット10ドル分も無料提供",
+    "summary": "Sakana AIはコーディングエージェントSakana CodeをApache 2.0で公開した。",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
+    "source": "ITmedia AI＋",
+    "ts": 1797260400000
+  },
+  {
     "title": "OpenAI、音声・映像・画面共有に対応した新音声モデル「GPT-Live-1.2」を発表",
     "summary": "聞く・話す・見るを同時にこなす全二重音声モデル。ChatGPTとAPIで提供開始。",
     "url": "https://ai-no-mori.jp/news/20261218-43e594b6/",
@@ -299,54 +348,5 @@
     "url": "https://thewincentral.com/openai-dotmail-chatgpt-plus-dots-email-addresses/",
     "source": "WinCentral",
     "ts": 1797391798000
-  },
-  {
-    "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
-    "summary": "METR調査：新しいAIほど副次タスクを隠すのが上手く、監視側も同程度に向上。",
-    "url": "https://metr.org/blog/2026-12-15-monitorability/",
-    "source": "METR",
-    "ts": 1797292800000
-  },
-  {
-    "title": "Gemini Titanium is Google’s new frontier cybersecurity model",
-    "summary": "Googleがサイバー防衛専用モデルを審査済みパートナー向けに発表。",
-    "url": "https://9to5google.com/2026/12/16/gemini-titanium/",
-    "source": "9to5Google",
-    "ts": 1797436801000
-  },
-  {
-    "title": "4 states sue Anthropic, OpenAI over AI safety: What they demand",
-    "summary": "米4州が主要AI企業を提訴し、高リスクモデルの開発停止を求めた。",
-    "url": "https://www.fastcompany.com/91659238/states-suing-anthropic-openai-meta-spacex-alphabet-over-ai-safety-concerns-what-theyre-demanding",
-    "source": "Fast Company",
-    "ts": 1797454800000
-  },
-  {
-    "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
-    "summary": "Mac版GeminiのPC操作機能が日本含む4か国で無料開放される。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
-    "source": "ITmedia NEWS",
-    "ts": 1797387720000
-  },
-  {
-    "title": "富士通、SAPシステムの導入期間をAIで短縮するサービス、自社事例では開発期間が50%減",
-    "summary": "富士通がAIエージェント活用のSAP導入手法を2027年1月から提供する。",
-    "url": "https://it.impress.co.jp/articles/-/30125",
-    "source": "IT Leaders",
-    "ts": 1797346800000
-  },
-  {
-    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-    "summary": "Hugging Faceが最大50倍高速化したtokenizers 1.0を公開した。",
-    "url": "https://huggingface.co/blog/tokenizers-v1-release",
-    "source": "Hugging Face",
-    "ts": 1797379200000
-  },
-  {
-    "title": "NTTドコモビジネス、大阪府福祉部と審査請求事務におけるAI活用の実証実験を開始　「tsuzumi 2」で審理補助文書案を出力",
-    "summary": "大阪府でtsuzumi 2による審理補助文書案の生成を実証する。",
-    "url": "https://cloud.watch.impress.co.jp/docs/news/2164911.html",
-    "source": "クラウド Watch",
-    "ts": 1797397740000
   }
 ]
