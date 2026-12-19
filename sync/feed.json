@@ -1,5 +1,54 @@
 [
   {
+    "title": "OpenAI、音声・映像・画面共有に対応した新音声モデル「GPT-Live-1.2」を発表",
+    "summary": "聞く・話す・見るを同時にこなす全二重音声モデル。ChatGPTとAPIで提供開始。",
+    "url": "https://ai-no-mori.jp/news/20261218-43e594b6/",
+    "source": "AIの杜",
+    "ts": 1797519600000
+  },
+  {
+    "title": "Gemini Helium: fast AI for high-volume workloads",
+    "summary": "Googleの高速・低コストモデル。100万トークン文脈でAPI等へ順次展開。",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "source": "Google Blog",
+    "ts": 1797609600000
+  },
+  {
+    "title": "Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応",
+    "summary": "音声同期の動画生成と画像生成の新モデル。MuseやAPIで提供開始。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+    "source": "ITmedia NEWS",
+    "ts": 1797470400000
+  },
+  {
+    "title": "ChatGPTで「PayPayクーポン」が獲得可能に、会話に合わせて店舗を提案",
+    "summary": "会話内容に合うPayPayクーポンを提案し、連携後はChatGPT上で獲得できる。",
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2165575.html",
+    "source": "ケータイ Watch",
+    "ts": 1797477138000
+  },
+  {
+    "title": "Google、サイバー防御特化の「Gemini Titanium」発表　48時間で100件超の未知の脆弱性を発見",
+    "summary": "脆弱性発見から修正まで担う防御専用モデル。審査済み組織に限定提供。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+    "source": "ITmedia NEWS",
+    "ts": 1797457440000
+  },
+  {
+    "title": "OpenAI-6.3 Astra and Gemini Titanium Headline a Big Week for Frontier AI",
+    "summary": "GPT-6.3 AstraやGemini Titaniumなど、今週のフロンティアAI発表を総括。",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-astra-gemini-titanium-headline-big-week-frontier-ai/",
+    "source": "PYMNTS",
+    "ts": 1797584436000
+  },
+  {
+    "title": "Google、音楽生成AI「Lyria 4」発表　鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
+    "summary": "最長5分の楽曲生成と部分編集に対応。Flow MusicやAPIで提供開始。",
+    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
+    "source": "ITmedia NEWS",
+    "ts": 1797376920000
+  },
+  {
     "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
     "summary": "GPT-6.3 AstraがCopilot CoworkやWord等で選択可能に。従量課金で提供開始。",
     "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376",
@@ -299,54 +348,5 @@
     "url": "https://cloud.watch.impress.co.jp/docs/news/2164911.html",
     "source": "クラウド Watch",
     "ts": 1797397740000
-  },
-  {
-    "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
-    "summary": "Moonshot AIのKimi K3.1 ProがGitHub Copilotで一般提供開始。",
-    "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
-    "source": "GitHub Changelog",
-    "ts": 1797370271000
-  },
-  {
-    "title": "AI Lifts Productivity, Not Jobs: Anthropic",
-    "summary": "Anthropic報告、AIは生産性を上げたが失業率への影響は見えず。",
-    "url": "https://ainewsway.com/news/ai-lifts-productivity-not-jobs-anthropic",
-    "source": "AI News Way",
-    "ts": 1797292800000
-  },
-  {
-    "title": "三菱総合研究所－反落　三菱オートリースと生成AIを活用した「案件審査サポート AI」を開発",
-    "summary": "法人向け与信審査を支援する生成AIを共同開発し、2026年11月から実業務へ導入したと16日に発表。",
-    "url": "https://finance.yahoo.co.jp/news/detail/165bc33e5816670c619d2261b981398571edc9b9",
-    "source": "Yahoo!ファイナンス",
-    "ts": 1797397200000
-  },
-  {
-    "title": "Apple Intelligence、中国本土で提供開始―iPhone・iPad・Macに対応、Qwenは選択制",
-    "summary": "中国本土で提供を開始し、Siriや作文ツールなどでアリババのQwenを任意で連携できる。",
-    "url": "https://www.zaikei.co.jp/article/20261216/882623.html",
-    "source": "財経新聞",
-    "ts": 1797389280000
-  },
-  {
-    "title": "Sakana Code公開：オープンソースのコーディングエージェント、Fugu Max v2搭載",
-    "summary": "Sakana AIがコーディングエージェントを公開。Fugu Max v2は入力100万トークン1ドル。",
-    "url": "https://www.lainyzine.com/ja/@lznews/sakana-code-release/",
-    "source": "lainyzine",
-    "ts": 1797382800000
-  },
-  {
-    "title": "OpenAI、「GPT-6 Cyber」が攻撃手順を実行中に組み替える手法を公開　NGINXの脆弱性で全試行成功",
-    "summary": "標的の状態を見ながら攻撃手順を変える手法を公開し、NGINXの検証では全試行で成功したという。",
-    "url": "https://claypier.com/openai-dynamic-weird-machine-programming/",
-    "source": "claypier",
-    "ts": 1797411500431
-  },
-  {
-    "title": "世界のAI動画モデル評価で1位※の「PixVerse V7」日本市場で提供開始　より速く、より正確に、より低コストで高品質な動画生成を実現",
-    "summary": "音声付き最大60秒の動画を一度に生成できるPixVerse V7の提供を日本市場で開始した。",
-    "url": "https://prtimes.jp/main/html/rd/p/000000001.000196647.html",
-    "source": "PR TIMES",
-    "ts": 1797411500431
   }
 ]
