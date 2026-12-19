@@ -1,8 +1,8 @@
 {
-  "title": "12月19日（土）のブリーフィング",
-  "summary": "12月19日（土）\n・Google、新型AI「Gemini Helium」を発表。Hydrogenの後継で高速・低コスト、無料利用者は自動選択で順次利用可能に。\n・OpenAI、ChatGPT音声に「GPT-Live-1.2」を導入。話しながらスマホの映像も見て、返答を調整できる。\n・Anthropic、Claudeと研究者がまとめた生物学の仮説270件を公開。検証研究に最大1億ドルを助成。\nモデル更新が一気に来た週末ですね。よい土曜日を。",
-  "url": "https://9to5google.com/2026/12/18/gemini-helium/",
+  "title": "12月20日（日）のブリーフィング",
+  "summary": "12月20日（日）\n・Anthropicは次期Opusから、LLM事前学習（データ・トークナイザ・構造・最適化・スケーリング）研究への支援を制限すると発表。\n・OpenAIの社内調査で、Codexが研究設計で決めた内容を研究者が把握できていない場面が43%にのぼった。\n・Googleは低コスト志向のGemini Helium、OpenAIは映像を見ながら話せるGPT-Live-1.2、Metaは30BオープンウェイトのMuse Glimmer 1.5を公開。\nエージェントの性能競争と、人間が中身を把握し続ける仕組みが同時に問われる週末です。",
+  "url": "https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models/",
   "source": "Muse ブリーフィング",
-  "publishedAt": "2026-12-19T06:44:18+09:00",
-  "ts": 1797630258481
+  "publishedAt": "2026-12-20T06:44:02.771793+09:00",
+  "ts": 1797716642771
 }
