@@ -1,5 +1,54 @@
 [
   {
+    "source": "The Observatory",
+    "summary": "Gemini HeliumやGPT-6.3 Astraなど20日の主要AIニュースをまとめた日次版。",
+    "title": "AI daily, 20-Dec-26",
+    "ts": 1797742923000,
+    "url": "https://observatory.mgorsky.net/archive/718/"
+  },
+  {
+    "source": "news.qunyuai.com",
+    "summary": "GoogleのCogenticが数学6分野で新定理を証明したと伝える20日付日報。",
+    "title": "AI 日报｜12月20日：Google Research 介绍 Gemini 与 Cogentic 在数学证明发现中的研究进展",
+    "ts": 1797721200000,
+    "url": "https://news.qunyuai.com/daily/2026-12-20"
+  },
+  {
+    "source": "金京鎮AI研究所",
+    "summary": "Anthropicの研究制限やHSBCのAIエージェント禁止など20日の重要ニュース。",
+    "title": "人工知能・経済・国際紛争 デイリーブリーフィング · 2026年12月20日（日）（PDF 36ページ）",
+    "ts": 1797721200000,
+    "url": "https://kimkj.com/ja/daily-briefing-ja/?mod=document&uid=25651"
+  },
+  {
+    "source": "Arrow AI",
+    "summary": "Gemini HeliumやGPT-Live-1.2など12月18日までの発表を日次で更新。",
+    "title": "AI News Today: December 2026 Releases and Daily Updates | Arrow AI",
+    "ts": 1797606000000,
+    "url": "https://arrow-ai.us/blog/ai-news-december-2026"
+  },
+  {
+    "source": "AIIntel",
+    "summary": "Neel Nanda氏退社やMuse Glimmer 1.5など12月のAIニュース一覧。",
+    "title": "Archive | AIIntel",
+    "ts": 1797606000000,
+    "url": "https://aiintelglobal.com/archive?topic=news"
+  },
+  {
+    "source": "CoAI",
+    "summary": "GPT-6.3 Astraや日立とSakana AIの提携など公式発表中心のニュース。",
+    "title": "News | CoAI",
+    "ts": 1797606000000,
+    "url": "https://ai.codigital.co.jp/en/news/"
+  },
+  {
+    "source": "thejayant.in",
+    "summary": "GPT-6.3 AstraやSkydive、Claude Duetなど12月前半の発表を整理。",
+    "title": "AI Releases in December 2026: What Matters and What to Ignore | Jayant Solanki",
+    "ts": 1797519600000,
+    "url": "https://thejayant.in/blog/ai-releases-december-2026"
+  },
+  {
     "title": "AIデイリーブリーフィング 2026-12-20 – 金京鎮AI研究所",
     "summary": "Anthropicの研究制限、HSBCのAIエージェント禁止など20日の重要ニュース5選。",
     "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=25632",
@@ -299,54 +348,5 @@
     "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
     "source": "デジタル庁",
     "ts": 1797566319764
-  },
-  {
-    "title": "Physical Intelligence π1 (2026): The Robot Brain That Finally Finishes the Whole Chore",
-    "summary": "Physical Intelligence、ロボット基盤モデルπ1を公開。約7分の作業継続を報告。",
-    "url": "https://medium.com/@smartledger-global/physical-intelligence-%CF%801-2026-the-robot-brain-that-finally-finishes-the-whole-chore-c4250e66e48d",
-    "source": "Medium",
-    "ts": 1797566319764
-  },
-  {
-    "title": "Tencent releases Hy Image3.5 with targeted edits and transparent assets at 0.20 yuan per 2K image",
-    "summary": "Tencent、画像生成Hy Image3.5正式版を公開。2K 1枚0.20元、透明レイヤー対応。",
-    "url": "https://logicfoundry.app/2026/12/17/tencent-releases-hy-image3-5-with-targeted-edits-and-transparent-assets-at-0-20-yuan-per-2k-image/",
-    "source": "LogicFoundry",
-    "ts": 1797566319764
-  },
-  {
-    "title": "Meta Opens Muse Realtime Voice to Developers Through Model API",
-    "summary": "Meta、音声対話モデルMuse Realtime VoiceをAPI公開。分0.02ドル、日本語含む11言語。",
-    "url": "https://www.unite.ai/meta-opens-muse-realtime-voice-to-developers-through-model-api/",
-    "source": "Unite.AI",
-    "ts": 1797566319764
-  },
-  {
-    "title": "Burnham’s plan for Britain: Focus on sovereign chips and AI",
-    "summary": "英国政府、10カ年計画で自国AI企業への戦略出資とAIチップ製造強化を表明。",
-    "url": "https://www.computerweekly.com/news/366655927/Burnhams-plan-for-Britain-Focus-on-sovereign-chips-and-AI",
-    "source": "Computer Weekly",
-    "ts": 1797566319764
-  },
-  {
-    "title": "OpenAI's First Impact Report Says It Paused Training Twice",
-    "summary": "OpenAI、初の公共利益レポート公表。週12億人利用、安全のため学習を2回停止。",
-    "url": "https://fourweekmba.com/ai-openais-first-impact-report-says-it-paused-training-twice/",
-    "source": "FourWeekMBA",
-    "ts": 1797566319764
-  },
-  {
-    "title": "Mistral takes aim at China’s open AI dominance with two new models",
-    "summary": "Mistral、オープンウェイトのNanoとFlash 5を発表。中国勢に対抗。",
-    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-    "source": "TechCrunch",
-    "ts": 1797532177000
-  },
-  {
-    "title": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
-    "summary": "Anthropic、Claudeが見つけた生物学の候補を公開。検証に最大1億ドル助成。",
-    "url": "https://www.nature.com/articles/d41586-026-04156-y",
-    "source": "Nature",
-    "ts": 1797465600000
   }
 ]
