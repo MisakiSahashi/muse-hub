@@ -1,5 +1,54 @@
 [
   {
+    "title": "US Senate passes export-control legislation amid Nvidia concerns",
+    "summary": "米上院がAIチップ輸出規制法案を可決し、下院で月曜に審議される見通し。",
+    "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+    "source": "Reuters",
+    "ts": 1797724800000
+  },
+  {
+    "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+    "summary": "米上院がNvidia問題を受けチップ輸出を厳格化する3法案を可決した。",
+    "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+    "source": "The Hindu",
+    "ts": 1797724800000
+  },
+  {
+    "title": "AIニュースまとめ12月20日｜Anthropicの研究制限・INTELLECT-4など",
+    "summary": "Anthropicの研究支援制限や284BモデルINTELLECT-4公開など20日の8本。",
+    "url": "https://labmemo.com/ai-news-roundup-2026-12-20/",
+    "source": "labmemo.com",
+    "ts": 1797724800000
+  },
+  {
+    "title": "AI OUTLINE｜毎日のAIニュースを1分で読むダイジェスト",
+    "summary": "20日版はAnthropicのClaude研究支援制限などをまとめた日次ダイジェスト。",
+    "url": "https://ai-outline.com/",
+    "source": "ai-outline.com",
+    "ts": 1797724800000
+  },
+  {
+    "title": "AI industry and policy news",
+    "summary": "米上院のAIチップ輸出法案やMicronの1000億ドル工場計画など政策・産業ニュース。",
+    "url": "https://getaishorts.com/s/topic/industry",
+    "source": "AI Shorts",
+    "ts": 1797724800000
+  },
+  {
+    "title": "AI発表タイムライン（2026年12月19日版・続報）｜CHOTTO BIT",
+    "summary": "Googleの高速モデルGemini Helium発表など主要10社の発表42件を整理。",
+    "url": "https://note.com/chotto_bit/n/n67fbdbe442af",
+    "source": "note.com",
+    "ts": 1797638400000
+  },
+  {
+    "title": "グローバルAIニュース 週間ブリーフィング 2026-12-19",
+    "summary": "NVIDIAのチップ出荷停止やAIエージェント競争など12月13〜19日の週間動向。",
+    "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=25532",
+    "source": "kimkj.com",
+    "ts": 1797638400000
+  },
+  {
     "source": "The Observatory",
     "summary": "Gemini HeliumやGPT-6.3 Astraなど20日の主要AIニュースをまとめた日次版。",
     "title": "AI daily, 20-Dec-26",
@@ -299,54 +348,5 @@
     "url": "https://www.barrons.com/articles/anthropic-ai-chips-nvidia-3e5439bb",
     "source": "Barron's",
     "ts": 1797584421130
-  },
-  {
-    "title": "Claude Code v2.1.352: stacked-branch code review",
-    "summary": "積み重ねたブランチを一括レビューする/code-review --stackを追加。",
-    "url": "https://www.turboai.dev/blog/claude-code-env-vars-v2-1-352",
-    "source": "TurboAI",
-    "ts": 1797433200000
-  },
-  {
-    "title": "ChatGPT Agent Block Rate Halves Across Top Websites",
-    "summary": "主要1000サイトでChatGPTエージェントのブロック率が半減とOpenAI。",
-    "url": "https://chipdispatch.com/articles/top-websites-halve-their-blocking-of-chatgpt-s-browsing-agent",
-    "source": "Chip Dispatch",
-    "ts": 1797346800000
-  },
-  {
-    "title": "OpenAI Codex CLI Releases rust-v0.179.0 With TUI Focus Mode, Vim Transcript Select, Sandbox Retry Approval, and Default Memory Import",
-    "summary": "Codex CLI 0.179.0公開。集中モードやサンドボックス再試行の承認強化など。",
-    "url": "https://aicoder.com/news/news-20261218-openai-codex-cli-v0-179-0-focus-mode-vim-sandbox-mcp",
-    "source": "AICoder",
-    "ts": 1797547860000
-  },
-  {
-    "title": "スパコンの物理計算では間に合わない「目先の豪雨」をAIで予測　ウェザーニューズの開発者が語る、精度向上の難しさと工夫（1/2 ページ）",
-    "summary": "AI気象予測AI-Nowcastで1〜3時間先の豪雨捕捉率が8〜10.1ポイント向上。",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000003930/",
-    "source": "ITmedia AI＋",
-    "ts": 1797462000000
-  },
-  {
-    "title": "「国産AI開発プロジェクト」初の成果、Noetra　LLM2種類を無償提供、非商用・国内組織限定で（ITmedia NEWS）",
-    "summary": "Noetra、国産LLM 110Bと226B-A20Bを発表。国内組織向け非商用で無償提供。",
-    "url": "https://news.yahoo.co.jp/articles/dbe615132f5260bf5f97bd0a9180574c7973789d",
-    "source": "Yahoo!ニュース",
-    "ts": 1797563663000
-  },
-  {
-    "title": "Science’s 2026 Breakthrough of the Year: AI transforms math",
-    "summary": "Science誌、2026年の科学革新1位にAIが数学研究にもたらした変革を選出。",
-    "url": "https://www.science.org/content/article/breakthrough-2026",
-    "source": "Science",
-    "ts": 1797566319764
-  },
-  {
-    "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します｜デジタル庁",
-    "summary": "デジタル庁、政府システム開発でAIを使う指針DS-930を公表。判断と責任は人間が負う。",
-    "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
-    "source": "デジタル庁",
-    "ts": 1797566319764
   }
 ]
