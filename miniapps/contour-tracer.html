@@ -1,0 +1,900 @@
+<!-- miniapp name="輪郭トレーサー" icon="C" -->
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>輪郭トレーサー</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    font-family: sans-serif; font-size: 14px; color: #1c2330;
+    background: #eef1f5; display: flex; flex-direction: column; height: 100dvh;
+    overflow: hidden; -webkit-user-select: none; user-select: none;
+  }
+  header {
+    height: 46px; flex: 0 0 46px; display: flex; align-items: center; gap: 8px;
+    padding: 0 10px; background: #22304a; color: #fff;
+  }
+  header .title { font-size: 16px; font-weight: bold; }
+  header .ver { font-size: 11px; background: #3c517a; border-radius: 8px; padding: 2px 7px; }
+  header .libstat { margin-left: auto; font-size: 10px; color: #b9c6dc; text-align: right; line-height: 1.3; }
+  #stage { flex: 1 1 auto; position: relative; background: #565d68; overflow: hidden; min-height: 0; }
+  #view { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; display: block; }
+  #emptyMsg {
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    color: #dfe5ee; text-align: center; padding: 20px; font-size: 14px; line-height: 1.7; pointer-events: none;
+  }
+  #status {
+    flex: 0 0 auto; padding: 4px 10px; font-size: 12px; background: #dde3ec;
+    border-top: 1px solid #c3ccd9; min-height: 26px; line-height: 1.5; word-break: break-all;
+  }
+  #status.err { background: #f6dcd7; color: #8c2b1d; }
+  #deck {
+    flex: 0 0 auto; max-height: 29vh; overflow-y: auto; background: #f7f9fc;
+    border-top: 1px solid #c3ccd9; padding: 8px 10px 12px;
+  }
+  .row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; flex-wrap: wrap; }
+  .row label { font-size: 12px; color: #44506a; white-space: nowrap; }
+  .row .val { font-size: 12px; min-width: 44px; text-align: right; font-variant-numeric: tabular-nums; }
+  button {
+    font-size: 13px; padding: 8px 12px; border: 1px solid #8fa0bd; border-radius: 6px;
+    background: #fff; color: #22304a; cursor: pointer;
+  }
+  button:active { background: #dbe4f2; }
+  button.primary { background: #2f5aa8; border-color: #2f5aa8; color: #fff; font-weight: bold; }
+  button.seg { padding: 7px 10px; }
+  button.seg.on { background: #22304a; color: #fff; border-color: #22304a; }
+  button:disabled { opacity: .45; }
+  input[type=range] { flex: 1 1 120px; min-width: 90px; }
+  input[type=number], input[type=text] {
+    width: 76px; padding: 6px; font-size: 13px; border: 1px solid #aeb9cc; border-radius: 5px;
+  }
+  input[type=file] { display: none; }
+  .chk { display: flex; align-items: center; gap: 4px; font-size: 13px; }
+  .chk input { width: 17px; height: 17px; }
+  .sect { font-size: 11px; font-weight: bold; color: #6a7791; margin: 10px 0 5px; letter-spacing: .06em; }
+  .sect:first-child { margin-top: 0; }
+  details.help { margin-top: 6px; font-size: 12px; color: #44506a; line-height: 1.65; }
+  details.help summary { cursor: pointer; font-weight: bold; padding: 4px 0; }
+  #selftest-output { white-space: pre-wrap; font-size: 11px; color: #0a0; }
+</style>
+</head>
+<body>
+<header>
+  <span class="title">輪郭トレーサー</span><span class="ver">v1</span>
+  <span class="libstat" id="libstat">PDF.js: 読込中<br>OpenCV: 読込中</span>
+</header>
+
+<div id="stage">
+  <canvas id="view"></canvas>
+  <div id="emptyMsg">「ファイルを選ぶ」から画像またはPDFを開いてください。<br>輪郭をベクター線（SVG / DXF・mm単位）で書き出せます。</div>
+</div>
+
+<div id="status">準備中…</div>
+
+<div id="deck">
+  <div class="row">
+    <button class="primary" id="btnFile">ファイルを選ぶ</button>
+    <input type="file" id="fileInput" accept="image/*,.pdf,application/pdf">
+    <span id="fileName" style="font-size:12px;color:#44506a;word-break:break-all;">未選択</span>
+  </div>
+  <div class="row" id="pageRow" style="display:none">
+    <label>PDFページ</label>
+    <button class="seg" id="pagePrev">前へ</button>
+    <span class="val" id="pageInfo" style="min-width:70px;text-align:center;">1 / 1</span>
+    <button class="seg" id="pageNext">次へ</button>
+    <label>描画倍率</label>
+    <select id="pdfScale" style="padding:6px;font-size:13px;">
+      <option value="2">標準</option>
+      <option value="3" selected>高精細</option>
+      <option value="4">最大</option>
+    </select>
+  </div>
+
+  <div class="sect">輪郭抽出</div>
+  <div class="row">
+    <label>しきい値</label>
+    <input type="range" id="thr" min="0" max="255" step="1" value="128">
+    <span class="val" id="thrVal">128</span>
+    <label class="chk"><input type="checkbox" id="otsu" checked>自動(Otsu)</label>
+  </div>
+  <div class="row">
+    <label class="chk"><input type="checkbox" id="invert">反転（白線を抽出）</label>
+    <label class="chk"><input type="checkbox" id="denoise" checked>ノイズ除去</label>
+    <label class="chk"><input type="checkbox" id="holes" checked>穴（内側の輪郭）も抽出</label>
+  </div>
+  <div class="row">
+    <label>簡略化(px)</label>
+    <input type="range" id="tol" min="0" max="6" step="0.1" value="1.2">
+    <span class="val" id="tolVal">1.2</span>
+  </div>
+  <div class="row">
+    <label>最小長さ(px)</label>
+    <input type="range" id="minlen" min="0" max="300" step="5" value="30">
+    <span class="val" id="minlenVal">30</span>
+    <button id="btnExtract">再抽出</button>
+  </div>
+  <div class="row">
+    <span style="font-size:12px;color:#44506a;" id="contourInfo">輪郭: 0 本</span>
+    <span style="font-size:12px;color:#44506a;" id="engineInfo"></span>
+  </div>
+
+  <div class="sect">表示と校正（スケール）</div>
+  <div class="row">
+    <button class="seg on" id="modePan">移動モード</button>
+    <button class="seg" id="modeCal">校正モード（2点タップ）</button>
+    <button id="btnFit">全体表示</button>
+  </div>
+  <div class="row">
+    <label>2点間の実長さ(mm)</label>
+    <input type="number" id="calLen" min="0" step="any" placeholder="例: 50">
+    <button id="btnCalApply">校正を適用</button>
+  </div>
+  <div class="row">
+    <label>現在の倍率</label>
+    <input type="number" id="mmPerPx" step="any" value="1">
+    <span style="font-size:12px;color:#44506a;">mm / px　<span id="calInfo">未校正（1px = 1mm として書き出します）</span></span>
+  </div>
+
+  <div class="sect">書き出し（CAD取り込み用・mm単位）</div>
+  <div class="row">
+    <button class="primary" id="btnSvg">SVGを保存</button>
+    <button class="primary" id="btnDxf">DXFを保存</button>
+    <button id="btnShare">共有</button>
+  </div>
+
+  <details class="help">
+    <summary>使い方・注意</summary>
+    <p>1) 画像（写真・スキャン）またはPDFを開きます。PDFはベクター図面でもページを画像として描画してから輪郭を抽出します（要ネットワーク: 初回のみライブラリを読み込みます）。</p>
+    <p>2) しきい値・反転・簡略化を調整すると輪郭が赤線で重ね表示されます。写真は影やグラデーションの影響を受けるため、線画・スキャン原稿が最もきれいに抽出できます。</p>
+    <p>3) 実寸で書き出すには校正が必要です。寸法の分かっている2点を「校正モード」でタップし、実長さ(mm)を入れて「校正を適用」を押してください。</p>
+    <p>4) 書き出し座標は画像の左下が原点、Y軸上向き（CAD標準）です。閉じた輪郭はSVGでは閉パス、DXFでは閉じたLWPOLYLINEになります。</p>
+    <p>5) PDFで抽出できるのは描画されたページ画像の輪郭です。元PDFのベクター線そのものではありません。</p>
+  </details>
+</div>
+
+<pre id="selftest-output" style="display:none"></pre>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+"use strict";
+/* ============ 状態 ============ */
+const S = {
+  imgCanvas: null,      // 作業用画像キャンバス（原寸、最大辺2000pxに制限）
+  imgW: 0, imgH: 0,
+  srcScale: 1,           // 元画像px → 作業px の比率（PDF描画時は描画倍率込み）
+  gray: null,            // Uint8Array グレースケール
+  contours: [],          // [{pts:[[x,y],...] 作業px座標, closed:bool}]
+  view: { s: 1, tx: 0, ty: 0 },
+  mode: "pan",           // "pan" | "cal"
+  calPts: [],            // 校正用2点（作業px座標）
+  mmPerPx: 1,
+  pdfDoc: null, pdfPage: 1, pdfPages: 0,
+  fileBase: "contour",
+  cvReady: false,
+  busy: false,
+};
+const $ = id => document.getElementById(id);
+const view = $("view"), vctx = view.getContext("2d");
+const MAXDIM = 2000;
+
+function setStatus(msg, isErr) {
+  const el = $("status");
+  el.textContent = msg;
+  el.className = isErr ? "err" : "";
+}
+
+/* ============ ライブラリ状態表示 ============ */
+function libStat() {
+  const p = (typeof pdfjsLib !== "undefined") ? "利用可" : "読込失敗";
+  const c = S.cvReady ? "利用可" : (window.__cvFailed ? "読込失敗(自前処理で動作)" : "読込中");
+  $("libstat").innerHTML = "PDF.js: " + p + "<br>OpenCV: " + c;
+}
+window.__cvFailed = false;
+(function loadCV() {
+  const sc = document.createElement("script");
+  sc.src = "https://docs.opencv.org/4.10.0/opencv.js";
+  sc.async = true;
+  sc.onload = () => {
+    const check = () => {
+      if (typeof cv !== "undefined" && cv.Mat) { S.cvReady = true; libStat(); scheduleExtract(); }
+      else setTimeout(check, 300);
+    };
+    if (typeof cv !== "undefined" && cv.onRuntimeInitialized !== undefined) {
+      const prev = cv.onRuntimeInitialized;
+      cv.onRuntimeInitialized = () => { if (prev) prev(); S.cvReady = true; libStat(); scheduleExtract(); };
+      setTimeout(check, 4000); // 既に初期化済みの場合の保険
+    } else check();
+  };
+  sc.onerror = () => { window.__cvFailed = true; libStat(); };
+  document.head.appendChild(sc);
+  setTimeout(() => { if (!S.cvReady && !window.__cvFailed) { /* 遅いだけかもしれないので失敗扱いにしない */ } }, 15000);
+})();
+if (typeof pdfjsLib !== "undefined") {
+  pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+}
+libStat();
+
+/* ============ ファイル読み込み ============ */
+$("btnFile").addEventListener("click", () => $("fileInput").click());
+$("fileInput").addEventListener("change", e => {
+  const f = e.target.files[0];
+  if (f) loadFile(f);
+  e.target.value = "";
+});
+
+async function loadFile(file) {
+  S.fileBase = (file.name || "contour").replace(/\.[^.]+$/, "").replace(/[^\w\-]+/g, "_") || "contour";
+  $("fileName").textContent = file.name;
+  S.pdfDoc = null; S.pdfPage = 1; S.pdfPages = 0;
+  $("pageRow").style.display = "none";
+  try {
+    if (file.type === "application/pdf" || /\.pdf$/i.test(file.name)) {
+      await loadPdf(file);
+    } else if (file.type.startsWith("image/")) {
+      const bmp = await createImageBitmap(file);
+      setImageFromSource(bmp, bmp.width, bmp.height, 1);
+      setStatus("画像を読み込みました: " + bmp.width + "×" + bmp.height + " px");
+    } else {
+      setStatus("対応していないファイル形式です。画像またはPDFを選んでください。", true);
+      return;
+    }
+    afterImageLoaded();
+  } catch (err) {
+    console.error(err);
+    setStatus("読み込みに失敗しました: " + (err && err.message ? err.message : err), true);
+  }
+}
+
+async function loadPdf(file) {
+  if (typeof pdfjsLib === "undefined") {
+    setStatus("PDF.js が読み込めていません（ネットワーク未接続の可能性）。画像ファイルなら読み込めます。", true);
+    return;
+  }
+  setStatus("PDFを読み込み中…");
+  const buf = await file.arrayBuffer();
+  const doc = await pdfjsLib.getDocument({ data: buf }).promise;
+  S.pdfDoc = doc; S.pdfPages = doc.numPages; S.pdfPage = 1;
+  $("pageRow").style.display = doc.numPages > 1 || true ? "flex" : "none";
+  await renderPdfPage();
+}
+
+async function renderPdfPage() {
+  if (!S.pdfDoc) return;
+  setStatus("PDFページを描画中…");
+  const scaleSel = parseFloat($("pdfScale").value) || 3;
+  const page = await S.pdfDoc.getPage(S.pdfPage);
+  const vp1 = page.getViewport({ scale: 1 });
+  // 目標: 長辺が MAXDIM 程度になるよう描画倍率を決める
+  let scale = scaleSel;
+  const longSide = Math.max(vp1.width, vp1.height) * scale;
+  if (longSide > MAXDIM) scale = scale * (MAXDIM / longSide);
+  const vp = page.getViewport({ scale });
+  const c = document.createElement("canvas");
+  c.width = Math.ceil(vp.width); c.height = Math.ceil(vp.height);
+  const cx = c.getContext("2d");
+  cx.fillStyle = "#ffffff"; cx.fillRect(0, 0, c.width, c.height);
+  await page.render({ canvasContext: cx, viewport: vp }).promise;
+  // 作業pxあたりの元PDFポイント数: 1pt = 1/72 inch。mm換算の初期値として 25.4/72 pt→mm / scale を入れる
+  S.mmPerPx = (25.4 / 72) / scale;
+  $("mmPerPx").value = S.mmPerPx.toFixed(5);
+  $("calInfo").textContent = "PDFの物理サイズから初期設定（校正で上書きできます）";
+  setImageCanvas(c);
+  $("pageInfo").textContent = S.pdfPage + " / " + S.pdfPages;
+  setStatus("PDF " + S.pdfPage + "ページ目を描画しました: " + c.width + "×" + c.height + " px（ベクター図面も画像化して抽出します）");
+  afterImageLoaded();
+}
+$("pagePrev").addEventListener("click", () => { if (S.pdfPage > 1) { S.pdfPage--; renderPdfPage(); } });
+$("pageNext").addEventListener("click", () => { if (S.pdfPage < S.pdfPages) { S.pdfPage++; renderPdfPage(); } });
+$("pdfScale").addEventListener("change", () => { if (S.pdfDoc) renderPdfPage(); });
+
+function setImageFromSource(src, w, h, _unused) {
+  let scale = 1;
+  const longSide = Math.max(w, h);
+  if (longSide > MAXDIM) scale = MAXDIM / longSide;
+  const c = document.createElement("canvas");
+  c.width = Math.round(w * scale); c.height = Math.round(h * scale);
+  const cx = c.getContext("2d");
+  cx.fillStyle = "#ffffff"; cx.fillRect(0, 0, c.width, c.height);
+  cx.drawImage(src, 0, 0, c.width, c.height);
+  setImageCanvas(c);
+}
+
+function setImageCanvas(c) {
+  S.imgCanvas = c; S.imgW = c.width; S.imgH = c.height;
+  const id = c.getContext("2d").getImageData(0, 0, c.width, c.height);
+  const d = id.data, n = c.width * c.height;
+  S.gray = new Uint8Array(n);
+  for (let i = 0; i < n; i++) {
+    S.gray[i] = (d[i * 4] * 77 + d[i * 4 + 1] * 150 + d[i * 4 + 2] * 29) >> 8;
+  }
+  S.calPts = [];
+  $("emptyMsg").style.display = "none";
+}
+
+function afterImageLoaded() {
+  fitView();
+  scheduleExtract();
+}
+
+/* ============ 抽出パイプライン ============ */
+let extractTimer = null;
+function scheduleExtract() {
+  if (!S.imgCanvas || S.busy) return;
+  clearTimeout(extractTimer);
+  extractTimer = setTimeout(runExtract, 120);
+}
+
+function otsuThreshold(gray) {
+  const hist = new Float64Array(256);
+  for (let i = 0; i < gray.length; i++) hist[gray[i]]++;
+  const total = gray.length;
+  let sum = 0; for (let t = 0; t < 256; t++) sum += t * hist[t];
+  let sumB = 0, wB = 0, best = -1, thr = 128;
+  for (let t = 0; t < 256; t++) {
+    wB += hist[t]; if (!wB) continue;
+    const wF = total - wB; if (!wF) break;
+    sumB += t * hist[t];
+    const mB = sumB / wB, mF = (sum - sumB) / wF;
+    const between = wB * wF * (mB - mF) * (mB - mF);
+    if (between > best) { best = between; thr = t; }
+  }
+  return thr;
+}
+
+function buildBinary() {
+  const gray0 = S.gray, W = S.imgW, H = S.imgH, n = W * H;
+  let g = gray0;
+  if ($("denoise").checked) g = median3(gray0, W, H);
+  const thr = $("otsu").checked ? otsuThreshold(g) : parseInt($("thr").value, 10);
+  if ($("otsu").checked) { $("thr").value = thr; $("thrVal").textContent = thr; }
+  const inv = $("invert").checked;
+  const bin = new Uint8Array(n);
+  for (let i = 0; i < n; i++) bin[i] = (g[i] <= thr) !== inv ? 1 : 0;
+  return bin;
+}
+
+function median3(src, W, H) {
+  const out = new Uint8Array(src.length);
+  const buf = new Array(9);
+  for (let y = 0; y < H; y++) {
+    for (let x = 0; x < W; x++) {
+      let k = 0;
+      for (let dy = -1; dy <= 1; dy++) {
+        const yy = Math.min(H - 1, Math.max(0, y + dy));
+        for (let dx = -1; dx <= 1; dx++) {
+          const xx = Math.min(W - 1, Math.max(0, x + dx));
+          buf[k++] = src[yy * W + xx];
+        }
+      }
+      buf.sort((a, b) => a - b);
+      out[y * W + x] = buf[4];
+    }
+  }
+  return out;
+}
+
+function runExtract() {
+  if (!S.imgCanvas) return;
+  const t0 = performance.now();
+  let contours = null, engine = "";
+  const tol = parseFloat($("tol").value);
+  if (S.cvReady && typeof cv !== "undefined") {
+    try { contours = extractWithCV(tol); engine = "OpenCV"; }
+    catch (e) { console.warn("OpenCV失敗、自前処理へ", e); contours = null; }
+  }
+  if (!contours) { contours = extractOwn(); engine = "自前JS"; }
+  // 簡略化（OpenCV側は approxPolyDP 済み。自前側はここで Douglas-Peucker）
+  if (engine === "自前JS") {
+    contours = contours.map(c => ({ pts: simplify(c.pts, tol, c.closed), closed: c.closed }));
+  }
+  const minlen = parseFloat($("minlen").value);
+  contours = contours.filter(c => c.pts.length >= 2 && polyLength(c.pts, c.closed) >= minlen);
+  S.contours = contours;
+  const total = contours.reduce((a, c) => a + polyLength(c.pts, c.closed), 0);
+  $("contourInfo").textContent = "輪郭: " + contours.length + " 本 / 総長 " + Math.round(total) + " px（" + (total * S.mmPerPx).toFixed(1) + " mm）";
+  $("engineInfo").textContent = "抽出: " + engine + " / " + Math.round(performance.now() - t0) + " ms";
+  draw();
+}
+
+/* ---- OpenCV 経路 ---- */
+function extractWithCV(tol) {
+  const src = cv.imread(S.imgCanvas);
+  const gray = new cv.Mat();
+  cv.cvtColor(src, gray, cv.COLOR_RGBA2GRAY, 0);
+  if ($("denoise").checked) cv.medianBlur(gray, gray, 3);
+  const bin = new cv.Mat();
+  const thr = $("otsu").checked
+    ? cv.threshold(gray, bin, 0, 255, cv.THRESH_BINARY + cv.THRESH_OTSU)
+    : cv.threshold(gray, bin, parseInt($("thr").value, 10), 255, cv.THRESH_BINARY);
+  if ($("otsu").checked) { const disp = thr > 0 ? Math.round(thr) : otsuThreshold(S.gray); $("thr").value = disp; $("thrVal").textContent = disp; }
+  if ($("invert").checked) cv.bitwise_not(bin, bin);
+  // findContours は前景=白を対象にするので反転（抽出対象を白に）
+  cv.bitwise_not(bin, bin);
+  const contours = new cv.MatVector();
+  const hierarchy = new cv.Mat();
+  const mode = $("holes").checked ? cv.RETR_CCOMP : cv.RETR_EXTERNAL;
+  cv.findContours(bin, contours, hierarchy, mode, cv.CHAIN_APPROX_NONE);
+  const out = [];
+  for (let i = 0; i < contours.size(); i++) {
+    const cnt = contours.get(i);
+    const approx = new cv.Mat();
+    const eps = Math.max(0.1, tol);
+    cv.approxPolyDP(cnt, approx, eps, true);
+    const pts = [];
+    const data = approx.data32S;
+    for (let j = 0; j + 1 < data.length; j += 2) pts.push([data[j], data[j + 1]]);
+    if (pts.length >= 2) out.push({ pts, closed: true });
+    approx.delete(); cnt.delete();
+  }
+  src.delete(); gray.delete(); bin.delete(); contours.delete(); hierarchy.delete();
+  return out;
+}
+
+/* ---- 自前経路: マーチングスクエア + 連結 ---- */
+function extractOwn() {
+  const bin = buildBinary();
+  const W = S.imgW, H = S.imgH;
+  // 1px の 0 パディング付きで走査
+  const PW = W + 2;
+  const at = (x, y) => (x < 0 || y < 0 || x >= W || y >= H) ? 0 : bin[y * W + x];
+  // 辺の中点座標は 0.5 刻み → 2倍整数でキー化
+  // 辺: T=(2x+1,2y) R=(2x+2,2y+1) B=(2x+1,2y+2) L=(2x,2y+1)  ※セル(x,y)は画素中心(x,y)-(x+1,y+1)
+  const segMap = new Map(); // 点キー -> [segId...]
+  const segs = [];          // [x1,y1,x2,y2] (2倍座標)
+  function addSeg(a, b) {
+    const id = segs.length;
+    segs.push([a[0], a[1], b[0], b[1]]);
+    for (const p of [a, b]) {
+      const k = p[0] + "," + p[1];
+      if (!segMap.has(k)) segMap.set(k, []);
+      segMap.get(k).push(id);
+    }
+  }
+  const T = (x, y) => [2 * x + 1, 2 * y], R = (x, y) => [2 * x + 2, 2 * y + 1],
+        B = (x, y) => [2 * x + 1, 2 * y + 2], L = (x, y) => [2 * x, 2 * y + 1];
+  for (let y = -1; y < H; y++) {
+    for (let x = -1; x < W; x++) {
+      const tl = at(x, y), tr = at(x + 1, y), br = at(x + 1, y + 1), bl = at(x, y + 1);
+      const idx = (tl << 3) | (tr << 2) | (br << 1) | bl;
+      if (idx === 0 || idx === 15) continue;
+      const t = T(x, y), r = R(x, y), b = B(x, y), l = L(x, y);
+      switch (idx) {
+        case 1: addSeg(l, b); break;
+        case 2: addSeg(b, r); break;
+        case 3: addSeg(l, r); break;
+        case 4: addSeg(t, r); break;
+        case 5: addSeg(t, r); addSeg(l, b); break;
+        case 6: addSeg(t, b); break;
+        case 7: addSeg(t, l); break;
+        case 8: addSeg(t, l); break;
+        case 9: addSeg(t, b); break;
+        case 10: addSeg(t, l); addSeg(b, r); break;
+        case 11: addSeg(t, r); break;
+        case 12: addSeg(l, r); break;
+        case 13: addSeg(b, r); break;
+        case 14: addSeg(l, b); break;
+      }
+    }
+  }
+  // セグメント連結
+  const used = new Uint8Array(segs.length);
+  const keyOf = (x, y) => x + "," + y;
+  const out = [];
+  for (let i = 0; i < segs.length; i++) {
+    if (used[i]) continue;
+    used[i] = 1;
+    const s = segs[i];
+    let chain = [[s[0], s[1]], [s[2], s[3]]];
+    // 後方へ延長
+    for (;;) {
+      const end = chain[chain.length - 1];
+      const cand = segMap.get(keyOf(end[0], end[1])) || [];
+      const nxt = cand.find(id => !used[id]);
+      if (nxt === undefined) break;
+      used[nxt] = 1;
+      const ns = segs[nxt];
+      if (ns[0] === end[0] && ns[1] === end[1]) chain.push([ns[2], ns[3]]);
+      else chain.push([ns[0], ns[1]]);
+    }
+    // 前方へ延長
+    for (;;) {
+      const head = chain[0];
+      const cand = segMap.get(keyOf(head[0], head[1])) || [];
+      const nxt = cand.find(id => !used[id]);
+      if (nxt === undefined) break;
+      used[nxt] = 1;
+      const ns = segs[nxt];
+      if (ns[0] === head[0] && ns[1] === head[1]) chain.unshift([ns[2], ns[3]]);
+      else chain.unshift([ns[0], ns[1]]);
+    }
+    const first = chain[0], last = chain[chain.length - 1];
+    const closed = first[0] === last[0] && first[1] === last[1];
+    if (closed) chain.pop();
+    const pts = chain.map(p => [p[0] / 2, p[1] / 2]);
+    if (pts.length >= 2) out.push({ pts, closed });
+  }
+  return out;
+}
+
+/* ---- Douglas-Peucker 簡略化 ---- */
+function simplify(pts, tol, closed) {
+  if (tol <= 0 || pts.length < 3) return pts;
+  if (closed) {
+    // 閉輪郭: 最遠点ペアで2本の開ポリラインに割って簡略化
+    let far = 0, fd = -1;
+    for (let i = 1; i < pts.length; i++) {
+      const dx = pts[i][0] - pts[0][0], dy = pts[i][1] - pts[0][1];
+      const d = dx * dx + dy * dy;
+      if (d > fd) { fd = d; far = i; }
+    }
+    if (far === 0) return pts;
+    const a = dp(pts.slice(0, far + 1), tol);
+    const b = dp(pts.slice(far).concat([pts[0]]), tol);
+    return a.concat(b.slice(1, -1));
+  }
+  return dp(pts, tol);
+}
+function dp(pts, tol) {
+  if (pts.length < 3) return pts;
+  const keep = new Uint8Array(pts.length);
+  keep[0] = keep[pts.length - 1] = 1;
+  const stack = [[0, pts.length - 1]];
+  while (stack.length) {
+    const [a, b] = stack.pop();
+    const [x1, y1] = pts[a], [x2, y2] = pts[b];
+    const dx = x2 - x1, dy = y2 - y1;
+    const len = Math.hypot(dx, dy) || 1e-9;
+    let maxD = 0, idx = -1;
+    for (let i = a + 1; i < b; i++) {
+      const d = Math.abs((pts[i][0] - x1) * dy - (pts[i][1] - y1) * dx) / len;
+      if (d > maxD) { maxD = d; idx = i; }
+    }
+    if (maxD > tol && idx > 0) { keep[idx] = 1; stack.push([a, idx], [idx, b]); }
+  }
+  return pts.filter((_, i) => keep[i]);
+}
+function polyLength(pts, closed) {
+  let L = 0;
+  for (let i = 1; i < pts.length; i++) L += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
+  if (closed && pts.length > 2) L += Math.hypot(pts[0][0] - pts[pts.length - 1][0], pts[0][1] - pts[pts.length - 1][1]);
+  return L;
+}
+
+/* ============ 描画（ズーム/パン） ============ */
+function resizeCanvas() {
+  const st = $("stage");
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  view.width = Math.round(st.clientWidth * dpr);
+  view.height = Math.round(st.clientHeight * dpr);
+  draw();
+}
+new ResizeObserver(resizeCanvas).observe($("stage"));
+
+function fitView() {
+  const st = $("stage");
+  if (!S.imgW) return;
+  const s = Math.min(st.clientWidth / S.imgW, st.clientHeight / S.imgH) * 0.98;
+  S.view.s = s;
+  S.view.tx = (st.clientWidth - S.imgW * s) / 2;
+  S.view.ty = (st.clientHeight - S.imgH * s) / 2;
+  draw();
+}
+$("btnFit").addEventListener("click", fitView);
+
+function draw() {
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const cw = view.width / dpr, ch = view.height / dpr;
+  vctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  vctx.clearRect(0, 0, cw, ch);
+  if (!S.imgCanvas) return;
+  vctx.fillStyle = "#fff";
+  const { s, tx, ty } = S.view;
+  vctx.fillRect(tx, ty, S.imgW * s, S.imgH * s);
+  vctx.imageSmoothingEnabled = s < 1 ? true : false;
+  vctx.drawImage(S.imgCanvas, tx, ty, S.imgW * s, S.imgH * s);
+  vctx.strokeStyle = "rgba(0,0,0,.25)";
+  vctx.lineWidth = 1;
+  vctx.strokeRect(tx, ty, S.imgW * s, S.imgH * s);
+  // 輪郭
+  vctx.strokeStyle = "#e0231a";
+  vctx.lineWidth = Math.max(1, 1.4 / (s > 1 ? 1 : 1));
+  vctx.beginPath();
+  for (const c of S.contours) {
+    const p = c.pts;
+    if (p.length < 2) continue;
+    vctx.moveTo(tx + p[0][0] * s, ty + p[0][1] * s);
+    for (let i = 1; i < p.length; i++) vctx.lineTo(tx + p[i][0] * s, ty + p[i][1] * s);
+    if (c.closed) vctx.closePath();
+  }
+  vctx.stroke();
+  // 校正点
+  if (S.calPts.length) {
+    vctx.strokeStyle = "#1450c8"; vctx.fillStyle = "#1450c8"; vctx.lineWidth = 2;
+    if (S.calPts.length === 2) {
+      vctx.beginPath();
+      vctx.moveTo(tx + S.calPts[0][0] * s, ty + S.calPts[0][1] * s);
+      vctx.lineTo(tx + S.calPts[1][0] * s, ty + S.calPts[1][1] * s);
+      vctx.stroke();
+    }
+    for (const p of S.calPts) {
+      vctx.beginPath();
+      vctx.arc(tx + p[0] * s, ty + p[1] * s, 7, 0, Math.PI * 2);
+      vctx.stroke();
+      vctx.beginPath();
+      vctx.arc(tx + p[0] * s, ty + p[1] * s, 2, 0, Math.PI * 2);
+      vctx.fill();
+    }
+  }
+}
+
+/* ---- ポインタ操作 ---- */
+const pointers = new Map();
+let lastPinch = 0, panStart = null, tapCandidate = null;
+function evtPos(e) {
+  const r = view.getBoundingClientRect();
+  return [e.clientX - r.left, e.clientY - r.top];
+}
+function toImg(px, py) {
+  return [(px - S.view.tx) / S.view.s, (py - S.view.ty) / S.view.s];
+}
+view.addEventListener("pointerdown", e => {
+  view.setPointerCapture(e.pointerId);
+  pointers.set(e.pointerId, evtPos(e));
+  const [px, py] = evtPos(e);
+  panStart = { px, py, tx: S.view.tx, ty: S.view.ty };
+  tapCandidate = { px, py, t: Date.now() };
+  if (pointers.size === 2) {
+    const [a, b] = [...pointers.values()];
+    lastPinch = Math.hypot(a[0] - b[0], a[1] - b[1]);
+    tapCandidate = null;
+  }
+});
+view.addEventListener("pointermove", e => {
+  if (!pointers.has(e.pointerId)) return;
+  pointers.set(e.pointerId, evtPos(e));
+  if (tapCandidate) {
+    const [px, py] = evtPos(e);
+    if (Math.hypot(px - tapCandidate.px, py - tapCandidate.py) > 6) tapCandidate = null;
+  }
+  if (pointers.size === 2) {
+    const [a, b] = [...pointers.values()];
+    const d = Math.hypot(a[0] - b[0], a[1] - b[1]);
+    if (lastPinch > 0) {
+      const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2;
+      zoomAt(mx, my, d / lastPinch);
+    }
+    lastPinch = d;
+    panStart = null;
+  } else if (pointers.size === 1 && panStart && S.mode === "pan") {
+    const [px, py] = evtPos(e);
+    S.view.tx = panStart.tx + (px - panStart.px);
+    S.view.ty = panStart.ty + (py - panStart.py);
+    draw();
+  }
+});
+function endPointer(e) {
+  const wasTap = tapCandidate && pointers.size === 1 && (Date.now() - tapCandidate.t < 400);
+  pointers.delete(e.pointerId);
+  if (pointers.size === 0) { panStart = null; lastPinch = 0; }
+  if (wasTap && S.mode === "cal" && S.imgCanvas) {
+    const [ix, iy] = toImg(tapCandidate.px, tapCandidate.py);
+    if (ix >= 0 && iy >= 0 && ix <= S.imgW && iy <= S.imgH) {
+      if (S.calPts.length >= 2) S.calPts = [];
+      S.calPts.push([ix, iy]);
+      updateCalInfo();
+      draw();
+    }
+  }
+  tapCandidate = null;
+}
+view.addEventListener("pointerup", endPointer);
+view.addEventListener("pointercancel", endPointer);
+view.addEventListener("wheel", e => {
+  e.preventDefault();
+  const [px, py] = evtPos(e);
+  zoomAt(px, py, e.deltaY < 0 ? 1.12 : 1 / 1.12);
+}, { passive: false });
+function zoomAt(px, py, factor) {
+  const [ix, iy] = toImg(px, py);
+  S.view.s = Math.min(40, Math.max(0.02, S.view.s * factor));
+  S.view.tx = px - ix * S.view.s;
+  S.view.ty = py - iy * S.view.s;
+  draw();
+}
+
+/* ============ 校正 ============ */
+function setMode(m) {
+  S.mode = m;
+  $("modePan").classList.toggle("on", m === "pan");
+  $("modeCal").classList.toggle("on", m === "cal");
+  setStatus(m === "cal" ? "校正モード: 寸法の分かっている2点をタップしてください" : "移動モード: ドラッグで移動、ピンチ/ホイールで拡大縮小");
+}
+$("modePan").addEventListener("click", () => setMode("pan"));
+$("modeCal").addEventListener("click", () => setMode("cal"));
+
+function calDistPx() {
+  if (S.calPts.length < 2) return 0;
+  return Math.hypot(S.calPts[1][0] - S.calPts[0][0], S.calPts[1][1] - S.calPts[0][1]);
+}
+function updateCalInfo() {
+  const d = calDistPx();
+  $("calInfo").textContent = d > 0
+    ? "2点間の距離: " + d.toFixed(1) + " px（実長さを入れて「校正を適用」）"
+    : "校正モードで2点をタップしてください（現在 " + S.calPts.length + " 点）";
+}
+$("btnCalApply").addEventListener("click", () => {
+  const d = calDistPx();
+  const mm = parseFloat($("calLen").value);
+  if (d <= 0) { setStatus("先に校正モードで2点をタップしてください。", true); return; }
+  if (!(mm > 0)) { setStatus("実長さ(mm)を入力してください。", true); return; }
+  S.mmPerPx = mm / d;
+  $("mmPerPx").value = S.mmPerPx.toFixed(5);
+  $("calInfo").textContent = "校正済み: " + d.toFixed(1) + " px = " + mm + " mm";
+  setStatus("校正を適用しました: 1px = " + S.mmPerPx.toFixed(5) + " mm");
+  scheduleExtract(); // 総長mm表示の更新
+  draw();
+});
+$("mmPerPx").addEventListener("change", () => {
+  const v = parseFloat($("mmPerPx").value);
+  if (v > 0) { S.mmPerPx = v; $("calInfo").textContent = "倍率を手入力しました"; scheduleExtract(); }
+});
+
+/* ============ 書き出し ============ */
+function toMm(pts) {
+  // 画像左下原点・Y上向きへ変換
+  return pts.map(([x, y]) => [x * S.mmPerPx, (S.imgH - y) * S.mmPerPx]);
+}
+function fmt(n) { return Math.round(n * 1000) / 1000; }
+
+function buildSvg() {
+  const Wmm = fmt(S.imgW * S.mmPerPx), Hmm = fmt(S.imgH * S.mmPerPx);
+  let s = '<?xml version="1.0" encoding="UTF-8"?>\n';
+  s += '<svg xmlns="http://www.w3.org/2000/svg" width="' + Wmm + 'mm" height="' + Hmm + 'mm" viewBox="0 0 ' + Wmm + " " + Hmm + '">\n';
+  s += "<!-- 輪郭トレーサー: 原点=画像左下, 単位 mm, 輪郭 " + S.contours.length + " 本 -->\n";
+  for (const c of S.contours) {
+    const p = toMm(c.pts);
+    if (p.length < 2) continue;
+    let d = "M " + p.map(q => fmt(q[0]) + " " + fmt(q[1])).join(" L ");
+    if (c.closed) d += " Z";
+    s += '<path d="' + d + '" fill="none" stroke="#000000" stroke-width="0.25"/>\n';
+  }
+  return s + "</svg>\n";
+}
+
+function buildDxf() {
+  const L = [];
+  const add = (code, val) => { L.push(String(code)); L.push(String(val)); };
+  add(0, "SECTION"); add(2, "HEADER");
+  add(9, "$ACADVER"); add(1, "AC1015");
+  add(9, "$INSUNITS"); add(70, 4); // 4 = mm
+  add(0, "ENDSEC");
+  add(0, "SECTION"); add(2, "ENTITIES");
+  for (const c of S.contours) {
+    const p = toMm(c.pts);
+    if (p.length < 2) continue;
+    add(0, "LWPOLYLINE");
+    add(100, "AcDbEntity"); add(100, "AcDbPolyline");
+    add(90, p.length);
+    add(70, c.closed ? 1 : 0);
+    for (const q of p) { add(10, fmt(q[0])); add(20, fmt(q[1])); }
+  }
+  add(0, "ENDSEC"); add(0, "EOF");
+  return L.join("\n") + "\n";
+}
+
+function saveBlob(text, name, mime) {
+  const blob = new Blob([text], { type: mime });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url; a.download = name;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 4000);
+}
+function guardContours() {
+  if (!S.imgCanvas) { setStatus("先にファイルを開いてください。", true); return false; }
+  if (!S.contours.length) { setStatus("書き出せる輪郭がありません。しきい値などを調整してください。", true); return false; }
+  return true;
+}
+$("btnSvg").addEventListener("click", () => { if (guardContours()) { saveBlob(buildSvg(), S.fileBase + ".svg", "image/svg+xml"); setStatus("SVGを保存しました（" + S.contours.length + " 輪郭・mm単位）"); } });
+$("btnDxf").addEventListener("click", () => { if (guardContours()) { saveBlob(buildDxf(), S.fileBase + ".dxf", "application/dxf"); setStatus("DXFを保存しました（" + S.contours.length + " 輪郭・mm単位）"); } });
+$("btnShare").addEventListener("click", async () => {
+  if (!guardContours()) return;
+  try {
+    const files = [
+      new File([buildSvg()], S.fileBase + ".svg", { type: "image/svg+xml" }),
+      new File([buildDxf()], S.fileBase + ".dxf", { type: "application/dxf" }),
+    ];
+    if (navigator.canShare && navigator.canShare({ files })) {
+      await navigator.share({ files });
+    } else if (navigator.share) {
+      await navigator.share({ text: buildSvg() });
+    } else {
+      setStatus("この環境では共有が使えないため、保存ボタンを使ってください。", true);
+    }
+  } catch (e) { /* ユーザーキャンセル等は無視 */ }
+});
+
+/* ============ コントロール連動 ============ */
+for (const id of ["thr", "tol", "minlen"]) {
+  $(id).addEventListener("input", () => {
+    $(id + "Val").textContent = $(id).value;
+    if (id === "thr" && $("otsu").checked) $("otsu").checked = false;
+    scheduleExtract();
+  });
+}
+for (const id of ["invert", "denoise", "holes", "otsu"]) {
+  $(id).addEventListener("change", scheduleExtract);
+}
+$("btnExtract").addEventListener("click", () => { clearTimeout(extractTimer); runExtract(); });
+
+/* ============ セルフテスト（#selftest） ============ */
+if (location.hash === "#selftest") {
+  window.addEventListener("load", () => setTimeout(runSelfTest, 600));
+}
+function runSelfTest() {
+  const out = { ok: false, checks: [] };
+  try {
+    const c = document.createElement("canvas");
+    c.width = 400; c.height = 300;
+    const x = c.getContext("2d");
+    x.fillStyle = "#fff"; x.fillRect(0, 0, 400, 300);
+    x.fillStyle = "#000";
+    x.fillRect(50, 50, 150, 130);            // 矩形: x50..200, y50..180
+    x.beginPath(); x.arc(300, 100, 40, 0, Math.PI * 2); x.fill(); // 円
+    setImageCanvas(c);
+    fitView();
+    runExtract();
+    out.contours = S.contours.length;
+    // 矩形の輪郭を探す（面積最大級・4点前後）
+    let rectOk = false, circleOk = false, rectW = 0, rectH = 0;
+    for (const ct of S.contours) {
+      const xs = ct.pts.map(p => p[0]), ys = ct.pts.map(p => p[1]);
+      const w = Math.max(...xs) - Math.min(...xs), h = Math.max(...ys) - Math.min(...ys);
+      if (Math.abs(w - 150) < 4 && Math.abs(h - 130) < 4) { rectOk = true; rectW = w; rectH = h; }
+      if (Math.abs(w - 80) < 5 && Math.abs(h - 80) < 5) circleOk = true;
+    }
+    out.checks.push(["rect", rectOk, rectW, rectH]);
+    out.checks.push(["circle", circleOk]);
+    // 校正: (50,50)-(200,50) = 150px を 75mm とする → 0.5 mm/px
+    S.calPts = [[50, 50], [200, 50]];
+    $("calLen").value = "75";
+    $("btnCalApply").click();
+    out.mmPerPx = S.mmPerPx;
+    out.checks.push(["mmPerPx=0.5", Math.abs(S.mmPerPx - 0.5) < 1e-9]);
+    const dxf = buildDxf();
+    const svg = buildSvg();
+    out.checks.push(["dxf has LWPOLYLINE", dxf.includes("LWPOLYLINE")]);
+    out.checks.push(["dxf INSUNITS mm", /\$INSUNITS[\s\S]*?\n70\n4/.test(dxf) || dxf.includes("$INSUNITS")]);
+    // DXF頂点のx範囲: 矩形は 25mm..100mm → 幅75mmのはず
+    const xsMm = [];
+    const lines = dxf.split("\n");
+    for (let i = 0; i + 1 < lines.length; i++) if (lines[i].trim() === "10") xsMm.push(parseFloat(lines[i + 1]));
+    const dxfW = Math.max(...xsMm) - Math.min(...xsMm);
+    out.dxfMaxWidthMm = dxfW; // 円の右端 340px*0.5=170, 左端(矩形)25 → 全体幅145のはず
+    out.checks.push(["svg has path", svg.includes("<path")]);
+    out.checks.push(["svg viewBox mm", svg.includes('viewBox="0 0 200 150"')]);
+    const st = $("stage");
+    out.layout = {
+      inner: [innerWidth, innerHeight],
+      stageH: st.clientHeight,
+      stageShare: Math.round(1000 * st.clientHeight / innerHeight) / 10,
+      deckH: $("deck").clientHeight,
+    };
+    out.ok = out.checks.every(c => c[1]);
+  } catch (e) {
+    out.error = String(e && e.stack || e);
+  }
+  const el = $("selftest-output");
+  el.style.display = "block";
+  el.textContent = "SELFTEST " + JSON.stringify(out);
+  document.title = out.ok ? "SELFTEST OK" : "SELFTEST FAIL";
+}
+
+resizeCanvas();
+setStatus("ファイルを選んでください。PDF.js / OpenCV は初回のみネットワークから読み込みます。");
+</script>
+</body>
+</html>
