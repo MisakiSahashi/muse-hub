@@ -1,5 +1,54 @@
 [
   {
+    "title": "AIデイリーブリーフィング 2026-12-20 – 金京鎮AI研究所",
+    "summary": "Anthropicの研究制限、HSBCのAIエージェント禁止など20日の重要ニュース5選。",
+    "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=25632",
+    "source": "金京鎮AI研究所",
+    "ts": 1797739098625
+  },
+  {
+    "title": "AIニュースまとめ｜Claude for OutlookとTitanium",
+    "summary": "Claude for Outlook正式提供やGemini Titaniumなど今週の発表を整理。",
+    "url": "https://chaen.ai/journal/2026-12-20-ai-news-weekly-outlook-titanium-w51-26-w51/",
+    "source": "chaen.ai",
+    "ts": 1797739098625
+  },
+  {
+    "title": "米商務省　日本企業3社輸出規制へ　先端AI開発半導体不正流出など関わったと指摘",
+    "summary": "米商務省が日本企業3社を含む47事業者を事実上の禁輸リストに追加。",
+    "url": "https://topics.smt.docomo.ne.jp/article/tvasahinews/world/tvasahinews-000556515",
+    "source": "テレ朝NEWS",
+    "ts": 1797675900000
+  },
+  {
+    "title": "毎日の AI ニュース（2026-12-19）：本日の世界の AI ニュース 18 件",
+    "summary": "GPT-Live-1.2やGemini Heliumなど19日の世界のAIニュース18件。",
+    "url": "https://tcdock.com/ja/ai-news/2026-12-19",
+    "source": "tcdock.com",
+    "ts": 1797649200000
+  },
+  {
+    "title": "AIニュースまとめ 2026-12-18｜Claudeがほぼ全PCアプリで使える音声入力を追加",
+    "summary": "リアルタイム対話モデル3社の発表やNoetra LLMなどをまとめた18日分。",
+    "url": "https://ai-outline.com/2026/12/18/",
+    "source": "ai-outline.com",
+    "ts": 1797562800000
+  },
+  {
+    "title": "AI発表タイムライン（2026年12月17日版・続報）｜CHOTTO BIT",
+    "summary": "Sakana Code発表など主要10社の9月から12月17日までの発表39件。",
+    "url": "https://note.com/chotto_bit/n/n53a5802d9369",
+    "source": "note.com",
+    "ts": 1797476400000
+  },
+  {
+    "title": "AI Releases December 2026",
+    "summary": "Gemini HeliumやGPT-Live-1.2など12月のAIモデルリリース一覧。",
+    "url": "https://ai.vi.ki/ai-releases-december-2026",
+    "source": "ai.vi.ki",
+    "ts": 1797739098625
+  },
+  {
     "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
     "summary": "安全性研究が追いつかないと指摘し、開発減速を訴え退社。METRへ参加する。",
     "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
@@ -299,54 +348,5 @@
     "url": "https://www.nature.com/articles/d41586-026-04156-y",
     "source": "Nature",
     "ts": 1797465600000
-  },
-  {
-    "title": "Introducing EmbeddingGemma for Biomedicine",
-    "summary": "Google、医療画像・臨床文・単一細胞を統合する軽量埋め込みモデル公開。",
-    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "source": "Google Blog",
-    "ts": 1797433200000
-  },
-  {
-    "title": "Claude dictation on Mac now works in almost any app",
-    "summary": "Claude、ほぼ全Macアプリで音声入力できるQuick writeをベータ提供。",
-    "url": "https://9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone/",
-    "source": "9to5Mac",
-    "ts": 1797433200000
-  },
-  {
-    "title": "LINEヤフー、「Yahoo!ふるさと納税」で生成AIによるお礼品探しに対応 控除上限額や寄附履歴を踏まえた提案、ChatGPTからの検索も可能に",
-    "summary": "LINEヤフー、ふるさと納税のAI相談を拡充。ChatGPTからも検索可能に。",
-    "url": "https://ai.watch.impress.co.jp/docs/news/2165676.html",
-    "source": "AI Watch",
-    "ts": 1797552062528
-  },
-  {
-    "title": "KDDI、通信エリア最適化AIの設計を自動化　設計期間を80％短縮",
-    "summary": "KDDI、分散型AIのモデル設計を自動化し全国の商用網に導入。期間80％短縮。",
-    "url": "https://k-tai.watch.impress.co.jp/docs/news/2165342.html",
-    "source": "ケータイ Watch",
-    "ts": 1797405482000
-  },
-  {
-    "title": "レノボ、約1,220億パラメータのLLMに対応する「ThinkCentre X Ultra」",
-    "summary": "レノボ、最大128GBメモリで約122BのLLMを動かせる小型PCを12月18日発売。",
-    "url": "https://ai.watch.impress.co.jp/docs/news/2165059.html",
-    "source": "AI Watch",
-    "ts": 1797328115000
-  },
-  {
-    "source": "ITmedia AI＋",
-    "summary": "PayPay、ChatGPTの会話に合うクーポンを提案し獲得できるプラグインを開始。",
-    "title": "ChatGPTに「PayPayプラグイン」　会話に合わせてPayPayクーポン提案、ワンタップで獲得",
-    "ts": 1797475020000,
-    "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/"
-  },
-  {
-    "source": "ITmedia AI＋",
-    "summary": "Anthropic、Outlook向けClaudeを正式提供。全有料プランで利用可能に。",
-    "title": "「Claude for Outlook」正式提供　Excel、PowerPoint、Wordと出そろう",
-    "ts": 1797497820000,
-    "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/"
   }
 ]
