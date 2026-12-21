@@ -18,8 +18,8 @@
    "id": "contour-tracer",
    "name": "輪郭トレーサー",
    "icon": "C",
-   "version": 1,
-   "url": "https://raw.githubusercontent.com/MisakiSahashi/muse-hub/5798c3169ea96d888950ffce8d81b9888d08bb85/miniapps/contour-tracer.html"
+   "version": 2,
+   "url": "https://raw.githubusercontent.com/MisakiSahashi/muse-hub/cac245b8b123586721eacd82d5049966a4c5b0da/miniapps/contour-tracer.html"
   }
  ]
 }
