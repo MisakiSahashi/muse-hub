@@ -1,1 +1,1 @@
-{"versionCode":13,"versionName":"2.2","notes":"ミニアプリから自宅/tailnetのサービス（aqpc等）へhttp/httpsで直接アクセス可能に（WebViewネットワーク全解放）","apkUrl":"https://raw.githubusercontent.com/MisakiSahashi/muse-hub/0cb6881027730bac3670db588af5403b7d539a72/MuseHub.apk","sha256":"18f5bfa27a04ac5e16385b95ab6ef84636f234d98dd9babe13849ac6001d4127"}
+{"apkUrl":"https://raw.githubusercontent.com/MisakiSahashi/muse-hub/eb2e64425a61b917badb17bca77467b8e68412fd/MuseHub.apk","notes":"ミニアプリのファイル選択とダウンロード保存に対応（輪郭トレーサーのSVG/DXF書き出しが保存可能に）。ホーム再設計（検索・空状態）、直結サーバーのサイズ上限、チャットの表示修正。","versionCode":18,"versionName":"2.3"}
