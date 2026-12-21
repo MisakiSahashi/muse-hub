@@ -1,1 +1,1 @@
-{"apkUrl":"https://raw.githubusercontent.com/MisakiSahashi/muse-hub/eb2e64425a61b917badb17bca77467b8e68412fd/MuseHub.apk","notes":"ミニアプリのファイル選択とダウンロード保存に対応（輪郭トレーサーのSVG/DXF書き出しが保存可能に）。ホーム再設計（検索・空状態）、直結サーバーのサイズ上限、チャットの表示修正。","versionCode":18,"versionName":"2.3"}
+{"apkUrl":"https://raw.githubusercontent.com/MisakiSahashi/muse-hub/e2617f0915f44b37c67218e022e966407dd01012/MuseHub.apk","notes":"v2.3で追加したダウンロード完了レシーバーの登録不備によりミニアプリが開けなかった問題を修正（ホットフィックス）。","versionCode":19,"versionName":"2.3.1"}
