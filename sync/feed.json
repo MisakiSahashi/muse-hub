@@ -1,5 +1,61 @@
 [
   {
+    "source": "PC Watch",
+    "summary": "Metaが30Bのローカル向けモデルを公開、4ビット量子化版も用意した。",
+    "title": "Meta「Muse Glimmer 1.5」無償公開、多くの項目でQwen4-35B-A3B超え",
+    "ts": 1797814952000,
+    "url": "https://pc.watch.impress.co.jp/docs/news/2166375.html"
+  },
+  {
+    "source": "ITmedia AI＋",
+    "summary": "Metaが12月18日に30Bマルチモーダルモデルを公開、動画入力に対応した。",
+    "title": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開　動画入力にも対応",
+    "ts": 1797809340000,
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/"
+  },
+  {
+    "source": "AI.info",
+    "summary": "OpenAIのBSD予想証明主張や米上院のAIチップ輸出規制など21日のまとめ。",
+    "title": "The Daily · Monday 21 December 2026 — the day in AI",
+    "ts": 1797825600000,
+    "url": "https://ai.info/daily/2026-12-21"
+  },
+  {
+    "source": "Yahoo!ニュース",
+    "summary": "OpenAIが全二重ビデオ対応の音声モデルGPT-Live-1.2を12月18日に発表した。",
+    "title": "OpenAIが映像も同時に処理する音声モデル「GPT-Live-1.2」発表、カメラ映像と画面共有の全二重ビデオに対応（テクノエッジ） - Yahoo!ニュース",
+    "ts": 1797825461408,
+    "url": "https://news.yahoo.co.jp/articles/4087710dc76e79c195c311551314f8f9115b1e38"
+  },
+  {
+    "source": "Yahoo!ニュース",
+    "summary": "OpenAIが聞く・話す・見るを同時に行うGPT-Live-1.2の提供を開始した。",
+    "title": "ChatGPTが「聞く・話す・見る」を同時に対応　新音声モデル「GPT‑Live‑1.2」（Impress Watch） - Yahoo!ニュース",
+    "ts": 1797723000000,
+    "url": "https://news.yahoo.co.jp/articles/ce6416c3d730dbdf08c5d7a7d0635c5bcb8d765f"
+  },
+  {
+    "source": "note.com",
+    "summary": "主要10社の発表43件を並べ、OpenAIのGPT-Live-1.2などを取り上げた。",
+    "title": "AI発表タイムライン（2026年12月20日版・続報）｜CHOTTO BIT",
+    "ts": 1797825461408,
+    "url": "https://note.com/chotto_bit/n/n06280f9e52d8"
+  },
+  {
+    "source": "Zenn",
+    "summary": "12月前半のAIニュースを公式発表と報道から振り返るまとめ記事。",
+    "title": "AI最新まとめ 2026年12月前半: エージェントの実用化と「人が確かめる」議論が進んだ2週間",
+    "ts": 1797825461408,
+    "url": "https://zenn.dev/aidocs/articles/38b1f438b31192"
+  },
+  {
+    "source": "ai-podium.com",
+    "summary": "米4州のAI企業提訴やGemini Titaniumのゼロデイ発見など17日の10本。",
+    "title": "AI News Top 10 — 17 December 2026",
+    "ts": 1797433200000,
+    "url": "https://ai-podium.com/ai-news-top-10-17-december-2026/"
+  },
+  {
     "title": "US Senate passes export-control legislation amid Nvidia concerns",
     "summary": "米上院がAIチップ輸出規制法案を可決し、下院で月曜に審議される見通し。",
     "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
@@ -292,61 +348,5 @@
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
     "source": "Google Blog",
     "ts": 1797609600000
-  },
-  {
-    "title": "ChatGPTで「PayPayクーポン」が獲得可能に、会話に合わせて店舗を提案",
-    "summary": "会話内容に合うPayPayクーポンを提案し、連携後はChatGPT上で獲得できる。",
-    "url": "https://k-tai.watch.impress.co.jp/docs/news/2165575.html",
-    "source": "ケータイ Watch",
-    "ts": 1797477138000
-  },
-  {
-    "title": "Google、サイバー防御特化の「Gemini Titanium」発表　48時間で100件超の未知の脆弱性を発見",
-    "summary": "脆弱性発見から修正まで担う防御専用モデル。審査済み組織に限定提供。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
-    "source": "ITmedia NEWS",
-    "ts": 1797457440000
-  },
-  {
-    "title": "OpenAI-6.3 Astra and Gemini Titanium Headline a Big Week for Frontier AI",
-    "summary": "GPT-6.3 AstraやGemini Titaniumなど、今週のフロンティアAI発表を総括。",
-    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-astra-gemini-titanium-headline-big-week-frontier-ai/",
-    "source": "PYMNTS",
-    "ts": 1797584436000
-  },
-  {
-    "title": "Google、音楽生成AI「Lyria 4」発表　鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
-    "summary": "最長5分の楽曲生成と部分編集に対応。Flow MusicやAPIで提供開始。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
-    "source": "ITmedia NEWS",
-    "ts": 1797376920000
-  },
-  {
-    "title": "Available today: OpenAI's GPT-6.3 Astra in Microsoft Copilot",
-    "summary": "GPT-6.3 AstraがCopilot CoworkやWord等で選択可能に。従量課金で提供開始。",
-    "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376",
-    "source": "Microsoft Tech Community",
-    "ts": 1797584421130
-  },
-  {
-    "title": "Museと“ビデオ通話”できる「ボイスモード」日本で開始　「爽やかな自転車」など21種の声が選べる（ITmedia NEWS）",
-    "summary": "Museの音声対話ボイスモードが日本でも開始。声は21種類から選べる。",
-    "url": "https://news.yahoo.co.jp/articles/b8b097e7027d5d206c8a194fad4bb43a79dd8edf",
-    "source": "Yahoo!ニュース",
-    "ts": 1797558240000
-  },
-  {
-    "title": "An AI model based on real-time interaction, 'Inkling Interaction,' has emerged, developed by Thinking Machines Lab, led by former OpenAI CTO Mira Murati.",
-    "summary": "リアルタイム対話モデルInkling Interaction発表。米国で無料公開中。",
-    "url": "https://gigazine.net/gsc_news/en/20261218-inkling-interaction-thinking-machines/",
-    "source": "GIGAZINE",
-    "ts": 1797566640000
-  },
-  {
-    "title": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile",
-    "summary": "AnthropicがNvidiaチップ購入へ170億ドルの借入を協議中と報道。",
-    "url": "https://www.barrons.com/articles/anthropic-ai-chips-nvidia-3e5439bb",
-    "source": "Barron's",
-    "ts": 1797584421130
   }
 ]
