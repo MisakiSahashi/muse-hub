@@ -63,7 +63,7 @@
 </head>
 <body>
 <header>
-  <span class="title">輪郭トレーサー</span><span class="ver">v1</span>
+  <span class="title">輪郭トレーサー</span><span class="ver">v2</span>
   <span class="libstat" id="libstat">PDF.js: 読込中<br>OpenCV: 読込中</span>
 </header>
 
@@ -142,7 +142,7 @@
   <div class="row">
     <button class="primary" id="btnSvg">SVGを保存</button>
     <button class="primary" id="btnDxf">DXFを保存</button>
-    <button id="btnShare">共有</button>
+    <button id="btnShare">共有 / Museへ送る</button>
   </div>
 
   <details class="help">
@@ -152,6 +152,7 @@
     <p>3) 実寸で書き出すには校正が必要です。寸法の分かっている2点を「校正モード」でタップし、実長さ(mm)を入れて「校正を適用」を押してください。</p>
     <p>4) 書き出し座標は画像の左下が原点、Y軸上向き（CAD標準）です。閉じた輪郭はSVGでは閉パス、DXFでは閉じたLWPOLYLINEになります。</p>
     <p>5) PDFで抽出できるのは描画されたページ画像の輪郭です。元PDFのベクター線そのものではありません。</p>
+    <p>6) Muse Hub内で「保存」が反応しない場合は「共有 / Museへ送る」を押してください。SVG/DXFの中身がClaudeへ送られ、チャットでファイル化できます。</p>
   </details>
 </div>
 
@@ -358,19 +359,16 @@ function buildBinary() {
 
 function median3(src, W, H) {
   const out = new Uint8Array(src.length);
-  const buf = new Array(9);
+  const buf = new Uint8Array(9); // TypedArray.sort はネイティブ数値ソートで速い
   for (let y = 0; y < H; y++) {
+    const yu = (y > 0 ? y - 1 : 0) * W, yc = y * W, yd = (y < H - 1 ? y + 1 : H - 1) * W;
     for (let x = 0; x < W; x++) {
-      let k = 0;
-      for (let dy = -1; dy <= 1; dy++) {
-        const yy = Math.min(H - 1, Math.max(0, y + dy));
-        for (let dx = -1; dx <= 1; dx++) {
-          const xx = Math.min(W - 1, Math.max(0, x + dx));
-          buf[k++] = src[yy * W + xx];
-        }
-      }
-      buf.sort((a, b) => a - b);
-      out[y * W + x] = buf[4];
+      const xl = x > 0 ? x - 1 : 0, xr = x < W - 1 ? x + 1 : W - 1;
+      buf[0] = src[yu + xl]; buf[1] = src[yu + x]; buf[2] = src[yu + xr];
+      buf[3] = src[yc + xl]; buf[4] = src[yc + x]; buf[5] = src[yc + xr];
+      buf[6] = src[yd + xl]; buf[7] = src[yd + x]; buf[8] = src[yd + xr];
+      buf.sort();
+      out[yc + x] = buf[4];
     }
   }
   return out;
@@ -392,6 +390,8 @@ function runExtract() {
   }
   const minlen = parseFloat($("minlen").value);
   contours = contours.filter(c => c.pts.length >= 2 && polyLength(c.pts, c.closed) >= minlen);
+  // 自前経路は穴も常に拾うので、「穴も抽出」OFF時は最外周だけ残す（OpenCVのRETR_EXTERNAL相当）
+  if (engine === "自前JS" && !$("holes").checked) contours = outermostOnly(contours);
   S.contours = contours;
   const total = contours.reduce((a, c) => a + polyLength(c.pts, c.closed), 0);
   $("contourInfo").textContent = "輪郭: " + contours.length + " 本 / 総長 " + Math.round(total) + " px（" + (total * S.mmPerPx).toFixed(1) + " mm）";
@@ -555,6 +555,31 @@ function dp(pts, tol) {
     if (maxD > tol && idx > 0) { keep[idx] = 1; stack.push([a, idx], [idx, b]); }
   }
   return pts.filter((_, i) => keep[i]);
+}
+function outermostOnly(contours) {
+  const boxes = contours.map(c => {
+    let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+    for (const p of c.pts) { x0 = Math.min(x0, p[0]); y0 = Math.min(y0, p[1]); x1 = Math.max(x1, p[0]); y1 = Math.max(y1, p[1]); }
+    return [x0, y0, x1, y1];
+  });
+  return contours.filter((c, i) => {
+    const [px, py] = c.pts[0];
+    for (let j = 0; j < contours.length; j++) {
+      if (j === i) continue;
+      const b = boxes[j];
+      if (px < b[0] || px > b[2] || py < b[1] || py > b[3]) continue;
+      if (pointInPoly(px, py, contours[j].pts)) return false; // 他の輪郭の内側 = 穴
+    }
+    return true;
+  });
+}
+function pointInPoly(x, y, pts) {
+  let inside = false;
+  for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) {
+    const [xi, yi] = pts[i], [xj, yj] = pts[j];
+    if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
 }
 function polyLength(pts, closed) {
   let L = 0;
@@ -802,19 +827,40 @@ $("btnSvg").addEventListener("click", () => { if (guardContours()) { saveBlob(bu
 $("btnDxf").addEventListener("click", () => { if (guardContours()) { saveBlob(buildDxf(), S.fileBase + ".dxf", "application/dxf"); setStatus("DXFを保存しました（" + S.contours.length + " 輪郭・mm単位）"); } });
 $("btnShare").addEventListener("click", async () => {
   if (!guardContours()) return;
+  const svg = buildSvg(), dxf = buildDxf();
+  // 1) Web Share（対応ブラウザ）
   try {
     const files = [
-      new File([buildSvg()], S.fileBase + ".svg", { type: "image/svg+xml" }),
-      new File([buildDxf()], S.fileBase + ".dxf", { type: "application/dxf" }),
+      new File([svg], S.fileBase + ".svg", { type: "image/svg+xml" }),
+      new File([dxf], S.fileBase + ".dxf", { type: "application/dxf" }),
     ];
-    if (navigator.canShare && navigator.canShare({ files })) {
-      await navigator.share({ files });
-    } else if (navigator.share) {
-      await navigator.share({ text: buildSvg() });
-    } else {
-      setStatus("この環境では共有が使えないため、保存ボタンを使ってください。", true);
+    if (navigator.canShare && navigator.canShare({ files })) { await navigator.share({ files }); return; }
+    if (navigator.share) { await navigator.share({ text: svg }); return; }
+  } catch (e) { if (e && e.name === "AbortError") return; }
+  // 2) Muse Hub内: ブリッジ経由でMuseへテキスト送信（WebViewは保存/共有が使えないため）
+  if (window.MuseBridge && MuseBridge.linkSend) {
+    let msg = "【輪郭トレーサー書き出し】" + S.fileBase + "（輪郭 " + S.contours.length + " 本・mm単位）\n" +
+      "--- " + S.fileBase + ".svg ---\n" + svg + "--- " + S.fileBase + ".dxf ---\n" + dxf;
+    let note = "";
+    if (msg.length > 120000) {
+      msg = "【輪郭トレーサー書き出し】" + S.fileBase + "（輪郭 " + S.contours.length + " 本・mm単位、大きいためDXFのみ）\n" +
+        "--- " + S.fileBase + ".dxf ---\n" + dxf;
+      note = "（大きいためDXFのみ）";
     }
-  } catch (e) { /* ユーザーキャンセル等は無視 */ }
+    try {
+      if (MuseBridge.linkSend(msg)) {
+        setStatus("Museへ送信しました" + note + "。チャットでファイル化を頼んでください。");
+        return;
+      }
+    } catch (e) { /* 下のクリップボードへ */ }
+  }
+  // 3) クリップボードへコピー
+  try {
+    await navigator.clipboard.writeText(svg);
+    setStatus("SVGをクリップボードにコピーしました。");
+  } catch (e) {
+    setStatus("共有・送信・コピーのいずれも使えませんでした。保存ボタンを試してください。", true);
+  }
 });
 
 /* ============ コントロール連動 ============ */
@@ -894,7 +940,7 @@ function runSelfTest() {
 }
 
 resizeCanvas();
-setStatus("ファイルを選んでください。PDF.js / OpenCV は初回のみネットワークから読み込みます。");
+setStatus("ファイルを選んでください（初回のみ要ネット）。");
 </script>
 </body>
 </html>
