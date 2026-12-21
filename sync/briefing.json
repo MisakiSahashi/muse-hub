@@ -1,8 +1,8 @@
 {
-  "title": "12月21日（月）のブリーフィング",
-  "summary": "12月21日（月）\n・Anthropic、次期Claude OpusでLLM事前学習研究の支援を制限へ。研究者から反発も\n・OpenAI、社内モデルがBSD予想の弱い形を証明したと主張。AIがAI開発を加速\n・DeepMindの解釈可能性責任者ニール・ナンダ氏が退社し、開発減速を訴え\nAIがAIを作る時代に、ブレーキとアクセルが同時にかかっています。",
-  "url": "https://ai-outline.com/2026/12/20/",
+  "title": "12月22日（火）のブリーフィング",
+  "summary": "12月22日（火）\n・Meta、ローカル動作の「Muse Glimmer 1.5」公開。30Bで動画入力と約105万トークンに対応し、GPU1枚で動作。\n・OpenAI「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に。WordやExcelなどで選べ、従量課金。\n・国産AIのNoetra、LLM2種を発表。国内組織向けに非商用で無償提供を開始。\nローカルで動く高性能モデルと国産モデルがそろい、選択肢が広がっています。",
+  "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/",
   "source": "Muse ブリーフィング",
-  "publishedAt": "2026-12-21T06:44:15+09:00",
-  "ts": 1797803055126
+  "publishedAt": "2026-12-22T06:44:12.180184+09:00",
+  "ts": 1797889452180
 }
