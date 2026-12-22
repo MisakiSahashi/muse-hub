@@ -1,5 +1,47 @@
 [
   {
+    "title": "AI最新まとめ 2026年12月前半: エージェントの実用化と「人が確かめる」議論が進んだ2週間",
+    "summary": "12月前半のAI動向を整理。エージェント実用化と人間による確認の議論が進んだ。",
+    "url": "https://zenn.dev/aidocs/articles/38b1f438b31192",
+    "source": "Zenn",
+    "ts": 1797724800000
+  },
+  {
+    "title": "AI発表タイムライン（2026年12月21日版・続報）｜CHOTTO BIT",
+    "summary": "MetaのオープンモデルMuse Glimmer 1.5など主要10社の発表を時系列で整理した。",
+    "url": "https://note.com/chotto_bit/n/n642ffd972ad5",
+    "source": "note.com",
+    "ts": 1797811200000
+  },
+  {
+    "title": "AI & Tech Briefing, 14–20 Dec 2026 | NainTek",
+    "summary": "Anthropicの研究制限、GoogleのGemini Heliumなど12月14〜20日のAI動向をまとめた。",
+    "url": "https://nainteksol.com/blog/ai-tech-briefing-2026-12-21",
+    "source": "NainTek",
+    "ts": 1797811200000
+  },
+  {
+    "title": "生成AI最新動向レポート（2026年12月1日〜7日頃を中）｜Guzumania",
+    "summary": "OpenAIとAnthropicの暗号発見、Amazonのモデル発表など12月初旬の動向をまとめた。",
+    "url": "https://note.com/guzumania_start/n/na394805a8199",
+    "source": "note.com",
+    "ts": 1796943027000
+  },
+  {
+    "title": "MediaHeat / AI — December 2026",
+    "summary": "OpenAIの実験モデル停止やAIチップ輸出規制など12月のAI動向を整理した。",
+    "url": "https://mediaheat.news/en/edition/2026-12/",
+    "source": "MediaHeat",
+    "ts": 1797811200000
+  },
+  {
+    "title": "December, 2026 - Ataullah Behesti",
+    "summary": "米州によるAI企業提訴やGoogleの個人向けGeminiエージェントなど今週のAIをまとめた。",
+    "url": "https://ataullahbehesti.com/2026/12/",
+    "source": "Ataullah Behesti",
+    "ts": 1797897560059
+  },
+  {
     "source": "FORSMILE",
     "summary": "Anthropicの事前学習研究制限やGoogleの審査制モデルなど今週のAI動向をまとめた。",
     "title": "今週のAIニュース10選 — Anthropicが次のOpusで事前学習の研究を遮断すると表明し、Googleが審査制のサイバー防御モデルを出した週",
@@ -96,13 +138,6 @@
     "title": "AI発表タイムライン（2026年12月20日版・続報）｜CHOTTO BIT",
     "ts": 1797825461408,
     "url": "https://note.com/chotto_bit/n/n06280f9e52d8"
-  },
-  {
-    "source": "Zenn",
-    "summary": "12月前半のAIニュースを公式発表と報道から振り返るまとめ記事。",
-    "title": "AI最新まとめ 2026年12月前半: エージェントの実用化と「人が確かめる」議論が進んだ2週間",
-    "ts": 1797825461408,
-    "url": "https://zenn.dev/aidocs/articles/38b1f438b31192"
   },
   {
     "source": "ai-podium.com",
@@ -313,40 +348,5 @@
     "url": "https://gigazine.net/news/20261218-inkling-interaction-thinking-machines/",
     "source": "GIGAZINE",
     "ts": 1797566640000
-  },
-  {
-    "title": "OpenAI、音声モデル「GPT-Live-1.2」を発表　ChatGPTでライブ映像と画面共有に対応（ビジネス＋IT）",
-    "summary": "聞く・話す・見るを同時にこなす全二重音声モデル。ChatGPTとAPIに投入。",
-    "url": "https://news.yahoo.co.jp/articles/1cf37d53904df948c7c10cc271952ad16e8080e5?source=rss",
-    "source": "Yahoo!ニュース（ビジネス＋IT）",
-    "ts": 1797670678028
-  },
-  {
-    "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に　従量課金で",
-    "summary": "Word・Excel・PowerPoint等のCopilotでGPT-6.3 Astraを選択可能に。従量課金制。",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
-    "source": "ITmedia AI＋",
-    "ts": 1797519600000
-  },
-  {
-    "title": "Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応",
-    "summary": "Metaが音声付き最大30秒動画と画像生成の新モデルを公開。Muse等へ提供開始。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
-    "source": "ITmedia NEWS",
-    "ts": 1797470400000
-  },
-  {
-    "title": "Meta、300億パラメータのMuse Glimmer 1.5を公開。単体GPU向け推論エンジンも",
-    "summary": "MetaがApache 2.0のローカルAIモデルMuse Glimmer 1.5と推論エンジンを公開した。",
-    "url": "https://joho-todai.com/meta-muse-glimmer-1-5-30-billion-parameters/",
-    "source": "joho-todai.com",
-    "ts": 1797645360000
-  },
-  {
-    "title": "AnthropicがAI研究への安全対策を強化、Opusモデルでの事前学習研究をブロック",
-    "summary": "Anthropicは次期OpusでLLM事前学習に関する研究への支援をブロックすると発表した。",
-    "url": "https://www.ai-news.jp/news/anthropic_news-9e98ae3cfe6ad654/",
-    "source": "AI News JP",
-    "ts": 1797645643498
   }
 ]
