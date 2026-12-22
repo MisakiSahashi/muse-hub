@@ -1,5 +1,54 @@
 [
   {
+    "title": "AI発表タイムライン（2026年12月22日版・続報）｜CHOTTO BIT",
+    "summary": "GoogleのAntigravityモバイルアプリなど主要10社の発表を時系列で整理した。",
+    "url": "https://note.com/chotto_bit/n/n8c3c4b09889e",
+    "source": "note.com",
+    "ts": 1797911868479
+  },
+  {
+    "title": "Google、新AIモデル「Gemini Helium」発表　Geminiアプリで順次提供",
+    "summary": "Googleが効率重視の新モデルGemini Heliumを発表し、Geminiアプリで順次提供を開始した。",
+    "url": "https://k-tai.watch.impress.co.jp/docs/news/2166465.html",
+    "source": "ケータイ Watch",
+    "ts": 1797824927000
+  },
+  {
+    "title": "エージェントやサイバー防御に全二重音声対話まで怒涛のリリース連発！　先週のGoogle AI主要リリース5選",
+    "summary": "12月14〜18日のGoogle AI主要リリース5件をエージェントやサイバー防御中心にまとめた。",
+    "url": "https://realsound.jp/tech/2026/12/post-2620511.html",
+    "source": "Real Sound",
+    "ts": 1797589977000
+  },
+  {
+    "title": "OpenAI 最新ニュース: ChatGPT・GPT モデル・Codex・API の更新履歴",
+    "summary": "OpenAIの新モデル公開や機能追加、料金変更などを日付順にまとめた更新履歴。",
+    "url": "https://www.lainyzine.com/ja/article/openai-news/",
+    "source": "lainyzine.com",
+    "ts": 1797898680000
+  },
+  {
+    "title": "Big 5 AI Vendor Roundup: Week of December 14, 2026",
+    "summary": "12月14日の週のAnthropic、Google、OpenAIなど大手5社のAI動向をまとめた。",
+    "url": "https://www.softwarereviews.com/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-14-2026",
+    "source": "softwarereviews.com",
+    "ts": 1797911868479
+  },
+  {
+    "title": "MSRX News — AI and technology, sourced",
+    "summary": "OpenAIの招待制Voyager開始など、12月22日時点のAIと技術ニュースを出典付きで掲載。",
+    "url": "https://news.msrx.co.in/",
+    "source": "news.msrx.co.in",
+    "ts": 1797911868479
+  },
+  {
+    "title": "🌸 マニのAIニュース",
+    "summary": "Claude Opus 5.6とSonnet 5.6公開やOpenAIのVoyager開始など最新AI動向を伝える。",
+    "url": "https://news.manichan.systems/",
+    "source": "news.manichan.systems",
+    "ts": 1797911868479
+  },
+  {
     "title": "AI最新まとめ 2026年12月前半: エージェントの実用化と「人が確かめる」議論が進んだ2週間",
     "summary": "12月前半のAI動向を整理。エージェント実用化と人間による確認の議論が進んだ。",
     "url": "https://zenn.dev/aidocs/articles/38b1f438b31192",
@@ -299,54 +348,5 @@
     "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
     "source": "ITmedia AI＋",
     "ts": 1797719535000
-  },
-  {
-    "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
-    "summary": "映像認識と音声対話を同時処理する全二重モデルをChatGPT等へ提供開始。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-    "source": "ITmedia AI＋",
-    "ts": 1797671637000
-  },
-  {
-    "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
-    "summary": "高速・低コスト重視の新モデル。無料版Geminiアプリでも利用可能。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
-    "source": "ITmedia AI＋",
-    "ts": 1797633216000
-  },
-  {
-    "title": "「国産AI開発プロジェクト」初の成果、Noetra LLM2種類を無償提供、非商用・国内組織限定で",
-    "summary": "Noetraが110Bと226BのLLMを開発。非商用・国内組織限定で無償提供。",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
-    "source": "ITmedia AI＋",
-    "ts": 1797563597000
-  },
-  {
-    "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
-    "summary": "ほぼ全PCアプリで使える音声入力β版と、スマホ対面翻訳を追加。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
-    "source": "ITmedia AI＋",
-    "ts": 1797545450000
-  },
-  {
-    "title": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く",
-    "summary": "Googleが高速・低コストのGemini Heliumを発表。料金据え置きで無料ユーザーにも提供開始。",
-    "url": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
-    "source": "窓の杜",
-    "ts": 1797630300000
-  },
-  {
-    "title": "国産AIモデルに新顔、Noetraが初のLLM開発　去年公開の米中オープンモデルと同等以上の性能に",
-    "summary": "Noetraが110Bと226Bの国産LLM2種を開発。国内法人・団体へ非商用で無償提供。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004195/",
-    "source": "ITmedia NEWS",
-    "ts": 1797563580000
-  },
-  {
-    "title": "リアルタイムでのやり取りをベースとしたAIモデル「Inkling Interaction」が登場、OpenAI元CTOのミラ・ムラティ率いるThinking Machines Labが開発",
-    "summary": "Thinking Machines Labが常時把握し割り込み・沈黙も選べるリアルタイム対話モデルを発表。",
-    "url": "https://gigazine.net/news/20261218-inkling-interaction-thinking-machines/",
-    "source": "GIGAZINE",
-    "ts": 1797566640000
   }
 ]
