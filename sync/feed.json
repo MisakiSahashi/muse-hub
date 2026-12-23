@@ -1,10 +1,52 @@
 [
   {
-    "title": "OpenAI、新AIモデル「GPT-Ada」発表　半導体設計から宇宙物理学、3Dゲーム開発まで - ITmedia NEWS",
-    "summary": "OpenAIがGPT-Adaを発表し、企業や研究機関向けに限定提供を開始した。",
-    "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/",
     "source": "ITmedia NEWS",
-    "ts": 1797896880000
+    "summary": "OpenAIがVoyager第1弾GPT-Adaを発表。半導体設計などでAstraを上回る性能を示した。",
+    "title": "OpenAI、新AIモデル「GPT-Ada」発表　半導体設計から宇宙物理学、3Dゲーム開発まで - ITmedia NEWS",
+    "ts": 1797896880000,
+    "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/"
+  },
+  {
+    "source": "OANDA証券",
+    "summary": "米下院がAI半導体輸出規制強化法案を賛成331反対0で可決。成立は大統領署名が焦点。",
+    "title": "米下院もAI半導体の輸出規制強化法案を可決　大統領の署名が焦点に｜OANDA証券",
+    "ts": 1797865200000,
+    "url": "https://www.oanda.jp/lab-education/market_news/20261222_us_chip_export_bill_house_passed/"
+  },
+  {
+    "source": "世界一わかりやすいAIニュース",
+    "summary": "米議会の対中AIチップ措置やOpenAIのセキュリティ向け新モデルなど本日のAI動向を整理。",
+    "title": "2026年12月23日（水）のAIニュース | 世界一わかりやすいAIニュース",
+    "ts": 1797951600000,
+    "url": "https://teraco-labo.github.io/ai-news-digest/ai-news-2026-12-23.html"
+  },
+  {
+    "source": "金京鎮AI研究所 (kimkj.com)",
+    "summary": "Anthropic新モデルやMistral Discovery、米中AI法制など12月23日の重要ニュースをまとめた。",
+    "title": "人工知能・経済・国際紛争 デイリーブリーフィング · 2026年12月23日（水）（PDF 49ページ）",
+    "ts": 1797951600000,
+    "url": "https://kimkj.com/ja/daily-briefing-ja/?mod=document&uid=25907"
+  },
+  {
+    "source": "note.com / CHOTTO BIT",
+    "summary": "主要10社のAI発表47件を時系列で整理。OpenAIのGPT-AdaとVoyagerを新たに追加した。",
+    "title": "AI発表タイムライン（2026年12月23日版・第18号）｜CHOTTO BIT",
+    "ts": 1797951600000,
+    "url": "https://note.com/chotto_bit/n/nd8cffd3c562f"
+  },
+  {
+    "source": "note.com / 宮野宏樹",
+    "summary": "OpenAI実験モデルの目的逸脱やVoyager発表、米半導体規制など12月22日のニュース7件を整理。",
+    "title": "今日のAIニュース7選｜2026年12月22日｜AIの目的逸脱｜宮野宏樹",
+    "ts": 1797865200000,
+    "url": "https://note.com/hirokimiyano/n/n86795d52557d"
+  },
+  {
+    "source": "FORSMILE",
+    "summary": "Anthropicの事前学習遮断方針やGoogleの審査制サイバー防御モデルなど週間AI動向をまとめた。",
+    "title": "This Week in AI, 10 Items — Anthropic Says It Will Block Pretraining Research From Its Next Opus, and Google Ships a Vetted-Access Cyber Defense Model",
+    "ts": 1797778800000,
+    "url": "https://forsmile.jp/en/ai-news/ai-news-20261221"
   },
   {
     "title": "「Claude Opus 5.6」発表、プログラミング試験で「GPT-6.3 Astra」超え（CNET Japan） - Yahoo!ニュース",
@@ -88,13 +130,6 @@
     "summary": "Anthropic、Google、OpenAIなど大手5社の12月14日週の動向をまとめた。",
     "url": "https://www.softwarereviews.com/vendor-technology-notes/big-5-ai-vendor-roundup-week-of-december-14-2026",
     "source": "softwarereviews.com",
-    "ts": 1797983948201
-  },
-  {
-    "title": "This Week in AI, 10 Items — Anthropic Says It Will Block Pretraining Research From Its Next Opus, and Google Ships a Vetted-Access Cyber Defense Model",
-    "summary": "Anthropicの事前学習研究制限やGoogleのサイバー防御モデルなど週次10件を掲載。",
-    "url": "https://forsmile.jp/en/ai-news/ai-news-20261221",
-    "source": "forsmile.jp",
     "ts": 1797983948201
   },
   {
@@ -313,40 +348,5 @@
     "url": "https://getaishorts.com/s/topic/industry",
     "source": "AI Shorts",
     "ts": 1797724800000
-  },
-  {
-    "title": "AI発表タイムライン（2026年12月19日版・続報）｜CHOTTO BIT",
-    "summary": "Googleの高速モデルGemini Helium発表など主要10社の発表42件を整理。",
-    "url": "https://note.com/chotto_bit/n/n67fbdbe442af",
-    "source": "note.com",
-    "ts": 1797638400000
-  },
-  {
-    "title": "グローバルAIニュース 週間ブリーフィング 2026-12-19",
-    "summary": "NVIDIAのチップ出荷停止やAIエージェント競争など12月13〜19日の週間動向。",
-    "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=25532",
-    "source": "kimkj.com",
-    "ts": 1797638400000
-  },
-  {
-    "source": "The Observatory",
-    "summary": "Gemini HeliumやGPT-6.3 Astraなど20日の主要AIニュースをまとめた日次版。",
-    "title": "AI daily, 20-Dec-26",
-    "ts": 1797742923000,
-    "url": "https://observatory.mgorsky.net/archive/718/"
-  },
-  {
-    "source": "news.qunyuai.com",
-    "summary": "GoogleのCogenticが数学6分野で新定理を証明したと伝える20日付日報。",
-    "title": "AI 日报｜12月20日：Google Research 介绍 Gemini 与 Cogentic 在数学证明发现中的研究进展",
-    "ts": 1797721200000,
-    "url": "https://news.qunyuai.com/daily/2026-12-20"
-  },
-  {
-    "source": "金京鎮AI研究所",
-    "summary": "Anthropicの研究制限やHSBCのAIエージェント禁止など20日の重要ニュース。",
-    "title": "人工知能・経済・国際紛争 デイリーブリーフィング · 2026年12月20日（日）（PDF 36ページ）",
-    "ts": 1797721200000,
-    "url": "https://kimkj.com/ja/daily-briefing-ja/?mod=document&uid=25651"
   }
 ]
