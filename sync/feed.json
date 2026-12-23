@@ -1,5 +1,54 @@
 [
   {
+    "title": "バク、NECグループのシステム導入提案業務でAIエージェント「Cobak」を検証",
+    "summary": "バクがAIエージェントCobakでNECグループの提案業務を検証し、判定の9割以上が正解だった。",
+    "url": "https://www.aimevia.jp/news/",
+    "source": "AImevia",
+    "ts": 1798070400000
+  },
+  {
+    "title": "AI News Digest — 2026-12-23",
+    "summary": "Google DeepMindのGemini Helium発表など、2026年12月23日のAI主要ニュースをまとめた。",
+    "url": "https://artificialcuriositylabs.ai/news/2026-12-23/",
+    "source": "Artificial Curiosity Labs",
+    "ts": 1797984000000
+  },
+  {
+    "title": "Daily AI Brief (2026-12-23): 16 global AI headlines today",
+    "summary": "Mistralの科学研究チーム新設やAnthropicの動向など、世界のAI見出し16件を掲載した。",
+    "url": "https://tcdock.com/en/ai-news/2026-12-23",
+    "source": "tcdock.com",
+    "ts": 1797984000000
+  },
+  {
+    "title": "AI news diff for 23 December 2026",
+    "summary": "Anthropicエージェントの評価やGoogleとMistralの科学研究向けAIなど34件の変化を伝えた。",
+    "url": "https://signaldiff.news/diff/2026-12-23",
+    "source": "Signal Diff",
+    "ts": 1797984000000
+  },
+  {
+    "title": "AI News Today: 5 Major Updates on AI Agents, Kimi & OpenAI",
+    "summary": "Anthropicエージェントの調査、Kimi新モデル、OpenAI Voyagerなど12月23日の5大更新を解説した。",
+    "url": "https://aiedgeinsights.com/ai-news-today-december-23-2026-ai-agents-kimi-openai/",
+    "source": "AI Edge Insights",
+    "ts": 1797984000000
+  },
+  {
+    "title": "AIニュース｜毎朝3件の生成AIの話題｜福岡デジコン",
+    "summary": "Claude憲法第2版やプロジェクト間の引き継ぎ機能など、12月23日の生成AI話題をまとめた。",
+    "url": "https://fukuoka-digicon.com/ai-news/",
+    "source": "福岡デジコン",
+    "ts": 1797984000000
+  },
+  {
+    "title": "AITHORS Weekly Newsletter | Dec 21st, 2026",
+    "summary": "Anthropicの研究アクセス制限やOpenAIの数学問題解決など、先週のAIニュースを振り返った。",
+    "url": "https://aithors.ai/newsletters/6b2823e76bfd1763c1933f6a",
+    "source": "AITHORS",
+    "ts": 1797897600000
+  },
+  {
     "source": "ITmedia NEWS",
     "summary": "OpenAIがVoyager第1弾GPT-Adaを発表。半導体設計などでAstraを上回る性能を示した。",
     "title": "OpenAI、新AIモデル「GPT-Ada」発表　半導体設計から宇宙物理学、3Dゲーム開発まで - ITmedia NEWS",
@@ -299,54 +348,5 @@
     "title": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開　動画入力にも対応",
     "ts": 1797809340000,
     "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/"
-  },
-  {
-    "source": "AI.info",
-    "summary": "OpenAIのBSD予想証明主張や米上院のAIチップ輸出規制など21日のまとめ。",
-    "title": "The Daily · Monday 21 December 2026 — the day in AI",
-    "ts": 1797825600000,
-    "url": "https://ai.info/daily/2026-12-21"
-  },
-  {
-    "source": "Yahoo!ニュース",
-    "summary": "OpenAIが全二重ビデオ対応の音声モデルGPT-Live-1.2を12月18日に発表した。",
-    "title": "OpenAIが映像も同時に処理する音声モデル「GPT-Live-1.2」発表、カメラ映像と画面共有の全二重ビデオに対応（テクノエッジ） - Yahoo!ニュース",
-    "ts": 1797825461408,
-    "url": "https://news.yahoo.co.jp/articles/4087710dc76e79c195c311551314f8f9115b1e38"
-  },
-  {
-    "source": "Yahoo!ニュース",
-    "summary": "OpenAIが聞く・話す・見るを同時に行うGPT-Live-1.2の提供を開始した。",
-    "title": "ChatGPTが「聞く・話す・見る」を同時に対応　新音声モデル「GPT‑Live‑1.2」（Impress Watch） - Yahoo!ニュース",
-    "ts": 1797723000000,
-    "url": "https://news.yahoo.co.jp/articles/ce6416c3d730dbdf08c5d7a7d0635c5bcb8d765f"
-  },
-  {
-    "source": "ai-podium.com",
-    "summary": "米4州のAI企業提訴やGemini Titaniumのゼロデイ発見など17日の10本。",
-    "title": "AI News Top 10 — 17 December 2026",
-    "ts": 1797433200000,
-    "url": "https://ai-podium.com/ai-news-top-10-17-december-2026/"
-  },
-  {
-    "title": "US Senate passes export-control legislation amid Nvidia concerns",
-    "summary": "米上院がAIチップ輸出規制法案を可決し、下院で月曜に審議される見通し。",
-    "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
-    "source": "Reuters",
-    "ts": 1797724800000
-  },
-  {
-    "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
-    "summary": "米上院がNvidia問題を受けチップ輸出を厳格化する3法案を可決した。",
-    "url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
-    "source": "The Hindu",
-    "ts": 1797724800000
-  },
-  {
-    "title": "AI industry and policy news",
-    "summary": "米上院のAIチップ輸出法案やMicronの1000億ドル工場計画など政策・産業ニュース。",
-    "url": "https://getaishorts.com/s/topic/industry",
-    "source": "AI Shorts",
-    "ts": 1797724800000
   }
 ]
