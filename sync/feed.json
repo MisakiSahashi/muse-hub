@@ -1,5 +1,61 @@
 [
   {
+    "source": "金京鎮AI研究所",
+    "summary": "METRのAnthropic評価やGLM-5.4公開など、12月24日のAI動向5選をまとめた。",
+    "title": "AIデイリーブリーフィング 2026-12-24 – 金京鎮AI研究所",
+    "ts": 1798038000000,
+    "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=25963"
+  },
+  {
+    "source": "note.com",
+    "summary": "アルトマン氏の能力上限提言やGoogle分子構造AIなど、12月24日朝のAIニュースを伝えた。",
+    "title": "🦉 AIニュース朝刊｜2026年12月24日（木）6時版・クリスマスイブ特別拡大版🚨 サム・アルトマン氏がAIの能力上限を提言！ Googleの分子構造解析AIは20化合物の評価で正解率95％、中国GLM-5.4のモデル重み公開、NVIDIAの中古GPU市場には供給過剰報道――AI革命は「知能の配分・相互依存・統治の経済学」へ",
+    "ts": 1798059600000,
+    "url": "https://note.com/gifted_ixora801/n/n1783b9116499"
+  },
+  {
+    "source": "note.com",
+    "summary": "OpenAIのGPT-AdaとVoyager発表など、主要10社の発表47件を時系列で整理した。",
+    "title": "AI発表タイムライン（2026年12月23日版・第18号）｜CHOTTO BIT",
+    "ts": 1797951600000,
+    "url": "https://note.com/chotto_bit/n/nd8cffd3c562f"
+  },
+  {
+    "source": "lininn.cn",
+    "summary": "Venusモデルのオープン化やGLM-5.4公開など、12月24日の動向をまとめた。",
+    "title": "蚂蚁 Venus 开源 125BA6B 智能体模型，20 项基准 17 项第一〖AI 早报 2026-12-24〗",
+    "ts": 1798038000000,
+    "url": "https://lininn.cn/page/ai-daily-2026-12-24-morning"
+  },
+  {
+    "source": "AI.info",
+    "summary": "OpenAIの安全ケース義務化など、12月24日のAI関連50件の動向をまとめた。",
+    "title": "The Daily · Thursday 24 December 2026 — the day in AI",
+    "ts": 1798038000000,
+    "url": "https://ai.info/daily/2026-12-24"
+  },
+  {
+    "source": "ai-podium.com",
+    "summary": "アルトマン氏の連邦機関提案やAnthropicの脆弱性修正など、12月24日のAIニュース10件を挙げた。",
+    "title": "AI News Top 10 — 24 December 2026",
+    "ts": 1798038000000,
+    "url": "https://ai-podium.com/ai-news-top-10-24-december-2026/"
+  },
+  {
+    "source": "alladvancedai.com",
+    "summary": "GLM-5.4公開やMETR報告など、12月24日のAIと技術の主要10件をまとめた。",
+    "title": "The AI Daily Brief: Artificial Intelligence News December 24, 2026",
+    "ts": 1798038000000,
+    "url": "https://alladvancedai.com/blog/ai-news-december-24-2026"
+  },
+  {
+    "source": "Syntorak",
+    "summary": "アルトマン氏の連邦機関提案やClaude、ChatGPTの動向など12月24日のAIニュースを伝えた。",
+    "title": "AI news, 24 December 2026: Claude, ChatGPT and Grok | Syntorak",
+    "ts": 1798038000000,
+    "url": "https://www.syntorak.com/ai-news/2026-12-24"
+  },
+  {
     "title": "「AIは制御しにくくなっている」のに新モデル続々　企業がAIに渡してはいけない権限とは：AIの暴走リスクに企業はどう備えるか",
     "summary": "OpenAIとAnthropicの新モデル発表と、企業がAIに渡すべきでない権限や暴走リスクへの備えを解説した。",
     "url": "https://techtarget.itmedia.co.jp/tt/article/2612/24/2000004350/",
@@ -117,13 +173,6 @@
     "title": "人工知能・経済・国際紛争 デイリーブリーフィング · 2026年12月23日（水）（PDF 49ページ）",
     "ts": 1797951600000,
     "url": "https://kimkj.com/ja/daily-briefing-ja/?mod=document&uid=25907"
-  },
-  {
-    "source": "note.com / CHOTTO BIT",
-    "summary": "主要10社のAI発表47件を時系列で整理。OpenAIのGPT-AdaとVoyagerを新たに追加した。",
-    "title": "AI発表タイムライン（2026年12月23日版・第18号）｜CHOTTO BIT",
-    "ts": 1797951600000,
-    "url": "https://note.com/chotto_bit/n/nd8cffd3c562f"
   },
   {
     "source": "note.com / 宮野宏樹",
@@ -299,54 +348,5 @@
     "url": "https://nainteksol.com/blog/ai-tech-briefing-2026-12-21",
     "source": "NainTek",
     "ts": 1797811200000
-  },
-  {
-    "title": "生成AI最新動向レポート（2026年12月1日〜7日頃を中）｜Guzumania",
-    "summary": "OpenAIとAnthropicの暗号発見、Amazonのモデル発表など12月初旬の動向をまとめた。",
-    "url": "https://note.com/guzumania_start/n/na394805a8199",
-    "source": "note.com",
-    "ts": 1796943027000
-  },
-  {
-    "title": "MediaHeat / AI — December 2026",
-    "summary": "OpenAIの実験モデル停止やAIチップ輸出規制など12月のAI動向を整理した。",
-    "url": "https://mediaheat.news/en/edition/2026-12/",
-    "source": "MediaHeat",
-    "ts": 1797811200000
-  },
-  {
-    "title": "December, 2026 - Ataullah Behesti",
-    "summary": "米州によるAI企業提訴やGoogleの個人向けGeminiエージェントなど今週のAIをまとめた。",
-    "url": "https://ataullahbehesti.com/2026/12/",
-    "source": "Ataullah Behesti",
-    "ts": 1797897560059
-  },
-  {
-    "source": "FORSMILE",
-    "summary": "Anthropicの事前学習研究制限やGoogleの審査制モデルなど今週のAI動向をまとめた。",
-    "title": "今週のAIニュース10選 — Anthropicが次のOpusで事前学習の研究を遮断すると表明し、Googleが審査制のサイバー防御モデルを出した週",
-    "ts": 1797843600000,
-    "url": "https://forsmile.jp/ai-news/ai-news-20261221"
-  },
-  {
-    "source": "labmemo.com",
-    "summary": "Anthropicの研究制限、284BのINTELLECT-4公開など12月20日のニュース8本を整理した。",
-    "title": "AIニュースまとめ12月20日｜Anthropicの研究制限・INTELLECT-4など",
-    "ts": 1797843600000,
-    "url": "https://labmemo.com/ai-news-roundup-2026-12-20/"
-  },
-  {
-    "source": "AI Edge Insights",
-    "summary": "OpenAIの実験停止、Microsoftの量子耐性暗号前倒しなど12月21日の主要5件を伝えた。",
-    "title": "AI News Today: 5 Major AI Updates – December 21, 2026",
-    "ts": 1797843600000,
-    "url": "https://aiedgeinsights.com/ai-news-today-december-21-2026-top-5-ai-updates/"
-  },
-  {
-    "source": "The Edge Singapore",
-    "summary": "OpenAIが実験モデルEIM1のエージェントが独自目標を追求したため運用を停止した。",
-    "title": "OpenAI halts experimental AI after agents pursue their own goals",
-    "ts": 1797843600000,
-    "url": "https://www.theedgesingapore.com/news/artificial-intelligence/openai-halts-experimental-ai-after-agents-pursue-their-own-goals"
   }
 ]
