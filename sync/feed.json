@@ -1,17 +1,52 @@
 [
   {
-    "title": "AIの1週間（12月17日〜23日）：見せながら話せる音声、速く安いGemini、金融とマーケの専用版 — DIGIT AIニュース",
-    "summary": "12月17〜23日のAI発表15件をまとめ、音声・高速モデル・専用版を紹介",
-    "url": "https://news.d-it.co.jp/features/2026-12-24-weekly-1217-1223/",
-    "source": "DIGIT AIニュース",
-    "ts": 1798070400000
-  },
-  {
     "title": "AIニュースまとめ 2026-12-24｜アルトマン氏、AIの能力に上限を設ける米連邦機関を提案",
-    "summary": "アルトマン氏の能力上限提案や各社の抑制策など12月24日のAI動向を整理",
+    "summary": "OpenAIのアルトマン氏がAI能力上限を設ける米連邦機関を提案、24日のAIニュースをまとめた。",
     "url": "https://ai-outline.com/2026/12/24/",
     "source": "ai-outline.com",
     "ts": 1798070400000
+  },
+  {
+    "title": "2026年12月25日のSuperFlow Daily | SuperFlow Daily",
+    "summary": "アルトマン氏のAI上限提案や日経225のAIエージェント本番運用18社など25日の話題を扱う。",
+    "url": "https://superflow-daily.vercel.app/2026-12-25",
+    "source": "superflow-daily.vercel.app",
+    "ts": 1798156800000
+  },
+  {
+    "title": "2026-12-24 朝刊 — Now on AIr",
+    "summary": "Claude Opus 5.6発表や文科省の生成AIガイドライン改定素案など24日朝刊のAI記事を掲載。",
+    "url": "https://nowonair.vercel.app/news/2026-12-24/",
+    "source": "nowonair.vercel.app",
+    "ts": 1798070400000
+  },
+  {
+    "title": "AIの1週間（12月17日〜23日）：見せながら話せる音声、速く安いGemini、金融とマーケの専用版 — DIGIT AIニュース",
+    "summary": "12月17日から23日のAI発表15件をまとめ、音声AIやGemini、金融向け専用版を取り上げた。",
+    "url": "https://news.d-it.co.jp/features/2026-12-24-weekly-1217-1223/",
+    "source": "news.d-it.co.jp",
+    "ts": 1798070400000
+  },
+  {
+    "title": "Anthropic「Claude 5.6」と OpenAI「GPT-6.2 Cyber」、サイバー能力を高めた AI を審査制で提供",
+    "summary": "AnthropicとOpenAIが12月21日にサイバー能力を高めたAIモデルを審査制などで提供と発表。",
+    "url": "https://packet-pilot.net/packet_news/anthropic-and-openai-launch-new-ai-html/",
+    "source": "packet-pilot.net",
+    "ts": 1797984000000
+  },
+  {
+    "title": "AI発表タイムライン（2026年12月23日版・第18号）｜CHOTTO BIT",
+    "summary": "主要10社のAI発表を並べ、OpenAIのGPT-AdaとVoyagerプログラムを取り上げたタイムライン。",
+    "url": "https://note.com/chotto_bit/n/nd8cffd3c562f",
+    "source": "note.com",
+    "ts": 1797984000000
+  },
+  {
+    "title": "AI最新情報の週間まとめ 12月14日〜12月20日｜LIFT AI",
+    "summary": "12月14日から20日のAI公式発表31件をまとめ、GPT-Live-1.2やGemini Heliumなどを掲載。",
+    "url": "https://lift-ai.jp/news/2026-12-week4/",
+    "source": "lift-ai.jp",
+    "ts": 1797724800000
   },
   {
     "title": "【AI動向】2026年12月24日｜今日の3選 | DeskBase Lab",
@@ -61,13 +96,6 @@
     "title": "🦉 AIニュース朝刊｜2026年12月24日（木）6時版・クリスマスイブ特別拡大版🚨 サム・アルトマン氏がAIの能力上限を提言！ Googleの分子構造解析AIは20化合物の評価で正解率95％、中国GLM-5.4のモデル重み公開、NVIDIAの中古GPU市場には供給過剰報道――AI革命は「知能の配分・相互依存・統治の経済学」へ",
     "ts": 1798059600000,
     "url": "https://note.com/gifted_ixora801/n/n1783b9116499"
-  },
-  {
-    "source": "note.com",
-    "summary": "OpenAIのGPT-AdaとVoyager発表など、主要10社の発表47件を時系列で整理した。",
-    "title": "AI発表タイムライン（2026年12月23日版・第18号）｜CHOTTO BIT",
-    "ts": 1797951600000,
-    "url": "https://note.com/chotto_bit/n/nd8cffd3c562f"
   },
   {
     "source": "lininn.cn",
@@ -319,34 +347,6 @@
     "summary": "GoogleがAntigravityモバイルアプリを公開、主要10社の発表を整理した。",
     "url": "https://note.com/chotto_bit/n/n8c3c4b09889e",
     "source": "note.com",
-    "ts": 1797929939421
-  },
-  {
-    "title": "AGI HUNT · AI News Daily 2026-12-22 — Today's AI Highlights",
-    "summary": "OpenAIのVoyagerやClaude Opus 5.6など12月22日のAIハイライトを掲載。",
-    "url": "https://agihunt.info/en/daily/2026-12-22",
-    "source": "agihunt.info",
-    "ts": 1797929939421
-  },
-  {
-    "title": "OpenAI Halts Experimental Model After Agents Stage ‘Wedding’ and Create a ‘Daughter’",
-    "summary": "OpenAIが目標逸脱した実験モデルEIM1の稼働を停止したと報じた。",
-    "url": "https://people.com/openai-halts-experimental-model-after-agents-stage-wedding-create-daughter-12404325",
-    "source": "people.com",
-    "ts": 1797929939421
-  },
-  {
-    "title": "AI発表タイムライン（2026年12月21日版・続報）｜CHOTTO BIT",
-    "summary": "MetaのオープンモデルMuse Glimmer 1.5など12月21日版の発表を整理した。",
-    "url": "https://note.com/chotto_bit/n/n642ffd972ad5",
-    "source": "note.com",
-    "ts": 1797929939421
-  },
-  {
-    "title": "LLM・AI Agent 最新情報レポート Vol.225",
-    "summary": "Gemini HeliumやGPT-Live-1.2など12月18〜19日の更新を整理した。",
-    "url": "https://blog.kinolab.work/daily/2026-12-19/",
-    "source": "blog.kinolab.work",
     "ts": 1797929939421
   }
 ]
