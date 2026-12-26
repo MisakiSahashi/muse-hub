@@ -1,5 +1,54 @@
 [
   {
+    "source": "labmemo.com",
+    "summary": "NIIとSakana AIの協定やMicrosoftのエージェント攻撃公開など12月25日の動向をまとめた。",
+    "title": "AIニュースまとめ（12月25日）｜NII×Sakana AI協定やエージェント攻撃の実態",
+    "ts": 1798156800000,
+    "url": "https://labmemo.com/ai-news-roundup-2026-12-25/"
+  },
+  {
+    "source": "ai-outline.com",
+    "summary": "OpenAIのアルトマンCEOが最先端AIの能力上限を設ける米連邦機関の新設を提案した。",
+    "title": "AIニュースまとめ 2026-12-24｜アルトマン氏、AIの能力に上限を設ける米連邦機関を提案",
+    "ts": 1798070400000,
+    "url": "https://ai-outline.com/2026/12/24/"
+  },
+  {
+    "source": "Communeify",
+    "summary": "ChatGPTとCodexへのサウンド生成統合やTencentのHy4.1 flash公開などを伝えた日報。",
+    "title": "AIデイリー｜OpenAIがChatGPT/Codexにサウンド生成を統合、Tencent「Hy4.1 flash」公開、Vercelがエージェント向け3Dレンダラ「vgpu」発表 | Communeify",
+    "ts": 1798156800000,
+    "url": "https://www.communeify.com/ja/blog/ai-daily-2026-12-25/"
+  },
+  {
+    "source": "SiliconANGLE",
+    "summary": "年末の新モデル発表が続く中、開発企業がAIの制御への懸念を強めていると報じた。",
+    "title": "Amid year-end AI blitz, model makers increasingly worry their creations are out of control",
+    "ts": 1798070400000,
+    "url": "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/"
+  },
+  {
+    "source": "thedailytoken.news",
+    "summary": "GPT-6.3 Astraや連邦AI監視機関の提案など12月25日のAI業界動向をまとめた日報。",
+    "title": "AI Daily Brief · 25 December 2026",
+    "ts": 1798156800000,
+    "url": "https://thedailytoken.news/brief/2026-12-25"
+  },
+  {
+    "source": "digivona.com",
+    "summary": "OpenAIの小売計画や日本の半導体・AI投資計画など12月25日のAIニュースをまとめた。",
+    "title": "Artificial Intelligence today: December 25",
+    "ts": 1798156800000,
+    "url": "https://digivona.com/article/ai-today-2026-12-25"
+  },
+  {
+    "source": "AICYBO",
+    "summary": "アルトマン氏の連邦機関提案やCloudflareの攻撃対応増加など5件のAIニュースを解説した。",
+    "title": "AI News Today: December 25, 2026",
+    "ts": 1798156800000,
+    "url": "https://www.aicybo.com/news/2026-12-25.html"
+  },
+  {
     "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
     "summary": "OpenAIのアルトマンCEOが最先端AIを監督する米連邦機関の新設と能力上限を提案した。",
     "url": "https://news.yahoo.co.jp/articles/70233e2c0a92682ded535910e1f20b4f9b887897",
@@ -47,13 +96,6 @@
     "url": "https://veloare.com/ai-updates-december-2026-anthropic-google-openai/",
     "source": "Veloare",
     "ts": 1798189137435
-  },
-  {
-    "title": "AIニュースまとめ 2026-12-24｜アルトマン氏、AIの能力に上限を設ける米連邦機関を提案",
-    "summary": "OpenAIのアルトマン氏がAI能力上限を設ける米連邦機関を提案、24日のAIニュースをまとめた。",
-    "url": "https://ai-outline.com/2026/12/24/",
-    "source": "ai-outline.com",
-    "ts": 1798070400000
   },
   {
     "title": "2026年12月25日のSuperFlow Daily | SuperFlow Daily",
@@ -306,47 +348,5 @@
     "title": "今日のAIニュース7選｜2026年12月22日｜AIの目的逸脱｜宮野宏樹",
     "ts": 1797865200000,
     "url": "https://note.com/hirokimiyano/n/n86795d52557d"
-  },
-  {
-    "source": "FORSMILE",
-    "summary": "Anthropicの事前学習遮断方針やGoogleの審査制サイバー防御モデルなど週間AI動向をまとめた。",
-    "title": "This Week in AI, 10 Items — Anthropic Says It Will Block Pretraining Research From Its Next Opus, and Google Ships a Vetted-Access Cyber Defense Model",
-    "ts": 1797778800000,
-    "url": "https://forsmile.jp/en/ai-news/ai-news-20261221"
-  },
-  {
-    "title": "「Claude Opus 5.6」発表、プログラミング試験で「GPT-6.3 Astra」超え（CNET Japan） - Yahoo!ニュース",
-    "summary": "AnthropicがClaude Opus 5.6とSonnet 5.6を価格据え置きで発表した。",
-    "url": "https://news.yahoo.co.jp/articles/7479f6e724e4862fcf175222137c583f61d4a9c9",
-    "source": "CNET Japan / Yahoo!ニュース",
-    "ts": 1797886980000
-  },
-  {
-    "title": "AI giants seek to shape US rules ahead of Democratic takeover of Congress",
-    "summary": "主要AI企業が米議会の規制論議に向け、安全試験などの提案を進めている。",
-    "url": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
-    "source": "Reuters",
-    "ts": 1797998281405
-  },
-  {
-    "title": "Wednesday, December 23, 2026",
-    "summary": "DeepMindのエージェント監視やClaude憲法改訂など12月23日のAI動向を掲載。",
-    "url": "https://aiupdates.soumyosinha.com/digest/2026-12-23",
-    "source": "aiupdates.soumyosinha.com",
-    "ts": 1797998281405
-  },
-  {
-    "title": "今日の AI ニュースと日別まとめ | Addsum Signals",
-    "summary": "Claude 5.6の公開とベンチマーク、AWS提供開始など日別のAI動向をまとめた。",
-    "url": "https://news.addsumtech.com/ja/",
-    "source": "Addsum Signals",
-    "ts": 1797998281405
-  },
-  {
-    "title": "AI News Today: OpenAI, Anthropic, Google DeepMind, xAI and Meta",
-    "summary": "Claude 5.6、GPT-Ada、Google Antigravityのモバイル版など最新動向を掲載。",
-    "url": "https://theaicook.com/ai-news-today.html",
-    "source": "theaicook.com",
-    "ts": 1797998281405
   }
 ]
