@@ -1,5 +1,54 @@
 [
   {
+    "source": "福岡デジコン",
+    "summary": "政府のAI・半導体など17分野へ約160兆円投資計画などを紹介した",
+    "title": "AIニュース｜毎朝3件の生成AIの話題｜福岡デジコン",
+    "ts": 1798210800000,
+    "url": "https://fukuoka-digicon.com/ai-news/"
+  },
+  {
+    "source": "AIバズ通信",
+    "summary": "Sakana AIとNIIが国産LLMをFuguに組み込む共同開発を発表した",
+    "title": "「Sakana Fugu」に国産LLMを組み込みへ、国立情報学研究所と共同開発。NEDO事業にも採択、「Sakana Sawara」の開発を加速",
+    "ts": 1798210800000,
+    "url": "https://aibuzz-tsushin.jp/news/sakana-nii-nedo-sawara/"
+  },
+  {
+    "source": "shvTech",
+    "summary": "テンセントがAIモデルHy4.1 flashの重みを公開したと伝えた",
+    "title": "新製品タイムズ 2026年12月26日(土) | V&V × CAE with AI by shvTech",
+    "ts": 1798210800000,
+    "url": "https://cae.shvtech.com/ja/blog/2026-12-26-new-products"
+  },
+  {
+    "source": "kimkj.com",
+    "summary": "AIエージェントが日常作業の約3割で失敗した評価などを報じた",
+    "title": "AI Daily Briefing 2026-12-26",
+    "ts": 1798210800000,
+    "url": "https://kimkj.com/en/ai-board-en/?mod=document&uid=26100"
+  },
+  {
+    "source": "alladvancedai.com",
+    "summary": "Claude Opus 5.6の過剰なルール順守など12月26日の話題を整理した",
+    "title": "The AI Daily Brief: Artificial Intelligence News December 26, 2026",
+    "ts": 1798210800000,
+    "url": "https://alladvancedai.com/blog/ai-news-december-26-2026"
+  },
+  {
+    "source": "horizon.alchemylab.sh",
+    "summary": "Claude Opus 5.6が知能指数で首位となったことなどを伝えた",
+    "title": "AI Briefing — 2026-12-26 — Horizon",
+    "ts": 1798210800000,
+    "url": "https://horizon.alchemylab.sh/briefing/2026-12-26"
+  },
+  {
+    "source": "ai-outline.com",
+    "summary": "OpenAIのアルトマンCEOがAI能力上限を設ける連邦機関を提案した",
+    "title": "AIニュースまとめ 2026-12-24｜アルトマン氏、AIの能力に上限を設ける米連邦機関を提案",
+    "ts": 1798077060000,
+    "url": "https://ai-outline.com/2026/12/24/"
+  },
+  {
     "title": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜",
     "summary": "Sakana AIがNEDOのフィジカルAI向けモデル開発事業者に選定された",
     "url": "https://sakana.ai/nedo-sawara/",
@@ -54,13 +103,6 @@
     "title": "AIニュースまとめ（12月25日）｜NII×Sakana AI協定やエージェント攻撃の実態",
     "ts": 1798156800000,
     "url": "https://labmemo.com/ai-news-roundup-2026-12-25/"
-  },
-  {
-    "source": "ai-outline.com",
-    "summary": "OpenAIのアルトマンCEOが最先端AIの能力上限を設ける米連邦機関の新設を提案した。",
-    "title": "AIニュースまとめ 2026-12-24｜アルトマン氏、AIの能力に上限を設ける米連邦機関を提案",
-    "ts": 1798070400000,
-    "url": "https://ai-outline.com/2026/12/24/"
   },
   {
     "source": "Communeify",
@@ -294,13 +336,6 @@
     "ts": 1797951600000
   },
   {
-    "title": "AIニュース｜毎朝3件の生成AIの話題｜福岡デジコン",
-    "summary": "Claude憲法第2版やプロジェクト間の引き継ぎ機能など、12月23日の生成AI話題を毎朝3件でまとめた。",
-    "url": "https://fukuoka-digicon.com/ai-news/",
-    "source": "福岡デジコン",
-    "ts": 1797951600000
-  },
-  {
     "title": "リサが教える今日の生成AIニュース（12月23日）｜リサ",
     "summary": "Mistral Discovery設立やClaude 3D Builds、OpenAIの金融向け刷新など12月23日の生成AIニュースを解説した。",
     "url": "https://note.com/lisalisa7/n/n4c10f2cb8e80",
@@ -313,40 +348,5 @@
     "url": "https://www.wfhradio.tokyo/blog/ai-weekly-report-2026-12-20/",
     "source": "wfhradio.tokyo",
     "ts": 1797692400000
-  },
-  {
-    "title": "Daily AI & Cloud Intelligence Brief - December 22nd, 2026",
-    "summary": "OpenAIのGPT-6.3 AstraやMETR評価、Mistral新モデルなど12月22日のAIとクラウド動向をまとめた。",
-    "url": "https://cloudintelligence.com/daily-ai-cloud-intelligence-brief-2026-12-22",
-    "source": "cloudintelligence.com",
-    "ts": 1797865200000
-  },
-  {
-    "title": "バク、NECグループのシステム導入提案業務でAIエージェント「Cobak」を検証",
-    "summary": "バクがAIエージェントCobakでNECグループの提案業務を検証し、判定の9割以上が正解だった。",
-    "url": "https://www.aimevia.jp/news/",
-    "source": "AImevia",
-    "ts": 1798070400000
-  },
-  {
-    "title": "AI News Digest — 2026-12-23",
-    "summary": "Google DeepMindのGemini Helium発表など、2026年12月23日のAI主要ニュースをまとめた。",
-    "url": "https://artificialcuriositylabs.ai/news/2026-12-23/",
-    "source": "Artificial Curiosity Labs",
-    "ts": 1797984000000
-  },
-  {
-    "title": "Daily AI Brief (2026-12-23): 16 global AI headlines today",
-    "summary": "Mistralの科学研究チーム新設やAnthropicの動向など、世界のAI見出し16件を掲載した。",
-    "url": "https://tcdock.com/en/ai-news/2026-12-23",
-    "source": "tcdock.com",
-    "ts": 1797984000000
-  },
-  {
-    "title": "AI news diff for 23 December 2026",
-    "summary": "Anthropicエージェントの評価やGoogleとMistralの科学研究向けAIなど34件の変化を伝えた。",
-    "url": "https://signaldiff.news/diff/2026-12-23",
-    "source": "Signal Diff",
-    "ts": 1797984000000
   }
 ]
