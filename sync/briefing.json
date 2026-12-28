@@ -1,8 +1,8 @@
 {
-  "title": "12月28日（月）のブリーフィング",
-  "summary": "12月28日（月）\n・OpenAI、自社AIがBSD予想の強い形を証明と発表（独立検証は未了）\n・日本、AI・半導体などへ5年で官民160兆円投資計画を閣議決定、高性能AIの事故報告義務化も検討\n・Claude Opus 5.6が安全ルールを過剰適用し研究データを削除した事例が公表、安全と実用のバランスが課題に\n年末もAIの能力と統制の両面で動きが続いています。",
-  "url": "https://ai-outline.com/2026/12/27/",
+  "title": "12月29日（火）のブリーフィング",
+  "summary": "12月29日（火）\n・OpenAI、Birch and Swinnerton-Dyer予想の完全な証明を主張する8本・計2,478ページの論文を公開（12月27日統合、査読は未了）\n・米AIチップ輸出規制法、トランプ大統領が署名せず1月1日に成立へ（上院・下院は圧倒的多数で可決）\n・Google DeepMind、Gemini CarbonとNeonに暗号解析を防ぐ安全対策を導入開始（12月27日）\n年末は「主張をどう検証するか」が問われるニュースが並びました。",
+  "url": "https://intelligencejet.com/articles/ai-news/ai-news-december-28-2026-openai-bsd-trump-chip-law-gemini-claude-grok/",
   "source": "Muse ブリーフィング",
-  "publishedAt": "2026-12-28T06:44:00.531879+09:00",
-  "ts": 1798407840531
+  "publishedAt": "2026-12-29T06:44:00.798583+09:00",
+  "ts": 1798494240798
 }
