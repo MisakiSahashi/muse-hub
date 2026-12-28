@@ -1,23 +1,58 @@
 [
   {
     "title": "AIデイリーブリーフィング 2026-12-28 – 金京鎮AI研究所",
-    "summary": "Gemini暗号対策やOpenAIのBSD予想証明など12月28日の主要AI動向をまとめた。",
+    "summary": "Geminiの暗号解読防止策やOpenAIの数学予想証明など本日の主要AIニュース5選",
     "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=26313",
-    "source": "kimkj.com",
-    "ts": 1798430267142
+    "source": "金京鎮AI研究所",
+    "ts": 1798448295338
+  },
+  {
+    "title": "The AI Daily Brief: Artificial Intelligence News December 28, 2026",
+    "summary": "OpenAIのBSD予想証明主張、米AIチップ法、SKハイニックスHBM4E量産などを紹介",
+    "url": "https://alladvancedai.com/blog/ai-news-december-28-2026",
+    "source": "alladvancedai.com",
+    "ts": 1798448295338
+  },
+  {
+    "title": "2026年12月のAIアップデートまとめ：企業のIT部門が押さえておきたい発表",
+    "summary": "OpenAI旧モデル停止やAI法改正方針など12月の企業向けAI発表を公式情報で整理",
+    "url": "https://www.cloudmatrix.co.jp/blog/ai-update-2026-12.html",
+    "source": "CloudMatrix",
+    "ts": 1798448295338
+  },
+  {
+    "title": "AI各社の公式発表まとめ｜英語ニュースを日本語で30秒チェック",
+    "summary": "Gemini暗号解読防止策などAI各社の公式発表を日本語で短くまとめたまとめ",
+    "url": "https://ai-news.aiandit.pro/",
+    "source": "ai-news.aiandit.pro",
+    "ts": 1798448295338
+  },
+  {
+    "title": "【AI Hot 週報】3分でわかる今週のAI（12/21〜12/27）",
+    "summary": "Claude Opus 5.6発表など12月21日から27日までのAI業界の主な出来事30件",
+    "url": "https://note.com/aidl/n/n1648d745be33",
+    "source": "note.com",
+    "ts": 1798448295338
+  },
+  {
+    "title": "Anthropic「Claude 5.6」と OpenAI「GPT-6.2 Cyber」、サイバー能力を高めた AI を審査制で提供",
+    "summary": "サイバー能力を高めたClaude 5.6とGPT-6.2 Cyberを審査制で提供する発表を解説",
+    "url": "https://packet-pilot.net/packet_news/anthropic-and-openai-launch-new-ai-html/",
+    "source": "Packet Pilot",
+    "ts": 1797998448000
+  },
+  {
+    "title": "Daily AI & Cloud Intelligence Brief - December 21st, 2026",
+    "summary": "Claude Opus 5.6発表やGPT-Ada公開など12月21日のAIとクラウド動向を要約",
+    "url": "https://cloudintelligence.com/daily-ai-cloud-intelligence-brief-2026-12-21",
+    "source": "cloudintelligence.com",
+    "ts": 1798448295338
   },
   {
     "title": "12月28日の AI ニュース: 中国の決済会社に AI を使った攻撃と報道",
     "summary": "中国の決済会社へのAI攻撃やGemini暗号対策など安全関連の話題が中心だった。",
     "url": "https://shachiku.dev/news/2026-12-28-daily/",
     "source": "shachiku.dev",
-    "ts": 1798430267142
-  },
-  {
-    "title": "The AI Daily Brief: Artificial Intelligence News December 28, 2026",
-    "summary": "OpenAIのBSD証明主張やDeepMindの暗号対策、SK HynixのHBM4E量産などを伝えた。",
-    "url": "https://alladvancedai.com/blog/ai-news-december-28-2026",
-    "source": "alladvancedai.com",
     "ts": 1798430267142
   },
   {
@@ -32,13 +67,6 @@
     "summary": "inclusionAIの統合モデル公開やVercelのAuto Routingなど生成AI動向を更新した。",
     "url": "https://legalagent.co.jp/legal-lab/ai-news/",
     "source": "legalagent.co.jp",
-    "ts": 1798430267142
-  },
-  {
-    "title": "2026年12月のAIアップデートまとめ：企業のIT部門が押さえておきたい発表｜技術ブログ｜株式会社CloudMatrix",
-    "summary": "12月のAI発表と1月までの期限を整理し、旧モデル停止などの対応点をまとめた。",
-    "url": "https://www.cloudmatrix.co.jp/blog/ai-update-2026-12.html",
-    "source": "cloudmatrix.co.jp",
     "ts": 1798430267142
   },
   {
@@ -68,13 +96,6 @@
     "title": "Sakana AI、経産省・NEDOの「再帰的自己改善型AI」事業に採択 — 言語モデルと世界モデルを事前学習から、最大220億円の枠",
     "ts": 1798167600000,
     "url": "https://ai.nexsight.co/articles/2026/12/25/sakana-nedo-rsiai-nii-llmjp/"
-  },
-  {
-    "source": "packet-pilot.net",
-    "summary": "AnthropicとOpenAIがサイバー能力を高めた新モデルを審査制で提供すると発表した",
-    "title": "Anthropic「Claude 5.6」と OpenAI「GPT-6.2 Cyber」、サイバー能力を高めた AI を審査制で提供",
-    "ts": 1797998400000,
-    "url": "https://packet-pilot.net/packet_news/anthropic-and-openai-launch-new-ai-html/"
   },
   {
     "source": "sitedigicraft.com",
@@ -238,13 +259,6 @@
     "ts": 1798329613607
   },
   {
-    "title": "AI各社の公式発表まとめ｜英語ニュースを日本語で30秒チェック",
-    "summary": "Azure SRE AgentへのEUデータゾーン追加など各社の公式発表をまとめた",
-    "url": "https://ai-news.aiandit.pro/",
-    "source": "ai-news.aiandit.pro",
-    "ts": 1798329613607
-  },
-  {
     "source": "福岡デジコン",
     "summary": "政府のAI・半導体など17分野へ約160兆円投資計画などを紹介した",
     "title": "AIニュース｜毎朝3件の生成AIの話題｜福岡デジコン",
@@ -334,19 +348,5 @@
     "title": "AIニュースまとめ（12月25日）｜NII×Sakana AI協定やエージェント攻撃の実態",
     "ts": 1798156800000,
     "url": "https://labmemo.com/ai-news-roundup-2026-12-25/"
-  },
-  {
-    "source": "Communeify",
-    "summary": "ChatGPTとCodexへのサウンド生成統合やTencentのHy4.1 flash公開などを伝えた日報。",
-    "title": "AIデイリー｜OpenAIがChatGPT/Codexにサウンド生成を統合、Tencent「Hy4.1 flash」公開、Vercelがエージェント向け3Dレンダラ「vgpu」発表 | Communeify",
-    "ts": 1798156800000,
-    "url": "https://www.communeify.com/ja/blog/ai-daily-2026-12-25/"
-  },
-  {
-    "source": "SiliconANGLE",
-    "summary": "年末の新モデル発表が続く中、開発企業がAIの制御への懸念を強めていると報じた。",
-    "title": "Amid year-end AI blitz, model makers increasingly worry their creations are out of control",
-    "ts": 1798070400000,
-    "url": "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/"
   }
 ]
