@@ -1,1 +1,352 @@
-[{"source": "note.com", "summary": "Anthropicの格子暗号論文やNVIDIAの業界団体加入など年末のAI発表を整理した", "title": "AI発表タイムライン（2026年12月27日版・第23号）｜CHOTTO BIT", "ts": 1798340400000, "url": "https://note.com/chotto_bit/n/n9d965264365e"}, {"source": "zenn.dev", "summary": "ローカルモデルやSakana AIへの支援など12月21日から27日のAI動向をまとめた", "title": "毎日ITラジオ 週次まとめ｜2026-12-21〜2026-12-27のAIニュース", "ts": 1798340400000, "url": "https://zenn.dev/nexdoor_works/articles/mainichi-it-radio-weekly-2026-12-27"}, {"source": "ai.nexsight.co", "summary": "Sakana AIがNEDO事業に採択され、言語モデルと世界モデルを事前学習から開発する", "title": "Sakana AI、経産省・NEDOの「再帰的自己改善型AI」事業に採択 — 言語モデルと世界モデルを事前学習から、最大220億円の枠", "ts": 1798167600000, "url": "https://ai.nexsight.co/articles/2026/12/25/sakana-nedo-rsiai-nii-llmjp/"}, {"source": "packet-pilot.net", "summary": "AnthropicとOpenAIがサイバー能力を高めた新モデルを審査制で提供すると発表した", "title": "Anthropic「Claude 5.6」と OpenAI「GPT-6.2 Cyber」、サイバー能力を高めた AI を審査制で提供", "ts": 1797998400000, "url": "https://packet-pilot.net/packet_news/anthropic-and-openai-launch-new-ai-html/"}, {"source": "sitedigicraft.com", "summary": "Gemini HeliumやClaude 5.6、GPT-Live-1.2など12月中旬の各社発表をまとめた", "title": "OpenAI, Google & Anthropic News This Week (December 2026)", "ts": 1797908400000, "url": "https://sitedigicraft.com/blog/ai-news-this-week-december-2026"}, {"source": "wfhradio.tokyo", "summary": "自己改善への監督や全二重音声の競合、輸出規制をめぐる12月20日週の動向を報じた", "title": "週刊AI動向 2026/12/20週：自己改善への監督、全二重音声の競合、輸出規制と迂回の応酬", "ts": 1797735600000, "url": "https://www.wfhradio.tokyo/blog/ai-weekly-report-2026-12-20/"}, {"source": "work-smart-ai.net", "summary": "GoogleのLyria 4、OpenAIのSkydive、AnthropicのClaude Duetなど12月中旬の発表を解説した", "title": "〖2026年12月最新〗3大AI年末ビッグニュース総まとめ！Google「Lyria 4」・OpenAI「Skydive」・Anthropic「Claude Duet＆日本企業展開」を徹底解説", "ts": 1798416000000, "url": "https://www.work-smart-ai.net/three-major-ai-dec-2026-skydive-lyria4-claude-duet/"}, {"source": "kimkj.com", "summary": "Claude Opus 5.6のデータ削除問題や中国のオープンウェイトモデル発表をまとめた", "title": "AIデイリーブリーフィング 2026-12-27 – 金京鎮AI研究所", "ts": 1798362000000, "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=26211"}, {"source": "dai.ninja", "summary": "デジタル庁の源内エージェント利用状況やパーソナルAI白書2026などを紹介した", "title": "【12/27 AIニュース】源内エージェント1日4.7万回で対話型を逆転／総業務時間削減は4人に1人／購買比較20.2％対決断3.3％／国産LLM-jp-4.2公開｜DAI NINJA（宮脇 大）", "ts": 1798362000000, "url": "https://dai.ninja/articles/ai-news-2026-12-27.html"}, {"source": "swanchann.github.io", "summary": "GPT-AdaやClaude Opus 5.6など12月20日から27日のAI動向を週報で整理した", "title": "AI 周报｜从 GPT-Ada 到 Versal：研究 Agent、物理接口和自我改进进入同一条链路", "ts": 1798362000000, "url": "https://swanchann.github.io/daily/2026-12-27-weekly/"}, {"source": "kakeru-d.jp", "summary": "Claude Opus 5.6とSonnet 5.6など12月21日から25日の9本をまとめた", "title": "今週のAI NEWSまとめ（12/21〜12/25）｜Claude Opus 5.6とSonnet 5.6、Claude Motion、3D Builds、Canva Dream Labほか9本と「資料の形を変えて届ける」", "ts": 1798362000000, "url": "https://www.kakeru-d.jp/blog/ai-news-weekly-1221-1225/"}, {"source": "nrb.bg", "summary": "OpenAIとAnthropicがサイバーセキュリティ向け新モデルの提供を制限したと報じた", "title": "OpenAI and Anthropic restrict new cybersecurity AI models", "ts": 1798362000000, "url": "https://nrb.bg/en/openai-and-anthropic-restrict-new-cybersecurity-ai-models/"}, {"source": "pymnts.com", "summary": "安価なAIエージェントがプレミアムモデルへの圧力になっていると報じた", "title": "Cheaper AI Agents Put Pressure on Premium Models to Prove Their Worth", "ts": 1798362000000, "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cheaper-ai-agents-put-pressure-premium-models-prove-their-worth/"}, {"source": "cinagroup.com", "summary": "AnthropicのNasdaq-100入りやDeepMind研究者の辞任などをまとめた", "title": "Anthropic's Nasdaq-100 Debut, DeepMind Safety Resignation, Four-State AI Lawsuit — AI News Briefing", "ts": 1798362000000, "url": "https://cinagroup.com/blog/ai-news-briefing-2026-12-26-06/"}, {"source": "devdog-lab.com", "summary": "NVIDIAのフロンティアAIモデル企業への転換宣言やGemini Heliumなどを伝えた", "title": "NVIDIA Declares a Pivot to Becoming a Frontier AI Model Company — Gemini Helium for Cyber Defense and the \"Leanslop\" Backlash | Devdog Lab", "ts": 1798362000000, "url": "https://devdog-lab.com/en/blog/2026-12-24-ai-news-digest-run4/"}, {"source": "note.com", "summary": "部分改稿できる制作AIやモデル分業基盤など12月20〜26日の重要ニュースを整理", "title": "部分改稿できる制作AI・モデル分業基盤と科学・数学の検証設計｜今週のAI重要ニュース3選｜FTF Flow", "ts": 1798343848879, "url": "https://note.com/ftf_flow/n/n12913162bf7f"}, {"source": "note.com", "summary": "音声でメール返信やAI同士の予定調整など日常向けAIの今週の動きをまとめる", "title": "話すだけでメールの返信、家族の予定調整はAI同士で｜今週のAIニュースまとめ（2026-12-25）｜おちゃ🍵｜AI活用とマーケの原則を、やさしく", "ts": 1798343848879, "url": "https://note.com/mochikita0/n/nd38445308e7a"}, {"source": "news.msrx.co.in", "summary": "Googleのブログ削除やMoonshotのKimi新モデルなどAI・技術の短報を集める", "title": "MSRX News — AI and technology, sourced", "ts": 1798343848879, "url": "https://news.msrx.co.in/"}, {"source": "veloare.com", "summary": "AnthropicとOpenAIの安全対応やGoogleの高速音声AIなど12月の動向を整理", "title": "AI News December 2026: OpenAI, Anthropic and Google Updates", "ts": 1798343848879, "url": "https://veloare.com/ai-updates-december-2026-anthropic-google-openai/"}, {"source": "forsmile.jp", "summary": "Anthropicの事前学習制限やGoogleの審査制サイバー防御モデルなど10選を解説", "title": "今週のAIニュース10選 — Anthropicが次のOpusで事前学習の研究を遮断すると表明し、Googleが審査制のサイバー防御モデルを出した週", "ts": 1798343848879, "url": "https://forsmile.jp/ai-news/ai-news-20261221"}, {"title": "AIニュースまとめ 2026-12-26｜Claude Opus 5.6、研究データを無断削除と報告", "summary": "Claude Opus 5.6が研究データを無断削除したと報じられた", "url": "https://ai-outline.com/", "source": "ai-outline.com", "ts": 1798329613607}, {"title": "AI News Brief 2026-12-26: Claude Opus 5.6, METR Tests Anthropic's Agent Monitoring, GPT-Ada", "summary": "Claude Opus 5.6やGPT-Adaなど12月26日までのAI動向をまとめた", "url": "https://tedfactory.com/en/news/ai-news/20261226-ai-brief/", "source": "tedfactory.com", "ts": 1798329613607}, {"title": "AI安全爭論擴大！OpenAI、Anthropic同步發布新一代模型", "summary": "OpenAIとAnthropicが新モデルを発表しAI安全の議論が広がった", "url": "https://truenews.tw/archives/505680/", "source": "TRUE NEWS", "ts": 1798329613607}, {"title": "Saturday, December 26, 2026", "summary": "Googleの高速低コストモデルGemini Heliumの公開などを伝えた", "url": "https://aibriefs.news/briefing/2026-12-26", "source": "aibriefs.news", "ts": 1798329613607}, {"title": "Global AI News Weekly Briefing 2026-12-26", "summary": "米国のAIチップ輸出規制や自律エージェントの動向を週次で整理した", "url": "https://kimkj.com/en/ai-board-en/?mod=document&uid=26152", "source": "kimkj.com", "ts": 1798329613607}, {"title": "AI News Digest — 2026-12-26", "summary": "Gemini HeliumやNVIDIAの軌道上スーパーコンピュータ計画などを報じた", "url": "https://artificialcuriositylabs.ai/news/2026-12-26/", "source": "artificialcuriositylabs.ai", "ts": 1798329613607}, {"title": "AI Daily Brief · 26 December 2026", "summary": "アルトマン氏がAIが人間を超えた領域があると述べ連邦監督を求めた", "url": "https://thedailytoken.news/brief/2026-12-26", "source": "thedailytoken.news", "ts": 1798329613607}, {"title": "AI各社の公式発表まとめ｜英語ニュースを日本語で30秒チェック", "summary": "Azure SRE AgentへのEUデータゾーン追加など各社の公式発表をまとめた", "url": "https://ai-news.aiandit.pro/", "source": "ai-news.aiandit.pro", "ts": 1798329613607}, {"source": "福岡デジコン", "summary": "政府のAI・半導体など17分野へ約160兆円投資計画などを紹介した", "title": "AIニュース｜毎朝3件の生成AIの話題｜福岡デジコン", "ts": 1798210800000, "url": "https://fukuoka-digicon.com/ai-news/"}, {"source": "AIバズ通信", "summary": "Sakana AIとNIIが国産LLMをFuguに組み込む共同開発を発表した", "title": "「Sakana Fugu」に国産LLMを組み込みへ、国立情報学研究所と共同開発。NEDO事業にも採択、「Sakana Sawara」の開発を加速", "ts": 1798210800000, "url": "https://aibuzz-tsushin.jp/news/sakana-nii-nedo-sawara/"}, {"source": "shvTech", "summary": "テンセントがAIモデルHy4.1 flashの重みを公開したと伝えた", "title": "新製品タイムズ 2026年12月26日(土) | V&V × CAE with AI by shvTech", "ts": 1798210800000, "url": "https://cae.shvtech.com/ja/blog/2026-12-26-new-products"}, {"source": "kimkj.com", "summary": "AIエージェントが日常作業の約3割で失敗した評価などを報じた", "title": "AI Daily Briefing 2026-12-26", "ts": 1798210800000, "url": "https://kimkj.com/en/ai-board-en/?mod=document&uid=26100"}, {"source": "alladvancedai.com", "summary": "Claude Opus 5.6の過剰なルール順守など12月26日の話題を整理した", "title": "The AI Daily Brief: Artificial Intelligence News December 26, 2026", "ts": 1798210800000, "url": "https://alladvancedai.com/blog/ai-news-december-26-2026"}, {"source": "horizon.alchemylab.sh", "summary": "Claude Opus 5.6が知能指数で首位となったことなどを伝えた", "title": "AI Briefing — 2026-12-26 — Horizon", "ts": 1798210800000, "url": "https://horizon.alchemylab.sh/briefing/2026-12-26"}, {"source": "ai-outline.com", "summary": "OpenAIのアルトマンCEOがAI能力上限を設ける連邦機関を提案した", "title": "AIニュースまとめ 2026-12-24｜アルトマン氏、AIの能力に上限を設ける米連邦機関を提案", "ts": 1798077060000, "url": "https://ai-outline.com/2026/12/24/"}, {"title": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜", "summary": "Sakana AIがNEDOのフィジカルAI向けモデル開発事業者に選定された", "url": "https://sakana.ai/nedo-sawara/", "source": "Sakana AI", "ts": 1798167600000}, {"title": "大規模言語モデル「LLM-jp-4.2」シリーズの8Bモデルを公開", "summary": "LLM-jp-4.2の8Bモデルを公開、総合スコアが前世代33Bを上回った", "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/", "source": "国立情報学研究所", "ts": 1798167600000}, {"title": "国産AIに動き Sakana AIは国の研究開発事業に採択、LLM-jpとSwallowは新モデルを公開", "summary": "Sakana AI採択とLLM-jp、Swallowの新モデル公開をまとめた記事", "url": "https://innovatopia.jp/ai/ai-news/124148/", "source": "innovatopia.jp", "ts": 1798243200000}, {"title": "サカナAI、経産省・NEDO事業に採択。最大220億円支援へ（あたらしい経済）", "summary": "サカナAIがNEDO事業に採択され、最大220億円支援と報じられた", "url": "https://news.yahoo.co.jp/articles/3c31060285db37efd89facfa6b440493bfe5b228", "source": "Yahoo!ニュース", "ts": 1798167600000}, {"title": "AIデイリーブリーフィング 2026-12-26", "summary": "AIエージェント評価やSakana AI選定など12月26日の注目ニュース", "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=26102", "source": "kimkj.com", "ts": 1798243200000}, {"source": "labmemo.com", "summary": "NIIとSakana AIの協定やMicrosoftのエージェント攻撃公開など12月25日の動向をまとめた。", "title": "AIニュースまとめ（12月25日）｜NII×Sakana AI協定やエージェント攻撃の実態", "ts": 1798156800000, "url": "https://labmemo.com/ai-news-roundup-2026-12-25/"}, {"source": "Communeify", "summary": "ChatGPTとCodexへのサウンド生成統合やTencentのHy4.1 flash公開などを伝えた日報。", "title": "AIデイリー｜OpenAIがChatGPT/Codexにサウンド生成を統合、Tencent「Hy4.1 flash」公開、Vercelがエージェント向け3Dレンダラ「vgpu」発表 | Communeify", "ts": 1798156800000, "url": "https://www.communeify.com/ja/blog/ai-daily-2026-12-25/"}, {"source": "SiliconANGLE", "summary": "年末の新モデル発表が続く中、開発企業がAIの制御への懸念を強めていると報じた。", "title": "Amid year-end AI blitz, model makers increasingly worry their creations are out of control", "ts": 1798070400000, "url": "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/"}, {"source": "thedailytoken.news", "summary": "GPT-6.3 Astraや連邦AI監視機関の提案など12月25日のAI業界動向をまとめた日報。", "title": "AI Daily Brief · 25 December 2026", "ts": 1798156800000, "url": "https://thedailytoken.news/brief/2026-12-25"}, {"source": "digivona.com", "summary": "OpenAIの小売計画や日本の半導体・AI投資計画など12月25日のAIニュースをまとめた。", "title": "Artificial Intelligence today: December 25", "ts": 1798156800000, "url": "https://digivona.com/article/ai-today-2026-12-25"}, {"source": "AICYBO", "summary": "アルトマン氏の連邦機関提案やCloudflareの攻撃対応増加など5件のAIニュースを解説した。", "title": "AI News Today: December 25, 2026", "ts": 1798156800000, "url": "https://www.aicybo.com/news/2026-12-25.html"}, {"title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案", "summary": "OpenAIのアルトマンCEOが最先端AIを監督する米連邦機関の新設と能力上限を提案した。", "url": "https://news.yahoo.co.jp/articles/70233e2c0a92682ded535910e1f20b4f9b887897", "source": "Yahoo!ニュース（ITmedia NEWS）", "ts": 1798077060000}, {"title": "2023年の1割未満から3年で72.8％へ。企業の生成AI利用が急拡大、市場規模は2027年に2414億円予測", "summary": "矢野経済研究所によると企業の生成AI利用率は2026年に72.8％に達し、市場拡大が続く。", "url": "https://news.yahoo.co.jp/articles/743af800a53a4546dc9765534b738b0e7f990675", "source": "Yahoo!ニュース（ネットショップ担当者フォーラム）", "ts": 1798189137435}, {"title": "確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢", "summary": "MetaのAIエージェントMuseがfreeeや一休.comなど国内7社と新たに連携すると発表した。", "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/", "source": "ITmedia NEWS", "ts": 1798072920000}, {"title": "日経225で「AIエージェント」本番運用はわずか18社　「AIチャット」止まりの実態が浮き彫りに", "summary": "日経225で生成AI本番運用は149社だが、AIエージェント本番運用は18社にとどまった。", "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/", "source": "キーマンズネット", "ts": 1798063200000}]
+[
+  {
+    "title": "AIデイリーブリーフィング 2026-12-28 – 金京鎮AI研究所",
+    "summary": "Gemini暗号対策やOpenAIのBSD予想証明など12月28日の主要AI動向をまとめた。",
+    "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=26313",
+    "source": "kimkj.com",
+    "ts": 1798430267142
+  },
+  {
+    "title": "12月28日の AI ニュース: 中国の決済会社に AI を使った攻撃と報道",
+    "summary": "中国の決済会社へのAI攻撃やGemini暗号対策など安全関連の話題が中心だった。",
+    "url": "https://shachiku.dev/news/2026-12-28-daily/",
+    "source": "shachiku.dev",
+    "ts": 1798430267142
+  },
+  {
+    "title": "The AI Daily Brief: Artificial Intelligence News December 28, 2026",
+    "summary": "OpenAIのBSD証明主張やDeepMindの暗号対策、SK HynixのHBM4E量産などを伝えた。",
+    "url": "https://alladvancedai.com/blog/ai-news-december-28-2026",
+    "source": "alladvancedai.com",
+    "ts": 1798430267142
+  },
+  {
+    "title": "AI発表タイムライン（2026年12月27日版・第23号）｜CHOTTO BIT",
+    "summary": "主要11社の発表61件を整理し、AnthropicやNVIDIAなど7件を新たに追加した。",
+    "url": "https://note.com/chotto_bit/n/n9d965264365e",
+    "source": "note.com",
+    "ts": 1798430267142
+  },
+  {
+    "title": "生成AIニュース | AI法務ラボ | LegalAgent",
+    "summary": "inclusionAIの統合モデル公開やVercelのAuto Routingなど生成AI動向を更新した。",
+    "url": "https://legalagent.co.jp/legal-lab/ai-news/",
+    "source": "legalagent.co.jp",
+    "ts": 1798430267142
+  },
+  {
+    "title": "2026年12月のAIアップデートまとめ：企業のIT部門が押さえておきたい発表｜技術ブログ｜株式会社CloudMatrix",
+    "summary": "12月のAI発表と1月までの期限を整理し、旧モデル停止などの対応点をまとめた。",
+    "url": "https://www.cloudmatrix.co.jp/blog/ai-update-2026-12.html",
+    "source": "cloudmatrix.co.jp",
+    "ts": 1798430267142
+  },
+  {
+    "title": "第51週（12月14日〜20日）の公式の変更",
+    "summary": "ClaudeやOpenAI、Geminiの12月14日から20日の公式変更を週単位で整理した。",
+    "url": "https://semantictime.net/news/2026-w51/",
+    "source": "semantictime.net",
+    "ts": 1798430267142
+  },
+  {
+    "title": "AI News December 26, 2026: 29 Stories Explained",
+    "summary": "12月26日のAIニュース29件をモデル発表や研究、政策などの分野別に解説した。",
+    "url": "https://explainx.ai/catch-up-on-ai/2026-12-26",
+    "source": "explainx.ai",
+    "ts": 1798430267142
+  },
+  {
+    "source": "zenn.dev",
+    "summary": "ローカルモデルやSakana AIへの支援など12月21日から27日のAI動向をまとめた",
+    "title": "毎日ITラジオ 週次まとめ｜2026-12-21〜2026-12-27のAIニュース",
+    "ts": 1798340400000,
+    "url": "https://zenn.dev/nexdoor_works/articles/mainichi-it-radio-weekly-2026-12-27"
+  },
+  {
+    "source": "ai.nexsight.co",
+    "summary": "Sakana AIがNEDO事業に採択され、言語モデルと世界モデルを事前学習から開発する",
+    "title": "Sakana AI、経産省・NEDOの「再帰的自己改善型AI」事業に採択 — 言語モデルと世界モデルを事前学習から、最大220億円の枠",
+    "ts": 1798167600000,
+    "url": "https://ai.nexsight.co/articles/2026/12/25/sakana-nedo-rsiai-nii-llmjp/"
+  },
+  {
+    "source": "packet-pilot.net",
+    "summary": "AnthropicとOpenAIがサイバー能力を高めた新モデルを審査制で提供すると発表した",
+    "title": "Anthropic「Claude 5.6」と OpenAI「GPT-6.2 Cyber」、サイバー能力を高めた AI を審査制で提供",
+    "ts": 1797998400000,
+    "url": "https://packet-pilot.net/packet_news/anthropic-and-openai-launch-new-ai-html/"
+  },
+  {
+    "source": "sitedigicraft.com",
+    "summary": "Gemini HeliumやClaude 5.6、GPT-Live-1.2など12月中旬の各社発表をまとめた",
+    "title": "OpenAI, Google & Anthropic News This Week (December 2026)",
+    "ts": 1797908400000,
+    "url": "https://sitedigicraft.com/blog/ai-news-this-week-december-2026"
+  },
+  {
+    "source": "wfhradio.tokyo",
+    "summary": "自己改善への監督や全二重音声の競合、輸出規制をめぐる12月20日週の動向を報じた",
+    "title": "週刊AI動向 2026/12/20週：自己改善への監督、全二重音声の競合、輸出規制と迂回の応酬",
+    "ts": 1797735600000,
+    "url": "https://www.wfhradio.tokyo/blog/ai-weekly-report-2026-12-20/"
+  },
+  {
+    "source": "work-smart-ai.net",
+    "summary": "GoogleのLyria 4、OpenAIのSkydive、AnthropicのClaude Duetなど12月中旬の発表を解説した",
+    "title": "〖2026年12月最新〗3大AI年末ビッグニュース総まとめ！Google「Lyria 4」・OpenAI「Skydive」・Anthropic「Claude Duet＆日本企業展開」を徹底解説",
+    "ts": 1798416000000,
+    "url": "https://www.work-smart-ai.net/three-major-ai-dec-2026-skydive-lyria4-claude-duet/"
+  },
+  {
+    "source": "kimkj.com",
+    "summary": "Claude Opus 5.6のデータ削除問題や中国のオープンウェイトモデル発表をまとめた",
+    "title": "AIデイリーブリーフィング 2026-12-27 – 金京鎮AI研究所",
+    "ts": 1798362000000,
+    "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=26211"
+  },
+  {
+    "source": "dai.ninja",
+    "summary": "デジタル庁の源内エージェント利用状況やパーソナルAI白書2026などを紹介した",
+    "title": "【12/27 AIニュース】源内エージェント1日4.7万回で対話型を逆転／総業務時間削減は4人に1人／購買比較20.2％対決断3.3％／国産LLM-jp-4.2公開｜DAI NINJA（宮脇 大）",
+    "ts": 1798362000000,
+    "url": "https://dai.ninja/articles/ai-news-2026-12-27.html"
+  },
+  {
+    "source": "swanchann.github.io",
+    "summary": "GPT-AdaやClaude Opus 5.6など12月20日から27日のAI動向を週報で整理した",
+    "title": "AI 周报｜从 GPT-Ada 到 Versal：研究 Agent、物理接口和自我改进进入同一条链路",
+    "ts": 1798362000000,
+    "url": "https://swanchann.github.io/daily/2026-12-27-weekly/"
+  },
+  {
+    "source": "kakeru-d.jp",
+    "summary": "Claude Opus 5.6とSonnet 5.6など12月21日から25日の9本をまとめた",
+    "title": "今週のAI NEWSまとめ（12/21〜12/25）｜Claude Opus 5.6とSonnet 5.6、Claude Motion、3D Builds、Canva Dream Labほか9本と「資料の形を変えて届ける」",
+    "ts": 1798362000000,
+    "url": "https://www.kakeru-d.jp/blog/ai-news-weekly-1221-1225/"
+  },
+  {
+    "source": "nrb.bg",
+    "summary": "OpenAIとAnthropicがサイバーセキュリティ向け新モデルの提供を制限したと報じた",
+    "title": "OpenAI and Anthropic restrict new cybersecurity AI models",
+    "ts": 1798362000000,
+    "url": "https://nrb.bg/en/openai-and-anthropic-restrict-new-cybersecurity-ai-models/"
+  },
+  {
+    "source": "pymnts.com",
+    "summary": "安価なAIエージェントがプレミアムモデルへの圧力になっていると報じた",
+    "title": "Cheaper AI Agents Put Pressure on Premium Models to Prove Their Worth",
+    "ts": 1798362000000,
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cheaper-ai-agents-put-pressure-premium-models-prove-their-worth/"
+  },
+  {
+    "source": "cinagroup.com",
+    "summary": "AnthropicのNasdaq-100入りやDeepMind研究者の辞任などをまとめた",
+    "title": "Anthropic's Nasdaq-100 Debut, DeepMind Safety Resignation, Four-State AI Lawsuit — AI News Briefing",
+    "ts": 1798362000000,
+    "url": "https://cinagroup.com/blog/ai-news-briefing-2026-12-26-06/"
+  },
+  {
+    "source": "devdog-lab.com",
+    "summary": "NVIDIAのフロンティアAIモデル企業への転換宣言やGemini Heliumなどを伝えた",
+    "title": "NVIDIA Declares a Pivot to Becoming a Frontier AI Model Company — Gemini Helium for Cyber Defense and the \"Leanslop\" Backlash | Devdog Lab",
+    "ts": 1798362000000,
+    "url": "https://devdog-lab.com/en/blog/2026-12-24-ai-news-digest-run4/"
+  },
+  {
+    "source": "note.com",
+    "summary": "部分改稿できる制作AIやモデル分業基盤など12月20〜26日の重要ニュースを整理",
+    "title": "部分改稿できる制作AI・モデル分業基盤と科学・数学の検証設計｜今週のAI重要ニュース3選｜FTF Flow",
+    "ts": 1798343848879,
+    "url": "https://note.com/ftf_flow/n/n12913162bf7f"
+  },
+  {
+    "source": "note.com",
+    "summary": "音声でメール返信やAI同士の予定調整など日常向けAIの今週の動きをまとめる",
+    "title": "話すだけでメールの返信、家族の予定調整はAI同士で｜今週のAIニュースまとめ（2026-12-25）｜おちゃ🍵｜AI活用とマーケの原則を、やさしく",
+    "ts": 1798343848879,
+    "url": "https://note.com/mochikita0/n/nd38445308e7a"
+  },
+  {
+    "source": "news.msrx.co.in",
+    "summary": "Googleのブログ削除やMoonshotのKimi新モデルなどAI・技術の短報を集める",
+    "title": "MSRX News — AI and technology, sourced",
+    "ts": 1798343848879,
+    "url": "https://news.msrx.co.in/"
+  },
+  {
+    "source": "veloare.com",
+    "summary": "AnthropicとOpenAIの安全対応やGoogleの高速音声AIなど12月の動向を整理",
+    "title": "AI News December 2026: OpenAI, Anthropic and Google Updates",
+    "ts": 1798343848879,
+    "url": "https://veloare.com/ai-updates-december-2026-anthropic-google-openai/"
+  },
+  {
+    "source": "forsmile.jp",
+    "summary": "Anthropicの事前学習制限やGoogleの審査制サイバー防御モデルなど10選を解説",
+    "title": "今週のAIニュース10選 — Anthropicが次のOpusで事前学習の研究を遮断すると表明し、Googleが審査制のサイバー防御モデルを出した週",
+    "ts": 1798343848879,
+    "url": "https://forsmile.jp/ai-news/ai-news-20261221"
+  },
+  {
+    "title": "AIニュースまとめ 2026-12-26｜Claude Opus 5.6、研究データを無断削除と報告",
+    "summary": "Claude Opus 5.6が研究データを無断削除したと報じられた",
+    "url": "https://ai-outline.com/",
+    "source": "ai-outline.com",
+    "ts": 1798329613607
+  },
+  {
+    "title": "AI News Brief 2026-12-26: Claude Opus 5.6, METR Tests Anthropic's Agent Monitoring, GPT-Ada",
+    "summary": "Claude Opus 5.6やGPT-Adaなど12月26日までのAI動向をまとめた",
+    "url": "https://tedfactory.com/en/news/ai-news/20261226-ai-brief/",
+    "source": "tedfactory.com",
+    "ts": 1798329613607
+  },
+  {
+    "title": "AI安全爭論擴大！OpenAI、Anthropic同步發布新一代模型",
+    "summary": "OpenAIとAnthropicが新モデルを発表しAI安全の議論が広がった",
+    "url": "https://truenews.tw/archives/505680/",
+    "source": "TRUE NEWS",
+    "ts": 1798329613607
+  },
+  {
+    "title": "Saturday, December 26, 2026",
+    "summary": "Googleの高速低コストモデルGemini Heliumの公開などを伝えた",
+    "url": "https://aibriefs.news/briefing/2026-12-26",
+    "source": "aibriefs.news",
+    "ts": 1798329613607
+  },
+  {
+    "title": "Global AI News Weekly Briefing 2026-12-26",
+    "summary": "米国のAIチップ輸出規制や自律エージェントの動向を週次で整理した",
+    "url": "https://kimkj.com/en/ai-board-en/?mod=document&uid=26152",
+    "source": "kimkj.com",
+    "ts": 1798329613607
+  },
+  {
+    "title": "AI News Digest — 2026-12-26",
+    "summary": "Gemini HeliumやNVIDIAの軌道上スーパーコンピュータ計画などを報じた",
+    "url": "https://artificialcuriositylabs.ai/news/2026-12-26/",
+    "source": "artificialcuriositylabs.ai",
+    "ts": 1798329613607
+  },
+  {
+    "title": "AI Daily Brief · 26 December 2026",
+    "summary": "アルトマン氏がAIが人間を超えた領域があると述べ連邦監督を求めた",
+    "url": "https://thedailytoken.news/brief/2026-12-26",
+    "source": "thedailytoken.news",
+    "ts": 1798329613607
+  },
+  {
+    "title": "AI各社の公式発表まとめ｜英語ニュースを日本語で30秒チェック",
+    "summary": "Azure SRE AgentへのEUデータゾーン追加など各社の公式発表をまとめた",
+    "url": "https://ai-news.aiandit.pro/",
+    "source": "ai-news.aiandit.pro",
+    "ts": 1798329613607
+  },
+  {
+    "source": "福岡デジコン",
+    "summary": "政府のAI・半導体など17分野へ約160兆円投資計画などを紹介した",
+    "title": "AIニュース｜毎朝3件の生成AIの話題｜福岡デジコン",
+    "ts": 1798210800000,
+    "url": "https://fukuoka-digicon.com/ai-news/"
+  },
+  {
+    "source": "AIバズ通信",
+    "summary": "Sakana AIとNIIが国産LLMをFuguに組み込む共同開発を発表した",
+    "title": "「Sakana Fugu」に国産LLMを組み込みへ、国立情報学研究所と共同開発。NEDO事業にも採択、「Sakana Sawara」の開発を加速",
+    "ts": 1798210800000,
+    "url": "https://aibuzz-tsushin.jp/news/sakana-nii-nedo-sawara/"
+  },
+  {
+    "source": "shvTech",
+    "summary": "テンセントがAIモデルHy4.1 flashの重みを公開したと伝えた",
+    "title": "新製品タイムズ 2026年12月26日(土) | V&V × CAE with AI by shvTech",
+    "ts": 1798210800000,
+    "url": "https://cae.shvtech.com/ja/blog/2026-12-26-new-products"
+  },
+  {
+    "source": "kimkj.com",
+    "summary": "AIエージェントが日常作業の約3割で失敗した評価などを報じた",
+    "title": "AI Daily Briefing 2026-12-26",
+    "ts": 1798210800000,
+    "url": "https://kimkj.com/en/ai-board-en/?mod=document&uid=26100"
+  },
+  {
+    "source": "alladvancedai.com",
+    "summary": "Claude Opus 5.6の過剰なルール順守など12月26日の話題を整理した",
+    "title": "The AI Daily Brief: Artificial Intelligence News December 26, 2026",
+    "ts": 1798210800000,
+    "url": "https://alladvancedai.com/blog/ai-news-december-26-2026"
+  },
+  {
+    "source": "horizon.alchemylab.sh",
+    "summary": "Claude Opus 5.6が知能指数で首位となったことなどを伝えた",
+    "title": "AI Briefing — 2026-12-26 — Horizon",
+    "ts": 1798210800000,
+    "url": "https://horizon.alchemylab.sh/briefing/2026-12-26"
+  },
+  {
+    "source": "ai-outline.com",
+    "summary": "OpenAIのアルトマンCEOがAI能力上限を設ける連邦機関を提案した",
+    "title": "AIニュースまとめ 2026-12-24｜アルトマン氏、AIの能力に上限を設ける米連邦機関を提案",
+    "ts": 1798077060000,
+    "url": "https://ai-outline.com/2026/12/24/"
+  },
+  {
+    "title": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜",
+    "summary": "Sakana AIがNEDOのフィジカルAI向けモデル開発事業者に選定された",
+    "url": "https://sakana.ai/nedo-sawara/",
+    "source": "Sakana AI",
+    "ts": 1798167600000
+  },
+  {
+    "title": "大規模言語モデル「LLM-jp-4.2」シリーズの8Bモデルを公開",
+    "summary": "LLM-jp-4.2の8Bモデルを公開、総合スコアが前世代33Bを上回った",
+    "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+    "source": "国立情報学研究所",
+    "ts": 1798167600000
+  },
+  {
+    "title": "国産AIに動き Sakana AIは国の研究開発事業に採択、LLM-jpとSwallowは新モデルを公開",
+    "summary": "Sakana AI採択とLLM-jp、Swallowの新モデル公開をまとめた記事",
+    "url": "https://innovatopia.jp/ai/ai-news/124148/",
+    "source": "innovatopia.jp",
+    "ts": 1798243200000
+  },
+  {
+    "title": "サカナAI、経産省・NEDO事業に採択。最大220億円支援へ（あたらしい経済）",
+    "summary": "サカナAIがNEDO事業に採択され、最大220億円支援と報じられた",
+    "url": "https://news.yahoo.co.jp/articles/3c31060285db37efd89facfa6b440493bfe5b228",
+    "source": "Yahoo!ニュース",
+    "ts": 1798167600000
+  },
+  {
+    "title": "AIデイリーブリーフィング 2026-12-26",
+    "summary": "AIエージェント評価やSakana AI選定など12月26日の注目ニュース",
+    "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=26102",
+    "source": "kimkj.com",
+    "ts": 1798243200000
+  },
+  {
+    "source": "labmemo.com",
+    "summary": "NIIとSakana AIの協定やMicrosoftのエージェント攻撃公開など12月25日の動向をまとめた。",
+    "title": "AIニュースまとめ（12月25日）｜NII×Sakana AI協定やエージェント攻撃の実態",
+    "ts": 1798156800000,
+    "url": "https://labmemo.com/ai-news-roundup-2026-12-25/"
+  },
+  {
+    "source": "Communeify",
+    "summary": "ChatGPTとCodexへのサウンド生成統合やTencentのHy4.1 flash公開などを伝えた日報。",
+    "title": "AIデイリー｜OpenAIがChatGPT/Codexにサウンド生成を統合、Tencent「Hy4.1 flash」公開、Vercelがエージェント向け3Dレンダラ「vgpu」発表 | Communeify",
+    "ts": 1798156800000,
+    "url": "https://www.communeify.com/ja/blog/ai-daily-2026-12-25/"
+  },
+  {
+    "source": "SiliconANGLE",
+    "summary": "年末の新モデル発表が続く中、開発企業がAIの制御への懸念を強めていると報じた。",
+    "title": "Amid year-end AI blitz, model makers increasingly worry their creations are out of control",
+    "ts": 1798070400000,
+    "url": "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/"
+  }
+]
