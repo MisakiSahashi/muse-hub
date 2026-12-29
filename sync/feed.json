@@ -1,5 +1,54 @@
 [
   {
+    "title": "Google、「Gemini」の暗号解読への利用を制限　最新モデルに専用の安全対策",
+    "summary": "Google DeepMindがGemini最新モデルに暗号解読を防ぐ安全対策を導入した",
+    "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+    "source": "ITmedia NEWS",
+    "ts": 1798412280000
+  },
+  {
+    "title": "同時双方向音声対話モデル「LLM-jp-Live」の公開 ～日本語大規模言語モデルを起点とした学習により 質問応答能力を大幅に向上～",
+    "summary": "国立情報学研究所が相づちや割り込みに対応できる日本語音声対話モデルを公開",
+    "url": "https://www.nii.ac.jp/news/release/2026/1225-2.html",
+    "source": "国立情報学研究所",
+    "ts": 1798502318435
+  },
+  {
+    "title": "Japan’s draft budget more than doubles funding for national robot AI model to ¥857.7 billion",
+    "summary": "政府の2027年度予算案でロボット用国産AIモデル開発費が8577億円に増額された",
+    "url": "https://aicommission.org/2026/12/japans-draft-budget-more-than-doubles-funding-for-national-robot-ai-model-to-%c2%a5857-7-billion/",
+    "source": "AI Commission",
+    "ts": 1798502318435
+  },
+  {
+    "title": "中国、ＡＩ法案審議入り　産業発展と安全管理両立",
+    "summary": "中国の全人代常務委員会で人工知能法案が審議入りし、発展と安全管理の両立を図る",
+    "url": "https://www.chunichi.co.jp/article/1359419",
+    "source": "中日新聞Web",
+    "ts": 1798502318435
+  },
+  {
+    "title": "確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢",
+    "summary": "MetaのパーソナルAI「Muse」がfreeeや一休.comなど国内7社と新たに連携する",
+    "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
+    "source": "ITmedia NEWS",
+    "ts": 1798502318435
+  },
+  {
+    "title": "Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増",
+    "summary": "CloudflareがAIを使ったサイバー攻撃の急増と対応依頼の3000％増を報告した",
+    "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+    "source": "ITmedia NEWS",
+    "ts": 1798071780000
+  },
+  {
+    "title": "AI News December 28, 2026: OpenAI Claims a Full Birch and Swinnerton-Dyer Proof, Trump Lets the AI Chip Law Pass Unsigned, Gemini Gets Cryptanalysis Safeguards, and Claude's Hidden Device Check Is Switched Off",
+    "summary": "OpenAIがBSD予想の証明を主張するなど、12月28日の主要AIニュースをまとめた記事",
+    "url": "https://intelligencejet.com/articles/ai-news/ai-news-december-28-2026-openai-bsd-trump-chip-law-gemini-claude-grok/",
+    "source": "IntelligenceJet",
+    "ts": 1798502318435
+  },
+  {
     "title": "AIデイリーブリーフィング 2026-12-28 – 金京鎮AI研究所",
     "summary": "Geminiの暗号解読防止策やOpenAIの数学予想証明など本日の主要AIニュース5選",
     "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=26313",
@@ -299,54 +348,5 @@
     "title": "AI Briefing — 2026-12-26 — Horizon",
     "ts": 1798210800000,
     "url": "https://horizon.alchemylab.sh/briefing/2026-12-26"
-  },
-  {
-    "source": "ai-outline.com",
-    "summary": "OpenAIのアルトマンCEOがAI能力上限を設ける連邦機関を提案した",
-    "title": "AIニュースまとめ 2026-12-24｜アルトマン氏、AIの能力に上限を設ける米連邦機関を提案",
-    "ts": 1798077060000,
-    "url": "https://ai-outline.com/2026/12/24/"
-  },
-  {
-    "title": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜",
-    "summary": "Sakana AIがNEDOのフィジカルAI向けモデル開発事業者に選定された",
-    "url": "https://sakana.ai/nedo-sawara/",
-    "source": "Sakana AI",
-    "ts": 1798167600000
-  },
-  {
-    "title": "大規模言語モデル「LLM-jp-4.2」シリーズの8Bモデルを公開",
-    "summary": "LLM-jp-4.2の8Bモデルを公開、総合スコアが前世代33Bを上回った",
-    "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
-    "source": "国立情報学研究所",
-    "ts": 1798167600000
-  },
-  {
-    "title": "国産AIに動き Sakana AIは国の研究開発事業に採択、LLM-jpとSwallowは新モデルを公開",
-    "summary": "Sakana AI採択とLLM-jp、Swallowの新モデル公開をまとめた記事",
-    "url": "https://innovatopia.jp/ai/ai-news/124148/",
-    "source": "innovatopia.jp",
-    "ts": 1798243200000
-  },
-  {
-    "title": "サカナAI、経産省・NEDO事業に採択。最大220億円支援へ（あたらしい経済）",
-    "summary": "サカナAIがNEDO事業に採択され、最大220億円支援と報じられた",
-    "url": "https://news.yahoo.co.jp/articles/3c31060285db37efd89facfa6b440493bfe5b228",
-    "source": "Yahoo!ニュース",
-    "ts": 1798167600000
-  },
-  {
-    "title": "AIデイリーブリーフィング 2026-12-26",
-    "summary": "AIエージェント評価やSakana AI選定など12月26日の注目ニュース",
-    "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=26102",
-    "source": "kimkj.com",
-    "ts": 1798243200000
-  },
-  {
-    "source": "labmemo.com",
-    "summary": "NIIとSakana AIの協定やMicrosoftのエージェント攻撃公開など12月25日の動向をまとめた。",
-    "title": "AIニュースまとめ（12月25日）｜NII×Sakana AI協定やエージェント攻撃の実態",
-    "ts": 1798156800000,
-    "url": "https://labmemo.com/ai-news-roundup-2026-12-25/"
   }
 ]
