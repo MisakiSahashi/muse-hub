@@ -1,5 +1,61 @@
 [
   {
+    "title": "AI発表タイムライン（2026年12月29日版・第25号）｜CHOTTO BIT",
+    "summary": "主要12社のAI発表を時系列で整理。Claude 3D BuildsやGoogleの暗号解読ガードなどを追加した。",
+    "url": "https://note.com/chotto_bit/n/nd6961b744fcb",
+    "source": "note.com",
+    "ts": 1798470000000
+  },
+  {
+    "title": "人工知能・経済・国際紛争 デイリーブリーフィング · 2026年12月29日（火）",
+    "summary": "中国の人工知能法草案の初審議や対中AI半導体輸出管理など、12月29日のAI関連動向をまとめた。",
+    "url": "https://kimkj.com/ja/daily-briefing-ja/?mod=document&uid=26461",
+    "source": "kimkj.com",
+    "ts": 1798470000000
+  },
+  {
+    "title": "AI News — Tuesday, December 29, 2026 | AI Briefing",
+    "summary": "SpaceXによるxAI買収報道やAWSのBedrock Managed Agentsプレビューなど当日のAIニュースを集約した。",
+    "url": "https://aibriefing.dev/2026-12-29/",
+    "source": "aibriefing.dev",
+    "ts": 1798470000000
+  },
+  {
+    "title": "Artificial Intelligence: Briefed coverage",
+    "summary": "AnthropicのClaude端末検査削除や英FCAのAIエージェントへの銀行情報提供警告などを報じた。",
+    "url": "https://briefedmedia.com/topics/artificial-intelligence",
+    "source": "briefedmedia.com",
+    "ts": 1798470000000
+  },
+  {
+    "title": "AI News — Monday, December 28, 2026 | AI Briefing",
+    "summary": "Grok 4.8のベンチマークやGeminiの暗号解読ガード、Mistralの侵害開示など12月28日の動向をまとめた。",
+    "url": "https://aibriefing.dev/2026-12-28/",
+    "source": "aibriefing.dev",
+    "ts": 1798383600000
+  },
+  {
+    "title": "AI News December 28, 2026: 24 Stories Explained",
+    "summary": "Codex CloudのiPhoneアプリプレビュー追加など、12月28日のAIニュース24件を分野別に解説した。",
+    "url": "https://explainx.ai/catch-up-on-ai/2026-12-28",
+    "source": "explainx.ai",
+    "ts": 1798383600000
+  },
+  {
+    "title": "Google・OpenAI・Metaの新モデルが示す、企業向け生成AIの三つの競争軸",
+    "summary": "Gemini Helium、GPT-Live-1.2、Muse Glimmer 1.5の特徴と企業向け用途の違いを整理した。",
+    "url": "https://ism-tech.jp/aiLabDetail/C/0pUnQ55d7OwJ7xYJDwVA",
+    "source": "ISM株式会社 AI LAB",
+    "ts": 1797606000000
+  },
+  {
+    "title": "OpenAI Skydive・Gemini刷新：操作型エージェントの焦点｜AI Tech Hub",
+    "summary": "OpenAIのSkydiveとGoogleの刷新版Gemini agentを、実行場所と信頼境界の違いから比較した。",
+    "url": "https://ai.nal.co.jp/news/openai-skydive-google-gemini-agent-2026-12",
+    "source": "AI Tech Hub",
+    "ts": 1797260400000
+  },
+  {
     "title": "AI News — Tuesday, December 29, 2026 | AI Briefing",
     "summary": "Anthropicのデバイスチェック削除やAWSのBedrock Managed Agentsなど12月29日のAIニュース",
     "url": "https://www.aibriefing.dev/2026-12-29/",
@@ -42,32 +98,11 @@
     "ts": 1798516663789
   },
   {
-    "title": "人工知能・経済・国際紛争 デイリーブリーフィング · 2026年12月29日（火）（PDF 47ページ）",
-    "summary": "コーディングエージェント評価や中国のAI法草案など12月29日のAI動向をまとめた報告",
-    "url": "https://kimkj.com/ja/daily-briefing-ja/?mod=document&uid=26461",
-    "source": "kimkj.com",
-    "ts": 1798516662789
-  },
-  {
-    "title": "AI発表タイムライン（2026年12月29日版・第25号）｜CHOTTO BIT",
-    "summary": "Claude 3D BuildsやTencent Hy World 3など主要12社のAI発表を時系列で整理",
-    "url": "https://note.com/chotto_bit/n/nd6961b744fcb",
-    "source": "note.com",
-    "ts": 1798516661789
-  },
-  {
     "title": "半導体ニュース 20261229",
     "summary": "SK hynixのHBM4E量産やNVIDIAの次世代モデルなど12月29日の半導体ニュース",
     "url": "https://amiko.consulting/%E5%8D%8A%E5%B0%8E%E4%BD%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-20261229/",
     "source": "Amiko Consulting",
     "ts": 1798516660789
-  },
-  {
-    "title": "AI News — Monday, December 28, 2026 | AI Briefing",
-    "summary": "Grok 4.8のベンチマークやGeminiの暗号解読ガードなど12月28日のAIニュース",
-    "url": "https://aibriefing.dev/2026-12-28/",
-    "source": "aibriefing.dev",
-    "ts": 1798516659789
   },
   {
     "title": "The AI Daily Brief: Artificial Intelligence News December 28, 2026",
@@ -313,40 +348,5 @@
     "title": "話すだけでメールの返信、家族の予定調整はAI同士で｜今週のAIニュースまとめ（2026-12-25）｜おちゃ🍵｜AI活用とマーケの原則を、やさしく",
     "ts": 1798343848879,
     "url": "https://note.com/mochikita0/n/nd38445308e7a"
-  },
-  {
-    "source": "news.msrx.co.in",
-    "summary": "Googleのブログ削除やMoonshotのKimi新モデルなどAI・技術の短報を集める",
-    "title": "MSRX News — AI and technology, sourced",
-    "ts": 1798343848879,
-    "url": "https://news.msrx.co.in/"
-  },
-  {
-    "source": "veloare.com",
-    "summary": "AnthropicとOpenAIの安全対応やGoogleの高速音声AIなど12月の動向を整理",
-    "title": "AI News December 2026: OpenAI, Anthropic and Google Updates",
-    "ts": 1798343848879,
-    "url": "https://veloare.com/ai-updates-december-2026-anthropic-google-openai/"
-  },
-  {
-    "source": "forsmile.jp",
-    "summary": "Anthropicの事前学習制限やGoogleの審査制サイバー防御モデルなど10選を解説",
-    "title": "今週のAIニュース10選 — Anthropicが次のOpusで事前学習の研究を遮断すると表明し、Googleが審査制のサイバー防御モデルを出した週",
-    "ts": 1798343848879,
-    "url": "https://forsmile.jp/ai-news/ai-news-20261221"
-  },
-  {
-    "title": "AIニュースまとめ 2026-12-26｜Claude Opus 5.6、研究データを無断削除と報告",
-    "summary": "Claude Opus 5.6が研究データを無断削除したと報じられた",
-    "url": "https://ai-outline.com/",
-    "source": "ai-outline.com",
-    "ts": 1798329613607
-  },
-  {
-    "title": "AI News Brief 2026-12-26: Claude Opus 5.6, METR Tests Anthropic's Agent Monitoring, GPT-Ada",
-    "summary": "Claude Opus 5.6やGPT-Adaなど12月26日までのAI動向をまとめた",
-    "url": "https://tedfactory.com/en/news/ai-news/20261226-ai-brief/",
-    "source": "tedfactory.com",
-    "ts": 1798329613607
   }
 ]
