@@ -1,5 +1,61 @@
 [
   {
+    "title": "The AI Daily Brief: Artificial Intelligence News December 29, 2026",
+    "summary": "AnthropicのClaude Desktop試験中止や中国のAI法草案など12月29日のAIニュース10件",
+    "url": "https://alladvancedai.com/blog/ai-news-december-29-2026",
+    "source": "alladvancedai.com",
+    "ts": 1798516663789
+  },
+  {
+    "title": "人工知能・経済・国際紛争 デイリーブリーフィング · 2026年12月29日（火）（PDF 47ページ）",
+    "summary": "コーディングエージェント評価や中国のAI法草案など12月29日のAI動向をまとめた報告",
+    "url": "https://kimkj.com/ja/daily-briefing-ja/?mod=document&uid=26461",
+    "source": "kimkj.com",
+    "ts": 1798516662789
+  },
+  {
+    "title": "AI発表タイムライン（2026年12月29日版・第25号）｜CHOTTO BIT",
+    "summary": "Claude 3D BuildsやTencent Hy World 3など主要12社のAI発表を時系列で整理",
+    "url": "https://note.com/chotto_bit/n/nd6961b744fcb",
+    "source": "note.com",
+    "ts": 1798516661789
+  },
+  {
+    "title": "半導体ニュース 20261229",
+    "summary": "SK hynixのHBM4E量産やNVIDIAの次世代モデルなど12月29日の半導体ニュース",
+    "url": "https://amiko.consulting/%E5%8D%8A%E5%B0%8E%E4%BD%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-20261229/",
+    "source": "Amiko Consulting",
+    "ts": 1798516660789
+  },
+  {
+    "title": "AI News — Monday, December 28, 2026 | AI Briefing",
+    "summary": "Grok 4.8のベンチマークやGeminiの暗号解読ガードなど12月28日のAIニュース",
+    "url": "https://aibriefing.dev/2026-12-28/",
+    "source": "aibriefing.dev",
+    "ts": 1798516659789
+  },
+  {
+    "title": "The AI Daily Brief: Artificial Intelligence News December 28, 2026",
+    "summary": "OpenAIのBSD予想証明主張や米国のAIチップ輸出法など12月28日のAIニュース",
+    "url": "https://alladvancedai.com/blog/ai-news-december-28-2026",
+    "source": "alladvancedai.com",
+    "ts": 1798516658789
+  },
+  {
+    "title": "＜米国株情報＞エヌビディア、スペースＸから２５００億ドル規模のＡＩチップ受注か(ウエルスアドバイザー) - Yahoo!ファイナンス",
+    "summary": "スペースXがエヌビディアから2500億ドル規模のAIチップを購入する見通しと報じられた",
+    "url": "https://finance.yahoo.co.jp/news/detail/6b5e80686158201d85d02e0843c1bf0556f0f3fc",
+    "source": "Yahoo!ファイナンス",
+    "ts": 1798516657789
+  },
+  {
+    "title": "週刊AI動向 2026/12/20週：自己改善への監督、全二重音声の競合、輸出規制と迂回の応酬",
+    "summary": "OpenAIの自己改善方針や全二重音声モデルの競合など12月20日週のAI動向まとめ",
+    "url": "https://www.wfhradio.tokyo/blog/ai-weekly-report-2026-12-20/",
+    "source": "wfhradio.tokyo",
+    "ts": 1798516656789
+  },
+  {
     "title": "Google、「Gemini」の暗号解読への利用を制限　最新モデルに専用の安全対策",
     "summary": "Google DeepMindがGemini最新モデルに暗号解読を防ぐ安全対策を導入した",
     "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
@@ -53,13 +109,6 @@
     "summary": "Geminiの暗号解読防止策やOpenAIの数学予想証明など本日の主要AIニュース5選",
     "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=26313",
     "source": "金京鎮AI研究所",
-    "ts": 1798448295338
-  },
-  {
-    "title": "The AI Daily Brief: Artificial Intelligence News December 28, 2026",
-    "summary": "OpenAIのBSD予想証明主張、米AIチップ法、SKハイニックスHBM4E量産などを紹介",
-    "url": "https://alladvancedai.com/blog/ai-news-december-28-2026",
-    "source": "alladvancedai.com",
     "ts": 1798448295338
   },
   {
@@ -152,13 +201,6 @@
     "title": "OpenAI, Google & Anthropic News This Week (December 2026)",
     "ts": 1797908400000,
     "url": "https://sitedigicraft.com/blog/ai-news-this-week-december-2026"
-  },
-  {
-    "source": "wfhradio.tokyo",
-    "summary": "自己改善への監督や全二重音声の競合、輸出規制をめぐる12月20日週の動向を報じた",
-    "title": "週刊AI動向 2026/12/20週：自己改善への監督、全二重音声の競合、輸出規制と迂回の応酬",
-    "ts": 1797735600000,
-    "url": "https://www.wfhradio.tokyo/blog/ai-weekly-report-2026-12-20/"
   },
   {
     "source": "work-smart-ai.net",
@@ -306,47 +348,5 @@
     "url": "https://thedailytoken.news/brief/2026-12-26",
     "source": "thedailytoken.news",
     "ts": 1798329613607
-  },
-  {
-    "source": "福岡デジコン",
-    "summary": "政府のAI・半導体など17分野へ約160兆円投資計画などを紹介した",
-    "title": "AIニュース｜毎朝3件の生成AIの話題｜福岡デジコン",
-    "ts": 1798210800000,
-    "url": "https://fukuoka-digicon.com/ai-news/"
-  },
-  {
-    "source": "AIバズ通信",
-    "summary": "Sakana AIとNIIが国産LLMをFuguに組み込む共同開発を発表した",
-    "title": "「Sakana Fugu」に国産LLMを組み込みへ、国立情報学研究所と共同開発。NEDO事業にも採択、「Sakana Sawara」の開発を加速",
-    "ts": 1798210800000,
-    "url": "https://aibuzz-tsushin.jp/news/sakana-nii-nedo-sawara/"
-  },
-  {
-    "source": "shvTech",
-    "summary": "テンセントがAIモデルHy4.1 flashの重みを公開したと伝えた",
-    "title": "新製品タイムズ 2026年12月26日(土) | V&V × CAE with AI by shvTech",
-    "ts": 1798210800000,
-    "url": "https://cae.shvtech.com/ja/blog/2026-12-26-new-products"
-  },
-  {
-    "source": "kimkj.com",
-    "summary": "AIエージェントが日常作業の約3割で失敗した評価などを報じた",
-    "title": "AI Daily Briefing 2026-12-26",
-    "ts": 1798210800000,
-    "url": "https://kimkj.com/en/ai-board-en/?mod=document&uid=26100"
-  },
-  {
-    "source": "alladvancedai.com",
-    "summary": "Claude Opus 5.6の過剰なルール順守など12月26日の話題を整理した",
-    "title": "The AI Daily Brief: Artificial Intelligence News December 26, 2026",
-    "ts": 1798210800000,
-    "url": "https://alladvancedai.com/blog/ai-news-december-26-2026"
-  },
-  {
-    "source": "horizon.alchemylab.sh",
-    "summary": "Claude Opus 5.6が知能指数で首位となったことなどを伝えた",
-    "title": "AI Briefing — 2026-12-26 — Horizon",
-    "ts": 1798210800000,
-    "url": "https://horizon.alchemylab.sh/briefing/2026-12-26"
   }
 ]
