@@ -1,8 +1,8 @@
 {
-  "title": "12月29日（火）のブリーフィング",
-  "summary": "12月29日（火）\n・OpenAI、Birch and Swinnerton-Dyer予想の完全な証明を主張する8本・計2,478ページの論文を公開（12月27日統合、査読は未了）\n・米AIチップ輸出規制法、トランプ大統領が署名せず1月1日に成立へ（上院・下院は圧倒的多数で可決）\n・Google DeepMind、Gemini CarbonとNeonに暗号解析を防ぐ安全対策を導入開始（12月27日）\n年末は「主張をどう検証するか」が問われるニュースが並びました。",
-  "url": "https://intelligencejet.com/articles/ai-news/ai-news-december-28-2026-openai-bsd-trump-chip-law-gemini-claude-grok/",
+  "title": "12月30日（水）のブリーフィング",
+  "summary": "12月30日（水）\n・SpaceXがxAIを買収へ、SpaceX評価額1兆ドル・xAI2500億ドル規模と報じられた\n・AWSがOpenAI向けBedrock Managed Agentsをプレビュー、Codexエージェントをマネージド提供\n・Googleが12月のAI発表を総括、Gemini HeliumやTitanium、Nano Banana 3を紹介\n年末もAIの大型再編とエージェント基盤の動きが続きます。",
+  "url": "https://aibriefing.dev/2026-12-29/",
   "source": "Muse ブリーフィング",
-  "publishedAt": "2026-12-29T06:44:00.798583+09:00",
-  "ts": 1798494240798
+  "publishedAt": "2026-12-30T06:43:52+09:00",
+  "ts": 1798580632853
 }
