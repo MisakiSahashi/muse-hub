@@ -1,5 +1,61 @@
 [
   {
+    "title": "The AI Daily Brief: Artificial Intelligence News December 30, 2026",
+    "summary": "Gemini 4のコード流出やOpenAIの2027年チップ計画など12月30日のAIニュース10件",
+    "url": "https://alladvancedai.com/blog/ai-news-december-30-2026",
+    "source": "alladvancedai.com",
+    "ts": 1798588800000
+  },
+  {
+    "title": "AI発表タイムライン（2026年12月28日版・第24号）｜CHOTTO BIT",
+    "summary": "主要11社のAI発表62件を企業と時間で並べたタイムライン、LLM-jp-4.2などを追加",
+    "url": "https://note.com/chotto_bit/n/nec8a6602cf2f",
+    "source": "note.com",
+    "ts": 1798383600000
+  },
+  {
+    "title": "AI news in December 2026, day by day: 47 main events",
+    "summary": "2026年12月のAI主要イベント47件を日別に整理、29日まで更新",
+    "url": "https://ainews.datawomb.com/timeline/2026/12/",
+    "source": "ainews.datawomb.com",
+    "ts": 1798470000000
+  },
+  {
+    "title": "Latest AI News (2026) | AI Tool Lab",
+    "summary": "OpenAIの収益目標未達報道やAnthropicのモジュール削除など12月29日のAIニュース",
+    "url": "https://theaitoolab.com/news/",
+    "source": "theaitoolab.com",
+    "ts": 1798470000000
+  },
+  {
+    "title": "12月の新AIモデル総まとめ — Claude Opus 5.6・Sonnet 5.6、GPT-Ada、Gemini Helium、Mistral 5の価格と特徴",
+    "summary": "12月中旬から下旬に発表された各社の新AIモデルの価格と特徴を公式情報で整理",
+    "url": "https://menewsoft.com/ja/blog/ai-model-releases-2026-12/",
+    "source": "menewsoft.com",
+    "ts": 1798297200000
+  },
+  {
+    "title": "Anthropic「Claude 5.6」と OpenAI「GPT-6.2 Cyber」、サイバー能力を高めた AI を審査制で提供",
+    "summary": "AnthropicとOpenAIが12月21日、サイバー能力を高めたAIを審査制で提供と発表",
+    "url": "https://packet-pilot.net/packet_news/anthropic-and-openai-launch-new-ai-html/",
+    "source": "packet-pilot.net",
+    "ts": 1797998448000
+  },
+  {
+    "title": "Geminiエージェントで Claude・OpenAI が使える？Workspaceの対象プランと社内ルール｜C-TechLab",
+    "summary": "GoogleがGeminiエージェントを世界展開、管理者選択でClaudeも利用可能に",
+    "url": "https://c-techlab.jp/blog/gemini-agent-claude-openai-models/",
+    "source": "c-techlab.jp",
+    "ts": 1797087600000
+  },
+  {
+    "title": "AI最新情報の週間まとめ 12月7日〜12月13日｜LIFT AI",
+    "summary": "12月7日から13日のAI公式発表31件をまとめ、GPT-6.3 Astraなどを含む",
+    "url": "https://lift-ai.jp/news/2026-12-week3/",
+    "source": "lift-ai.jp",
+    "ts": 1797260400000
+  },
+  {
     "title": "AI発表タイムライン（2026年12月29日版・第25号）｜CHOTTO BIT",
     "summary": "主要12社のAI発表を時系列で整理。Claude 3D BuildsやGoogleの暗号解読ガードなどを追加した。",
     "url": "https://note.com/chotto_bit/n/nd6961b744fcb",
@@ -203,13 +259,6 @@
     "ts": 1798448295338
   },
   {
-    "title": "Anthropic「Claude 5.6」と OpenAI「GPT-6.2 Cyber」、サイバー能力を高めた AI を審査制で提供",
-    "summary": "サイバー能力を高めたClaude 5.6とGPT-6.2 Cyberを審査制で提供する発表を解説",
-    "url": "https://packet-pilot.net/packet_news/anthropic-and-openai-launch-new-ai-html/",
-    "source": "Packet Pilot",
-    "ts": 1797998448000
-  },
-  {
     "title": "Daily AI & Cloud Intelligence Brief - December 21st, 2026",
     "summary": "Claude Opus 5.6発表やGPT-Ada公開など12月21日のAIとクラウド動向を要約",
     "url": "https://cloudintelligence.com/daily-ai-cloud-intelligence-brief-2026-12-21",
@@ -299,54 +348,5 @@
     "title": "AI 周报｜从 GPT-Ada 到 Versal：研究 Agent、物理接口和自我改进进入同一条链路",
     "ts": 1798362000000,
     "url": "https://swanchann.github.io/daily/2026-12-27-weekly/"
-  },
-  {
-    "source": "kakeru-d.jp",
-    "summary": "Claude Opus 5.6とSonnet 5.6など12月21日から25日の9本をまとめた",
-    "title": "今週のAI NEWSまとめ（12/21〜12/25）｜Claude Opus 5.6とSonnet 5.6、Claude Motion、3D Builds、Canva Dream Labほか9本と「資料の形を変えて届ける」",
-    "ts": 1798362000000,
-    "url": "https://www.kakeru-d.jp/blog/ai-news-weekly-1221-1225/"
-  },
-  {
-    "source": "nrb.bg",
-    "summary": "OpenAIとAnthropicがサイバーセキュリティ向け新モデルの提供を制限したと報じた",
-    "title": "OpenAI and Anthropic restrict new cybersecurity AI models",
-    "ts": 1798362000000,
-    "url": "https://nrb.bg/en/openai-and-anthropic-restrict-new-cybersecurity-ai-models/"
-  },
-  {
-    "source": "pymnts.com",
-    "summary": "安価なAIエージェントがプレミアムモデルへの圧力になっていると報じた",
-    "title": "Cheaper AI Agents Put Pressure on Premium Models to Prove Their Worth",
-    "ts": 1798362000000,
-    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cheaper-ai-agents-put-pressure-premium-models-prove-their-worth/"
-  },
-  {
-    "source": "cinagroup.com",
-    "summary": "AnthropicのNasdaq-100入りやDeepMind研究者の辞任などをまとめた",
-    "title": "Anthropic's Nasdaq-100 Debut, DeepMind Safety Resignation, Four-State AI Lawsuit — AI News Briefing",
-    "ts": 1798362000000,
-    "url": "https://cinagroup.com/blog/ai-news-briefing-2026-12-26-06/"
-  },
-  {
-    "source": "devdog-lab.com",
-    "summary": "NVIDIAのフロンティアAIモデル企業への転換宣言やGemini Heliumなどを伝えた",
-    "title": "NVIDIA Declares a Pivot to Becoming a Frontier AI Model Company — Gemini Helium for Cyber Defense and the \"Leanslop\" Backlash | Devdog Lab",
-    "ts": 1798362000000,
-    "url": "https://devdog-lab.com/en/blog/2026-12-24-ai-news-digest-run4/"
-  },
-  {
-    "source": "note.com",
-    "summary": "部分改稿できる制作AIやモデル分業基盤など12月20〜26日の重要ニュースを整理",
-    "title": "部分改稿できる制作AI・モデル分業基盤と科学・数学の検証設計｜今週のAI重要ニュース3選｜FTF Flow",
-    "ts": 1798343848879,
-    "url": "https://note.com/ftf_flow/n/n12913162bf7f"
-  },
-  {
-    "source": "note.com",
-    "summary": "音声でメール返信やAI同士の予定調整など日常向けAIの今週の動きをまとめる",
-    "title": "話すだけでメールの返信、家族の予定調整はAI同士で｜今週のAIニュースまとめ（2026-12-25）｜おちゃ🍵｜AI活用とマーケの原則を、やさしく",
-    "ts": 1798343848879,
-    "url": "https://note.com/mochikita0/n/nd38445308e7a"
   }
 ]
