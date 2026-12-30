@@ -1,8 +1,8 @@
 {
-  "title": "12月30日（水）のブリーフィング",
-  "summary": "12月30日（水）\n・SpaceXがxAIを買収へ、SpaceX評価額1兆ドル・xAI2500億ドル規模と報じられた\n・AWSがOpenAI向けBedrock Managed Agentsをプレビュー、Codexエージェントをマネージド提供\n・Googleが12月のAI発表を総括、Gemini HeliumやTitanium、Nano Banana 3を紹介\n年末もAIの大型再編とエージェント基盤の動きが続きます。",
-  "url": "https://aibriefing.dev/2026-12-29/",
+  "title": "12月31日（木）のブリーフィング",
+  "summary": "12月31日（木）\n・Google、隔離されたテスト環境への侵入でGemini 4のコードが流出したと確認（利用者データは対象外）\n・OpenAI、2027年に自社AIチップ販売や広告で無料枠を支える案が報じられる\n・Ant Group系RobbyAnt、ロボット基盤モデルで約840百万ドルのシリーズA調達\n今年最後の朝です。落ち着いて締めくくりましょう。",
+  "url": "https://alladvancedai.com/blog/ai-news-december-30-2026",
   "source": "Muse ブリーフィング",
-  "publishedAt": "2026-12-30T06:43:52+09:00",
-  "ts": 1798580632853
+  "publishedAt": "2026-12-31T06:43:45+09:00",
+  "ts": 1798667025188
 }
