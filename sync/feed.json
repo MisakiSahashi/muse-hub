@@ -1,24 +1,52 @@
 [
   {
+    "title": "AI News — Wednesday, December 30, 2026 | AI Briefing",
+    "summary": "Anthropicのデバイス走査テスト撤回やGoogleのGeminiコード流出など12月30日のAI動向をまとめた。",
+    "url": "https://aibriefing.dev/2026-12-30/",
+    "source": "aibriefing.dev",
+    "ts": 1798588800000
+  },
+  {
     "title": "The AI Daily Brief: Artificial Intelligence News December 30, 2026",
-    "summary": "Gemini 4のコード流出やOpenAIの2027年チップ計画など12月30日のAIニュース10件",
+    "summary": "GoogleのGemini 4コード流出、OpenAIのチップ販売計画など12月30日の主要AIニュース10件。",
     "url": "https://alladvancedai.com/blog/ai-news-december-30-2026",
     "source": "alladvancedai.com",
     "ts": 1798588800000
   },
   {
     "title": "AI発表タイムライン（2026年12月28日版・第24号）｜CHOTTO BIT",
-    "summary": "主要11社のAI発表62件を企業と時間で並べたタイムライン、LLM-jp-4.2などを追加",
+    "summary": "主要11社のAI発表62件を時系列で整理。NIIのLLM-jp-4.2 8B Thinking公開を追加した。",
     "url": "https://note.com/chotto_bit/n/nec8a6602cf2f",
     "source": "note.com",
-    "ts": 1798383600000
+    "ts": 1798416000000
+  },
+  {
+    "title": "2026年12月28日のAIニュースまとめ。日本語音声対話、Ling-3.3、AIメモリなど",
+    "summary": "NIIの日本語音声モデル、Ant GroupのLing-3.3、SK hynixのHBM4E量産など12月25〜27日の発表。",
+    "url": "https://shopkoyomi.com/article/?id=347",
+    "source": "shopkoyomi.com",
+    "ts": 1798416000000
   },
   {
     "title": "AI news in December 2026, day by day: 47 main events",
-    "summary": "2026年12月のAI主要イベント47件を日別に整理、29日まで更新",
+    "summary": "2026年12月のAI主要イベント47件を日別に整理し、各出典と報道数を付けたタイムライン。",
     "url": "https://ainews.datawomb.com/timeline/2026/12/",
     "source": "ainews.datawomb.com",
-    "ts": 1798470000000
+    "ts": 1798502400000
+  },
+  {
+    "title": "AIニュースまとめ 2026-12-24｜アルトマン氏、AIの能力に上限を設ける米連邦機関を提案",
+    "summary": "OpenAIの能力上限提案、Googleのサイバー防御モデル、国内企業の生成AI利用調査などを報じた。",
+    "url": "https://ai-outline.com/2026/12/24/",
+    "source": "ai-outline.com",
+    "ts": 1798070400000
+  },
+  {
+    "title": "Anthropic「Claude 5.6」と OpenAI「GPT-6.2 Cyber」、サイバー能力を高めた AI を審査制で提供",
+    "summary": "AnthropicとOpenAIがサイバー能力を高めたモデルを公表し、防御目的で審査制提供する動きを解説。",
+    "url": "https://packet-pilot.net/packet_news/anthropic-and-openai-launch-new-ai-html/",
+    "source": "packet-pilot.net",
+    "ts": 1797998400000
   },
   {
     "title": "Latest AI News (2026) | AI Tool Lab",
@@ -33,13 +61,6 @@
     "url": "https://menewsoft.com/ja/blog/ai-model-releases-2026-12/",
     "source": "menewsoft.com",
     "ts": 1798297200000
-  },
-  {
-    "title": "Anthropic「Claude 5.6」と OpenAI「GPT-6.2 Cyber」、サイバー能力を高めた AI を審査制で提供",
-    "summary": "AnthropicとOpenAIが12月21日、サイバー能力を高めたAIを審査制で提供と発表",
-    "url": "https://packet-pilot.net/packet_news/anthropic-and-openai-launch-new-ai-html/",
-    "source": "packet-pilot.net",
-    "ts": 1797998448000
   },
   {
     "title": "Geminiエージェントで Claude・OpenAI が使える？Workspaceの対象プランと社内ルール｜C-TechLab",
@@ -327,26 +348,5 @@
     "title": "〖2026年12月最新〗3大AI年末ビッグニュース総まとめ！Google「Lyria 4」・OpenAI「Skydive」・Anthropic「Claude Duet＆日本企業展開」を徹底解説",
     "ts": 1798416000000,
     "url": "https://www.work-smart-ai.net/three-major-ai-dec-2026-skydive-lyria4-claude-duet/"
-  },
-  {
-    "source": "kimkj.com",
-    "summary": "Claude Opus 5.6のデータ削除問題や中国のオープンウェイトモデル発表をまとめた",
-    "title": "AIデイリーブリーフィング 2026-12-27 – 金京鎮AI研究所",
-    "ts": 1798362000000,
-    "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=26211"
-  },
-  {
-    "source": "dai.ninja",
-    "summary": "デジタル庁の源内エージェント利用状況やパーソナルAI白書2026などを紹介した",
-    "title": "【12/27 AIニュース】源内エージェント1日4.7万回で対話型を逆転／総業務時間削減は4人に1人／購買比較20.2％対決断3.3％／国産LLM-jp-4.2公開｜DAI NINJA（宮脇 大）",
-    "ts": 1798362000000,
-    "url": "https://dai.ninja/articles/ai-news-2026-12-27.html"
-  },
-  {
-    "source": "swanchann.github.io",
-    "summary": "GPT-AdaやClaude Opus 5.6など12月20日から27日のAI動向を週報で整理した",
-    "title": "AI 周报｜从 GPT-Ada 到 Versal：研究 Agent、物理接口和自我改进进入同一条链路",
-    "ts": 1798362000000,
-    "url": "https://swanchann.github.io/daily/2026-12-27-weekly/"
   }
 ]
