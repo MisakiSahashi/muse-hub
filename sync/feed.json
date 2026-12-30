@@ -1,10 +1,52 @@
 [
   {
-    "title": "AI News — Wednesday, December 30, 2026 | AI Briefing",
-    "summary": "Anthropicのデバイス走査テスト撤回やGoogleのGeminiコード流出など12月30日のAI動向をまとめた。",
+    "title": "AI News — Wednesday, December 30, 2026",
+    "summary": "Anthropicの端末スキャン問題やGoogleのGeminiコード流出など12月30日のAI動向をまとめた。",
     "url": "https://aibriefing.dev/2026-12-30/",
-    "source": "aibriefing.dev",
+    "source": "AI Briefing",
     "ts": 1798588800000
+  },
+  {
+    "title": "デイリーAIニュース · 12月31日（日本語） - NoAINoG",
+    "summary": "GoogleとMistralのセキュリティ問題、ByteDanceの世界モデルなど12月31日のAIニュース。",
+    "url": "https://podcast.kuhung.me/daily/2026-12-31/ja.html",
+    "source": "podcast.kuhung.me",
+    "ts": 1798671180000
+  },
+  {
+    "title": "Alibaba、Qwen-Image-3.5 を発表：100回以上の連続編集でも崩れず、最大10枚の参照画像を融合",
+    "summary": "AlibabaのQwenチームが12月30日、画像生成・編集モデルQwen-Image-3.5を発表した。",
+    "url": "https://xiaohu.ai/ja/article/qwen-image-3-5/",
+    "source": "XiaoHu.AI",
+    "ts": 1798675122218
+  },
+  {
+    "title": "Alibaba Releases Image Model Qwen-Image-3.5: Maintains Consistency Across 100 Consecutive Image Edits, Single Image Generation as Low as ¥0.08",
+    "summary": "AlibabaがQwen-Image-3.5を公開、100回超の連続編集でも一貫性を維持するとした。",
+    "url": "https://en.theblockbeats.news/flash/385401",
+    "source": "BlockBeats",
+    "ts": 1798619680000
+  },
+  {
+    "title": "Qwen-Image-3.5: From Generation to the 100th Edit",
+    "summary": "Alibabaが画像生成・編集モデルQwen-Image-3.5を発表、最大10枚の参照画像に対応。",
+    "url": "https://aipace.dev/event/2026-12-30-qwen-qwen-image-3-5-from-generation-to-the-100th-edit",
+    "source": "AI Pace",
+    "ts": 1798675122218
+  },
+  {
+    "title": "AI発表タイムライン（2026年12月29日版・第25号）｜CHOTTO BIT",
+    "summary": "主要12社のAI発表を並べた12月29日版タイムライン、Claude 3D Buildsなどを追加。",
+    "url": "https://note.com/chotto_bit/n/nd6961b744fcb",
+    "source": "note.com",
+    "ts": 1798675122218
+  },
+  {
+    "title": "人工知能・経済・国際紛争 デイリーブリーフィング · 2026年12月30日（水）（PDF 50ページ）",
+    "summary": "中国のAI成熟度評価国家標準など、12月30日の人工知能と経済の動向をまとめた。",
+    "url": "https://kimkj.com/ja/daily-briefing-ja/?mod=document&uid=26565",
+    "source": "kimkj.com",
+    "ts": 1798675122218
   },
   {
     "title": "The AI Daily Brief: Artificial Intelligence News December 30, 2026",
@@ -75,13 +117,6 @@
     "url": "https://lift-ai.jp/news/2026-12-week3/",
     "source": "lift-ai.jp",
     "ts": 1797260400000
-  },
-  {
-    "title": "AI発表タイムライン（2026年12月29日版・第25号）｜CHOTTO BIT",
-    "summary": "主要12社のAI発表を時系列で整理。Claude 3D BuildsやGoogleの暗号解読ガードなどを追加した。",
-    "url": "https://note.com/chotto_bit/n/nd6961b744fcb",
-    "source": "note.com",
-    "ts": 1798470000000
   },
   {
     "title": "人工知能・経済・国際紛争 デイリーブリーフィング · 2026年12月29日（火）",
@@ -313,40 +348,5 @@
     "url": "https://semantictime.net/news/2026-w51/",
     "source": "semantictime.net",
     "ts": 1798430267142
-  },
-  {
-    "title": "AI News December 26, 2026: 29 Stories Explained",
-    "summary": "12月26日のAIニュース29件をモデル発表や研究、政策などの分野別に解説した。",
-    "url": "https://explainx.ai/catch-up-on-ai/2026-12-26",
-    "source": "explainx.ai",
-    "ts": 1798430267142
-  },
-  {
-    "source": "zenn.dev",
-    "summary": "ローカルモデルやSakana AIへの支援など12月21日から27日のAI動向をまとめた",
-    "title": "毎日ITラジオ 週次まとめ｜2026-12-21〜2026-12-27のAIニュース",
-    "ts": 1798340400000,
-    "url": "https://zenn.dev/nexdoor_works/articles/mainichi-it-radio-weekly-2026-12-27"
-  },
-  {
-    "source": "ai.nexsight.co",
-    "summary": "Sakana AIがNEDO事業に採択され、言語モデルと世界モデルを事前学習から開発する",
-    "title": "Sakana AI、経産省・NEDOの「再帰的自己改善型AI」事業に採択 — 言語モデルと世界モデルを事前学習から、最大220億円の枠",
-    "ts": 1798167600000,
-    "url": "https://ai.nexsight.co/articles/2026/12/25/sakana-nedo-rsiai-nii-llmjp/"
-  },
-  {
-    "source": "sitedigicraft.com",
-    "summary": "Gemini HeliumやClaude 5.6、GPT-Live-1.2など12月中旬の各社発表をまとめた",
-    "title": "OpenAI, Google & Anthropic News This Week (December 2026)",
-    "ts": 1797908400000,
-    "url": "https://sitedigicraft.com/blog/ai-news-this-week-december-2026"
-  },
-  {
-    "source": "work-smart-ai.net",
-    "summary": "GoogleのLyria 4、OpenAIのSkydive、AnthropicのClaude Duetなど12月中旬の発表を解説した",
-    "title": "〖2026年12月最新〗3大AI年末ビッグニュース総まとめ！Google「Lyria 4」・OpenAI「Skydive」・Anthropic「Claude Duet＆日本企業展開」を徹底解説",
-    "ts": 1798416000000,
-    "url": "https://www.work-smart-ai.net/three-major-ai-dec-2026-skydive-lyria4-claude-duet/"
   }
 ]
