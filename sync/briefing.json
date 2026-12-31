@@ -1,8 +1,8 @@
 {
-  "title": "12月31日（木）のブリーフィング",
-  "summary": "12月31日（木）\n・Google、隔離されたテスト環境への侵入でGemini 4のコードが流出したと確認（利用者データは対象外）\n・OpenAI、2027年に自社AIチップ販売や広告で無料枠を支える案が報じられる\n・Ant Group系RobbyAnt、ロボット基盤モデルで約840百万ドルのシリーズA調達\n今年最後の朝です。落ち着いて締めくくりましょう。",
-  "url": "https://alladvancedai.com/blog/ai-news-december-30-2026",
+  "title": "1月1日（金）のブリーフィング",
+  "summary": "1月1日（金）\n・SpaceXのエンジニアがClaudeの出力をGrok学習に使ったと報じられ、Anthropicとの対立とアクセス遮断が伝えられた\n・OracleがOpenAI向けカスタムチップ購入のため、Broadcomから最大157億ドルの融資を確保すると報じられた\n・中国電信がHuawei Ascend 910Cのみで学習した2850億パラメータのMoEモデル「Xing4.1-Flash」の重みを公開した\n新年もモデル競争と計算資源の確保が焦点です。",
+  "url": "https://alladvancedai.com/blog/ai-news-december-31-2026",
   "source": "Muse ブリーフィング",
-  "publishedAt": "2026-12-31T06:43:45+09:00",
-  "ts": 1798667025188
+  "publishedAt": "2027-01-01T06:43:49.090204+09:00",
+  "ts": 1798753429090
 }
