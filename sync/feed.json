@@ -1,10 +1,52 @@
 [
   {
-    "title": "AI News — Wednesday, December 30, 2026",
-    "summary": "Anthropicの端末スキャン問題やGoogleのGeminiコード流出など12月30日のAI動向をまとめた。",
+    "title": "AIニュースまとめ 2026-12-30｜Gemini 4のコード流出、重みの窃取は不明のまま",
+    "summary": "Gemini 4のコード流出と重み窃取の有無をめぐる動向をまとめた",
+    "url": "https://ai-outline.com/",
+    "source": "AI OUTLINE",
+    "ts": 1798556400000
+  },
+  {
+    "title": "人工知能・経済・国際紛争 デイリーブリーフィング · 2026年12月31日（木）",
+    "summary": "中国製チップで学習した大規模モデル公開など12月31日のAI動向を整理",
+    "url": "https://kimkj.com/ja/daily-briefing-ja/?mod=document&uid=26789",
+    "source": "kimkj.com",
+    "ts": 1798675200000
+  },
+  {
+    "title": "The AI Daily Brief: Artificial Intelligence News December 31, 2026",
+    "summary": "SpaceXとAnthropicの対立やOracleのチップ融資など年末のAIニュース10件",
+    "url": "https://alladvancedai.com/blog/ai-news-december-31-2026",
+    "source": "alladvancedai.com",
+    "ts": 1798678800000
+  },
+  {
+    "title": "Google closes 2026 with fresh AI models, creative tools and agents",
+    "summary": "GoogleがGemini Heliumなど12月のAIモデルと制作ツールを総括した",
+    "url": "https://www.afaqs.com/news/digital/google-closes-2026-with-fresh-ai-models-creative-tools-and-agents-12964752",
+    "source": "afaqs.com",
+    "ts": 1798674037000
+  },
+  {
+    "title": "Artificial intelligence news: SpaceX, Claude, Grok and Spain's AI gigafactory bid",
+    "summary": "SpaceXのClaude利用報道とスペインのAIギガファクトリー立候補を報じた",
+    "url": "https://avertigoland.com/en/2026/12/artificial-intelligence-news-spacex-gigafactory/",
+    "source": "avertigoland.com",
+    "ts": 1798687560000
+  },
+  {
+    "title": "AI News — Wednesday, December 30, 2026 | AI Briefing",
+    "summary": "Gemini 4のコード窃取やDeepSeekのベンチ結果など12月30日のAI動向",
     "url": "https://aibriefing.dev/2026-12-30/",
-    "source": "AI Briefing",
-    "ts": 1798588800000
+    "source": "aibriefing.dev",
+    "ts": 1798556400000
+  },
+  {
+    "title": "AI発表タイムライン（2026年12月29日版・第25号）｜CHOTTO BIT",
+    "summary": "Claude 3D BuildsやTencent Hy World 3など主要12社の発表を整理した",
+    "url": "https://note.com/chotto_bit/n/nd6961b744fcb",
+    "source": "note.com",
+    "ts": 1798470000000
   },
   {
     "title": "デイリーAIニュース · 12月31日（日本語） - NoAINoG",
@@ -32,13 +74,6 @@
     "summary": "Alibabaが画像生成・編集モデルQwen-Image-3.5を発表、最大10枚の参照画像に対応。",
     "url": "https://aipace.dev/event/2026-12-30-qwen-qwen-image-3-5-from-generation-to-the-100th-edit",
     "source": "AI Pace",
-    "ts": 1798675122218
-  },
-  {
-    "title": "AI発表タイムライン（2026年12月29日版・第25号）｜CHOTTO BIT",
-    "summary": "主要12社のAI発表を並べた12月29日版タイムライン、Claude 3D Buildsなどを追加。",
-    "url": "https://note.com/chotto_bit/n/nd6961b744fcb",
-    "source": "note.com",
     "ts": 1798675122218
   },
   {
@@ -313,40 +348,5 @@
     "url": "https://note.com/aidl/n/n1648d745be33",
     "source": "note.com",
     "ts": 1798448295338
-  },
-  {
-    "title": "Daily AI & Cloud Intelligence Brief - December 21st, 2026",
-    "summary": "Claude Opus 5.6発表やGPT-Ada公開など12月21日のAIとクラウド動向を要約",
-    "url": "https://cloudintelligence.com/daily-ai-cloud-intelligence-brief-2026-12-21",
-    "source": "cloudintelligence.com",
-    "ts": 1798448295338
-  },
-  {
-    "title": "12月28日の AI ニュース: 中国の決済会社に AI を使った攻撃と報道",
-    "summary": "中国の決済会社へのAI攻撃やGemini暗号対策など安全関連の話題が中心だった。",
-    "url": "https://shachiku.dev/news/2026-12-28-daily/",
-    "source": "shachiku.dev",
-    "ts": 1798430267142
-  },
-  {
-    "title": "AI発表タイムライン（2026年12月27日版・第23号）｜CHOTTO BIT",
-    "summary": "主要11社の発表61件を整理し、AnthropicやNVIDIAなど7件を新たに追加した。",
-    "url": "https://note.com/chotto_bit/n/n9d965264365e",
-    "source": "note.com",
-    "ts": 1798430267142
-  },
-  {
-    "title": "生成AIニュース | AI法務ラボ | LegalAgent",
-    "summary": "inclusionAIの統合モデル公開やVercelのAuto Routingなど生成AI動向を更新した。",
-    "url": "https://legalagent.co.jp/legal-lab/ai-news/",
-    "source": "legalagent.co.jp",
-    "ts": 1798430267142
-  },
-  {
-    "title": "第51週（12月14日〜20日）の公式の変更",
-    "summary": "ClaudeやOpenAI、Geminiの12月14日から20日の公式変更を週単位で整理した。",
-    "url": "https://semantictime.net/news/2026-w51/",
-    "source": "semantictime.net",
-    "ts": 1798430267142
   }
 ]
