@@ -1,31 +1,52 @@
 [
   {
-    "title": "AIデイリー｜Grok 5ベータやQwen-Audio-4登場、2.66TオープンモデルRiver-1-Base、Claude Opus 5.6のデータ保持方針など",
-    "summary": "Grok 5ベータやQwen-Audio-4、2.66TモデルRiver-1-Baseなどをまとめた日報",
-    "url": "https://www.communeify.com/ja/blog/ai-daily-2027-01-01/",
-    "source": "communeify.com",
-    "ts": 1798775830676
-  },
-  {
     "title": "1月1日の AI ニュース: SpaceX が新しいモデル Grok 5 をベータで公開",
-    "summary": "SpaceXのGrok 5ベータ公開、中国の人工知能法草案、NY州AI法開始を報じる",
+    "summary": "SpaceXがGrok 5をベータ公開、中国AI法草案やNY州AI安全法開始も報じられた",
     "url": "https://shachiku.dev/news/2027-01-01-daily/",
     "source": "shachiku.dev",
-    "ts": 1798775830676
+    "ts": 1798793896306
+  },
+  {
+    "title": "AIデイリー｜Grok 5ベータやQwen-Audio-4登場、2.66TオープンモデルRiver-1-Base、Claude Opus 5.6のデータ保持方針など",
+    "summary": "Grok 5ベータ、Qwen-Audio-4、River-1-Baseなど1月1日のAI動向をまとめた日報",
+    "url": "https://www.communeify.com/ja/blog/ai-daily-2027-01-01/",
+    "source": "communeify.com",
+    "ts": 1798793896306
   },
   {
     "title": "AI 每日新知 · 2027-01-01",
-    "summary": "Grok 5やRiver-1-Base、Qwen-Audio-4など元日のAI動向をまとめた簡報",
+    "summary": "Grok 5やRiver-1-Base、Qwen-Audio-4など2027年元日のAI動向をまとめた簡報",
     "url": "https://ai.bravewaves.net/briefings/2027-01-01/",
     "source": "ai.bravewaves.net",
-    "ts": 1798775830676
+    "ts": 1798793896306
   },
   {
     "title": "初心者でもわかる 今日のAIニュース5選｜2027-01-01｜E＆A出版社",
-    "summary": "配送AI事例、MiniCPM-o 5.5、Kimi生命科学プラグインなど5件を解説",
+    "summary": "配送AI事例やMiniCPM-o 5.5公開など、今日のAIニュース5件を解説した記事",
     "url": "https://note.com/firm_swift5456/n/nbe2de9b8c048",
     "source": "note.com",
-    "ts": 1798775830676
+    "ts": 1798793896306
+  },
+  {
+    "title": "Latest in AI Today — Friday, 1 January 2027 · Top 5 from X · Nasper Mushonga",
+    "summary": "Optimus Gen 3やGrok 5、River-1-Baseなど1月1日のAIトップ5を紹介",
+    "url": "https://naspermushonga.co.uk/ai-today/2027-01-01",
+    "source": "naspermushonga.co.uk",
+    "ts": 1798793896306
+  },
+  {
+    "title": "Musk’s SpaceX shares fall after engineers were caught using rival AI chatbot Claude",
+    "summary": "SpaceX技術者が競合Claudeを使用したと報じられ、SpaceX株が下落したと伝えた",
+    "url": "https://www.thenews.com.pk/latest/1429842-musks-spacex-shares-fall-after-engineers-were-caught-using-rival-ai-chatbot-claude",
+    "source": "thenews.com.pk",
+    "ts": 1798793896306
+  },
+  {
+    "title": "Daily AI & Cloud Intelligence Brief - December 31st, 2026",
+    "summary": "MetaのScale AI買収やGrok 5ベータなど12月31日のAI・クラウド動向の概要",
+    "url": "https://cloudintelligence.com/daily-ai-cloud-intelligence-brief-2026-12-31",
+    "source": "cloudintelligence.com",
+    "ts": 1798793896306
   },
   {
     "title": "2027-01-01 AI 新聞總覽 — AIDaily",
@@ -327,26 +348,5 @@
     "url": "https://www.aibriefing.dev/2026-12-29/",
     "source": "aibriefing.dev",
     "ts": 1798534697946
-  },
-  {
-    "title": "2026-12-29 Daily AI News Briefing",
-    "summary": "AWSのCodexエージェントやMAGI-2公開など12月29日のAI動向をまとめた日次ブリーフィング",
-    "url": "https://vvave.fun/en/daily/2026-12-29/",
-    "source": "vvave.fun",
-    "ts": 1798534696946
-  },
-  {
-    "title": "人工知能 | AntenneFrance",
-    "summary": "AWSのオンデバイスAI公開やClaude憲法v2更新などAI関連記事を集めたページ",
-    "url": "https://www.antennefrance.com/ai/",
-    "source": "AntenneFrance",
-    "ts": 1798534695946
-  },
-  {
-    "title": "2026年12月の記事一覧 - ITmedia AI＋",
-    "summary": "MetaのMuse Glimmer 1.5公開やGPT-6.3 AstraのCopilot提供など12月のAI記事一覧",
-    "url": "https://www.itmedia.co.jp/aiplus/archive/2612",
-    "source": "ITmedia AI＋",
-    "ts": 1798534694946
   }
 ]
