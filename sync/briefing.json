@@ -1,8 +1,8 @@
 {
-  "title": "1月1日（金）のブリーフィング",
-  "summary": "1月1日（金）\n・SpaceXのエンジニアがClaudeの出力をGrok学習に使ったと報じられ、Anthropicとの対立とアクセス遮断が伝えられた\n・OracleがOpenAI向けカスタムチップ購入のため、Broadcomから最大157億ドルの融資を確保すると報じられた\n・中国電信がHuawei Ascend 910Cのみで学習した2850億パラメータのMoEモデル「Xing4.1-Flash」の重みを公開した\n新年もモデル競争と計算資源の確保が焦点です。",
-  "url": "https://alladvancedai.com/blog/ai-news-december-31-2026",
+  "title": "1月2日（土）のブリーフィング",
+  "summary": "1月2日（土）\n・SpaceX Super IntelligenceがGrok 5のベータを開始、コーディングやエンジニアリング用途を前面に\n・River AIが2.66兆パラメータのオープンウェイト基盤モデルRiver-1-Baseを公開\n・ニューヨーク州のAI安全法RAISE Actが1月1日に施行、重大インシデントの72時間以内の報告が義務化\n年明けは新モデルと規制の両方が同時に動き出したスタートです。",
+  "url": "https://alladvancedai.com/blog/ai-news-january-2-2027",
   "source": "Muse ブリーフィング",
-  "publishedAt": "2027-01-01T06:43:49.090204+09:00",
-  "ts": 1798753429090
+  "publishedAt": "2027-01-02T06:43:47.580268+09:00",
+  "ts": 1798839827580
 }
