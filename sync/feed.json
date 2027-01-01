@@ -1,10 +1,59 @@
 [
   {
-    "source": "aidr.today",
-    "summary": "Riverの大型公開モデルや中国のAI法案など1月1日の動向をまとめた。",
+    "title": "AIデイリー｜Grok 5ベータやQwen-Audio-4登場、2.66TオープンモデルRiver-1-Base、Claude Opus 5.6のデータ保持方針など",
+    "summary": "Grok 5ベータやQwen-Audio-4、2.66TモデルRiver-1-Baseなどをまとめた日報",
+    "url": "https://www.communeify.com/ja/blog/ai-daily-2027-01-01/",
+    "source": "communeify.com",
+    "ts": 1798775830676
+  },
+  {
+    "title": "1月1日の AI ニュース: SpaceX が新しいモデル Grok 5 をベータで公開",
+    "summary": "SpaceXのGrok 5ベータ公開、中国の人工知能法草案、NY州AI法開始を報じる",
+    "url": "https://shachiku.dev/news/2027-01-01-daily/",
+    "source": "shachiku.dev",
+    "ts": 1798775830676
+  },
+  {
+    "title": "AI 每日新知 · 2027-01-01",
+    "summary": "Grok 5やRiver-1-Base、Qwen-Audio-4など元日のAI動向をまとめた簡報",
+    "url": "https://ai.bravewaves.net/briefings/2027-01-01/",
+    "source": "ai.bravewaves.net",
+    "ts": 1798775830676
+  },
+  {
+    "title": "初心者でもわかる 今日のAIニュース5選｜2027-01-01｜E＆A出版社",
+    "summary": "配送AI事例、MiniCPM-o 5.5、Kimi生命科学プラグインなど5件を解説",
+    "url": "https://note.com/firm_swift5456/n/nbe2de9b8c048",
+    "source": "note.com",
+    "ts": 1798775830676
+  },
+  {
+    "title": "2027-01-01 AI 新聞總覽 — AIDaily",
+    "summary": "後量子暗号への移行や日本政府のAI代理人利用など42件を整理した総覧",
+    "url": "https://aidaily.chiba.tw/d/2027-01-01.html",
+    "source": "aidaily.chiba.tw",
+    "ts": 1798775830676
+  },
+  {
     "title": "AI news for Friday, Jan 1, 2027 | AI;DR",
-    "ts": 1798761600000,
-    "url": "https://aidr.today/date/2027-01-01?lang=en"
+    "summary": "River AIの2.66TモデルやGrok 5ベータ、中国AI法草案などを伝える日次ニュース",
+    "url": "https://aidr.today/date/2027-01-01?lang=en",
+    "source": "aidr.today",
+    "ts": 1798775830676
+  },
+  {
+    "title": "AI Daily | 2027-01-01: Grok 5 Beta, River AI's 2.66T Open Model & Anthropic Privacy Backlash",
+    "summary": "Grok 5ベータとRiver-1-Base、Anthropicのプライバシー問題を扱う日報",
+    "url": "https://www.communeify.com/en/blog/ai-daily-2027-01-01/",
+    "source": "communeify.com",
+    "ts": 1798775830676
+  },
+  {
+    "title": "AI Industry Overview Monthly Report · News & Updates · January 1, 2027",
+    "summary": "輸出管理やAI研究開発の自主規制など業界の月次動向をまとめた報告",
+    "url": "https://www.originbrief.app/en/reports/ai-industry-overview/2027-01-01/monthly",
+    "source": "originbrief.app",
+    "ts": 1798775830676
   },
   {
     "source": "daily.rclabs.in",
@@ -299,54 +348,5 @@
     "url": "https://www.itmedia.co.jp/aiplus/archive/2612",
     "source": "ITmedia AI＋",
     "ts": 1798534694946
-  },
-  {
-    "title": "News | CoAI",
-    "summary": "OpenAIのGPT-Live-1.2やGoogleのGemini Heliumなど公式発表に基づくAIニュース",
-    "url": "https://ai.codigital.co.jp/en/news/",
-    "source": "CoAI",
-    "ts": 1798534693946
-  },
-  {
-    "title": "The AI Daily Brief: Artificial Intelligence News December 29, 2026",
-    "summary": "AnthropicのClaude Desktop試験中止や中国のAI法草案など12月29日のAIニュース10件",
-    "url": "https://alladvancedai.com/blog/ai-news-december-29-2026",
-    "source": "alladvancedai.com",
-    "ts": 1798516663789
-  },
-  {
-    "title": "半導体ニュース 20261229",
-    "summary": "SK hynixのHBM4E量産やNVIDIAの次世代モデルなど12月29日の半導体ニュース",
-    "url": "https://amiko.consulting/%E5%8D%8A%E5%B0%8E%E4%BD%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-20261229/",
-    "source": "Amiko Consulting",
-    "ts": 1798516660789
-  },
-  {
-    "title": "The AI Daily Brief: Artificial Intelligence News December 28, 2026",
-    "summary": "OpenAIのBSD予想証明主張や米国のAIチップ輸出法など12月28日のAIニュース",
-    "url": "https://alladvancedai.com/blog/ai-news-december-28-2026",
-    "source": "alladvancedai.com",
-    "ts": 1798516658789
-  },
-  {
-    "title": "＜米国株情報＞エヌビディア、スペースＸから２５００億ドル規模のＡＩチップ受注か(ウエルスアドバイザー) - Yahoo!ファイナンス",
-    "summary": "スペースXがエヌビディアから2500億ドル規模のAIチップを購入する見通しと報じられた",
-    "url": "https://finance.yahoo.co.jp/news/detail/6b5e80686158201d85d02e0843c1bf0556f0f3fc",
-    "source": "Yahoo!ファイナンス",
-    "ts": 1798516657789
-  },
-  {
-    "title": "週刊AI動向 2026/12/20週：自己改善への監督、全二重音声の競合、輸出規制と迂回の応酬",
-    "summary": "OpenAIの自己改善方針や全二重音声モデルの競合など12月20日週のAI動向まとめ",
-    "url": "https://www.wfhradio.tokyo/blog/ai-weekly-report-2026-12-20/",
-    "source": "wfhradio.tokyo",
-    "ts": 1798516656789
-  },
-  {
-    "title": "Google、「Gemini」の暗号解読への利用を制限　最新モデルに専用の安全対策",
-    "summary": "Google DeepMindがGemini最新モデルに暗号解読を防ぐ安全対策を導入した",
-    "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
-    "source": "ITmedia NEWS",
-    "ts": 1798412280000
   }
 ]
