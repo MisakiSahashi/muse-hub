@@ -1,5 +1,54 @@
 [
   {
+    "source": "aidr.today",
+    "summary": "Riverの大型公開モデルや中国のAI法案など1月1日の動向をまとめた。",
+    "title": "AI news for Friday, Jan 1, 2027 | AI;DR",
+    "ts": 1798761600000,
+    "url": "https://aidr.today/date/2027-01-01?lang=en"
+  },
+  {
+    "source": "daily.rclabs.in",
+    "summary": "Grok 5とRiver-1-Baseなど1月1日のAIの6件の更新を伝えた。",
+    "title": "AI news for January 1, 2027: 6 updates",
+    "ts": 1798761600000,
+    "url": "http://daily.rclabs.in/day/2027-01-01"
+  },
+  {
+    "source": "axl.works",
+    "summary": "AI悪用対策や米州の新ルール、AI大手CEOの公聴会証言などを整理した。",
+    "title": "〖2026年12月31日〗AI最新ニュースまとめ｜今日押さえるべき6選と海外一次情報のポイント",
+    "ts": 1798675200000,
+    "url": "https://axl.works/%e3%80%902026%e5%b9%b412%e6%9c%8831%e6%97%a5%e3%80%91ai%e6%9c%80%e6%96%b0%e3%83%8b%e3%83%a5%e3%83%bc%e3%82%b9%e3%81%be%e3%81%a8%e3%82%81%ef%bd%9c%e4%bb%8a%e6%97%a5%e6%8a%bc%e3%81%95%e3%81%88%e3%82%8b/"
+  },
+  {
+    "source": "kimkj.com",
+    "summary": "中国製チップで学習した大型モデル公開など12月31日の動向をまとめた。",
+    "title": "AIデイリーブリーフィング 2026-12-31 – 金京鎮AI研究所",
+    "ts": 1798675200000,
+    "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=26740"
+  },
+  {
+    "source": "biz.chosun.com",
+    "summary": "2027年はエージェント自律化やセキュリティ脅威が進むとの展望を分析した。",
+    "title": "AI forecasts point to greater autonomy, security risks and market shifts in 2027",
+    "ts": 1798675200000,
+    "url": "https://biz.chosun.com/en/en-it/2026/12/31/2J3G474ZERFFVETSU2HYKZDA3M/"
+  },
+  {
+    "source": "moneycontrol.com",
+    "summary": "Claude Opus 5.6による2027年の利上げやOpenAI上場など18件の予測を紹介した。",
+    "title": "Fed rate hike, Trump impeachment, Amazon layoffs, OpenAI IPO: What Claude Opus 5.6 predicted for 2027",
+    "ts": 1798502400000,
+    "url": "https://www.moneycontrol.com/technology/fed-rate-hike-trump-impeachment-amazon-layoffs-openai-ipo-what-claude-opus-5-6-predicted-for-2027-article-14112719.html"
+  },
+  {
+    "source": "forsmile.jp",
+    "summary": "Anthropicの安全策やGoogleの防御モデルなど今週の10件をまとめた。",
+    "title": "今週のAIニュース10選 — Anthropicが次のOpusで事前学習の研究を遮断すると表明し、Googleが審査制のサイバー防御モデルを出した週",
+    "ts": 1797811200000,
+    "url": "https://forsmile.jp/ai-news/ai-news-20261221"
+  },
+  {
     "source": "cybercandy",
     "summary": "MAGI-2の重み公開、MeizuのAI Cube予約、Gemini 4コード流出の届け出を報じた。",
     "title": "〖サイキャンAIニュース〗12月31日号 — 音つき動画AI「MAGI-2」の中身が公開、ポケットに入るAI端末「AI Cube」、Gemini 4のコード流出をGoogleが正式に届け出",
@@ -299,54 +348,5 @@
     "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
     "source": "ITmedia NEWS",
     "ts": 1798412280000
-  },
-  {
-    "title": "同時双方向音声対話モデル「LLM-jp-Live」の公開 ～日本語大規模言語モデルを起点とした学習により 質問応答能力を大幅に向上～",
-    "summary": "国立情報学研究所が相づちや割り込みに対応できる日本語音声対話モデルを公開",
-    "url": "https://www.nii.ac.jp/news/release/2026/1225-2.html",
-    "source": "国立情報学研究所",
-    "ts": 1798502318435
-  },
-  {
-    "title": "Japan’s draft budget more than doubles funding for national robot AI model to ¥857.7 billion",
-    "summary": "政府の2027年度予算案でロボット用国産AIモデル開発費が8577億円に増額された",
-    "url": "https://aicommission.org/2026/12/japans-draft-budget-more-than-doubles-funding-for-national-robot-ai-model-to-%c2%a5857-7-billion/",
-    "source": "AI Commission",
-    "ts": 1798502318435
-  },
-  {
-    "title": "中国、ＡＩ法案審議入り　産業発展と安全管理両立",
-    "summary": "中国の全人代常務委員会で人工知能法案が審議入りし、発展と安全管理の両立を図る",
-    "url": "https://www.chunichi.co.jp/article/1359419",
-    "source": "中日新聞Web",
-    "ts": 1798502318435
-  },
-  {
-    "title": "確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢",
-    "summary": "MetaのパーソナルAI「Muse」がfreeeや一休.comなど国内7社と新たに連携する",
-    "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
-    "source": "ITmedia NEWS",
-    "ts": 1798502318435
-  },
-  {
-    "title": "Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増",
-    "summary": "CloudflareがAIを使ったサイバー攻撃の急増と対応依頼の3000％増を報告した",
-    "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
-    "source": "ITmedia NEWS",
-    "ts": 1798071780000
-  },
-  {
-    "title": "AI News December 28, 2026: OpenAI Claims a Full Birch and Swinnerton-Dyer Proof, Trump Lets the AI Chip Law Pass Unsigned, Gemini Gets Cryptanalysis Safeguards, and Claude's Hidden Device Check Is Switched Off",
-    "summary": "OpenAIがBSD予想の証明を主張するなど、12月28日の主要AIニュースをまとめた記事",
-    "url": "https://intelligencejet.com/articles/ai-news/ai-news-december-28-2026-openai-bsd-trump-chip-law-gemini-claude-grok/",
-    "source": "IntelligenceJet",
-    "ts": 1798502318435
-  },
-  {
-    "title": "AIデイリーブリーフィング 2026-12-28 – 金京鎮AI研究所",
-    "summary": "Geminiの暗号解読防止策やOpenAIの数学予想証明など本日の主要AIニュース5選",
-    "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=26313",
-    "source": "金京鎮AI研究所",
-    "ts": 1798448295338
   }
 ]
