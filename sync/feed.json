@@ -1,16 +1,58 @@
 [
   {
+    "title": "AIデイリーブリーフィング 2027-01-02 – 金京鎮AI研究所",
+    "summary": "OpenAIの数学論文公開、米州AI規制の施行、Anthropicの情報誤送信などをまとめた1月2日号",
+    "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=26998",
+    "source": "kimkj.com",
+    "ts": 1798848000000
+  },
+  {
+    "title": "〖サイキャンAIニュース〗新年1回目(1月2日号)・年末年始の6本 — ベータで登場した「Grok 5」、4人で作った巨大な公開AI、崩れない画像AI「Qwen-Image-3.5」、踊るロボット「NORA」ほか",
+    "summary": "Grok 5ベータ、River-1-Base、Qwen-Image-3.5など年末年始のAIニュース6本を紹介",
+    "url": "https://cybercandy-ccst.github.io/articles/2027-01-02_ai_news.html",
+    "source": "cybercandy",
+    "ts": 1798848000000
+  },
+  {
+    "title": "本日のAIニュース | みゆび",
+    "summary": "生成AIへの悩み相談、国会答弁の下書き支援、Grok 5試し版など1月2日のAIニュース",
+    "url": "https://miyubi-ai.com/news",
+    "source": "miyubi-ai.com",
+    "ts": 1798848000000
+  },
+  {
+    "title": "AI発表タイムライン（2027年1月1日版・第28号）｜CHOTTO BIT",
+    "summary": "Xiaomiのロボット基盤モデルやMoonshot AIのKimi Life Sciencesなど12月30日の発表4件を追加",
+    "url": "https://note.com/chotto_bit/n/ncca0970c6861",
+    "source": "note.com",
+    "ts": 1798761600000
+  },
+  {
+    "title": "AI News — Friday, January 1, 2027 | AI Briefing",
+    "summary": "Grok 5の限定ベータ、Gemini Flashの価格改定、OpenAIの旧モデル終了予定などを伝える",
+    "url": "https://aibriefing.dev/2027-01-01/",
+    "source": "aibriefing.dev",
+    "ts": 1798761600000
+  },
+  {
+    "title": "AI News Briefing, January 1, 2027",
+    "summary": "GoogleのGeminiコード流出、AnthropicとOpenAIのプライバシー問題、Grok 5などを報告",
+    "url": "https://balcom.ai/news/briefing/2027-01-01/",
+    "source": "balcom.ai",
+    "ts": 1798761600000
+  },
+  {
+    "title": "Jan 2027 AI API Price Hike & Shutdowns: Gemini 3.8 Flash 2x, GPT-4o & Claude Opus 4.5 EOL",
+    "summary": "Gemini Flashの価格が2倍に、OpenAIとAnthropicの旧モデルが1月に相次いで終了する",
+    "url": "https://trendyflash.com/news/gemini-3-8-flash-pricing-doubles-jan-2027-openai-gpt-4o-tts-anthropic-opus-4-5-shutdowns",
+    "source": "trendyflash.com",
+    "ts": 1798761600000
+  },
+  {
     "title": "人工知能・経済・国際紛争 デイリーブリーフィング 週末版 · 2027年1月2日（土）（PDF 49ページ）",
     "summary": "年末年始のAIセキュリティ事故や米州法施行など週間動向をまとめた",
     "url": "https://kimkj.com/ja/daily-briefing-ja/?mod=document&uid=27031",
     "source": "kimkj.com",
-    "ts": 1798862400000
-  },
-  {
-    "title": "〖サイキャンAIニュース〗新年1回目(1月2日号)・年末年始の6本 — ベータで登場した「Grok 5」、4人で作った巨大な公開AI、崩れない画像AI「Qwen-Image-3.5」、踊るロボット「NORA」ほか",
-    "summary": "Grok 5ベータやQwen-Image-3.5など年末年始のAIニュース6本を紹介",
-    "url": "https://cybercandy-ccst.github.io/articles/2027-01-02_ai_news.html",
-    "source": "cybercandy",
     "ts": 1798862400000
   },
   {
@@ -19,20 +61,6 @@
     "url": "https://www.communeify.com/ja/blog/ai-daily-2027-01-02/",
     "source": "communeify.com",
     "ts": 1798862400000
-  },
-  {
-    "title": "AI発表タイムライン（2027年1月1日版・第28号）｜CHOTTO BIT",
-    "summary": "Xiaomiロボット基盤モデルなど12月30日の主要AI発表4件を追加",
-    "url": "https://note.com/chotto_bit/n/ncca0970c6861",
-    "source": "note.com",
-    "ts": 1798761600000
-  },
-  {
-    "title": "AI News Briefing, January 1, 2027",
-    "summary": "Googleのコード流出やGrok 5ベータなど年末のAI動向を報じた",
-    "url": "https://balcom.ai/news/briefing/2027-01-01/",
-    "source": "balcom.ai",
-    "ts": 1798761600000
   },
   {
     "title": "Global AI News Weekly Briefing 2027-01-02",
@@ -320,33 +348,5 @@
     "url": "https://alladvancedai.com/blog/ai-news-december-30-2026",
     "source": "alladvancedai.com",
     "ts": 1798588800000
-  },
-  {
-    "title": "AI発表タイムライン（2026年12月28日版・第24号）｜CHOTTO BIT",
-    "summary": "主要11社のAI発表62件を時系列で整理。NIIのLLM-jp-4.2 8B Thinking公開を追加した。",
-    "url": "https://note.com/chotto_bit/n/nec8a6602cf2f",
-    "source": "note.com",
-    "ts": 1798416000000
-  },
-  {
-    "title": "2026年12月28日のAIニュースまとめ。日本語音声対話、Ling-3.3、AIメモリなど",
-    "summary": "NIIの日本語音声モデル、Ant GroupのLing-3.3、SK hynixのHBM4E量産など12月25〜27日の発表。",
-    "url": "https://shopkoyomi.com/article/?id=347",
-    "source": "shopkoyomi.com",
-    "ts": 1798416000000
-  },
-  {
-    "title": "AI news in December 2026, day by day: 47 main events",
-    "summary": "2026年12月のAI主要イベント47件を日別に整理し、各出典と報道数を付けたタイムライン。",
-    "url": "https://ainews.datawomb.com/timeline/2026/12/",
-    "source": "ainews.datawomb.com",
-    "ts": 1798502400000
-  },
-  {
-    "title": "Anthropic「Claude 5.6」と OpenAI「GPT-6.2 Cyber」、サイバー能力を高めた AI を審査制で提供",
-    "summary": "AnthropicとOpenAIがサイバー能力を高めたモデルを公表し、防御目的で審査制提供する動きを解説。",
-    "url": "https://packet-pilot.net/packet_news/anthropic-and-openai-launch-new-ai-html/",
-    "source": "packet-pilot.net",
-    "ts": 1797998400000
   }
 ]
